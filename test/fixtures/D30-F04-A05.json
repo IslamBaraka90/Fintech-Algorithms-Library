@@ -1,0 +1,101 @@
+{
+ "source": "datasets/period-cases.json",
+ "case": "P01-begin",
+ "python": "control_period",
+ "args": [
+  {
+   "schema_version": "d30-period-state-v1",
+   "ledger_id": "CB-CLOSE-2026",
+   "entity_id": "CB-A",
+   "booking_period": "2026-09",
+   "records": []
+  },
+  {
+   "schema_version": "d30-period-command-v1",
+   "ledger_id": "CB-CLOSE-2026",
+   "entity_id": "CB-A",
+   "booking_period": "2026-09",
+   "operation_id": "PERIOD-OP-1",
+   "action": "begin_close",
+   "expected_version": "0",
+   "actor_id": "d30_closer",
+   "expected_head_sequence": "3"
+  },
+  {
+   "principal_id": "d30_closer",
+   "authorized_permissions": [
+    {
+     "ledger_id": "CB-CLOSE-2026",
+     "entity_id": "CB-A",
+     "permission": "close"
+    }
+   ],
+   "now": "2026-10-01T00:00:00.000Z",
+   "ledger_head": {
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "head_sequence": "3",
+    "last_recorded_at": "2026-09-30T23:59:59.000Z",
+    "other_closing_periods": []
+   },
+   "approval": null
+  }
+ ],
+ "expected": {
+  "status": "committed",
+  "code": "PERIOD_TRANSITION_ACCEPTED",
+  "result": {
+   "operation_id": "PERIOD-OP-1",
+   "action": "begin_close",
+   "actor_id": "d30_closer",
+   "recorded_at": "2026-10-01T00:00:00.000Z",
+   "version": "1",
+   "phase": "CLOSING",
+   "generation": "1",
+   "close_version": "0",
+   "frozen_head_sequence": "3",
+   "closing_at": "2026-10-01T00:00:00.000Z",
+   "closed_at": null,
+   "journal_head_sequence": "3",
+   "checks": [],
+   "approval_receipt": null
+  },
+  "state": {
+   "schema_version": "d30-period-state-v1",
+   "ledger_id": "CB-CLOSE-2026",
+   "entity_id": "CB-A",
+   "booking_period": "2026-09",
+   "records": [
+    {
+     "command": {
+      "schema_version": "d30-period-command-v1",
+      "ledger_id": "CB-CLOSE-2026",
+      "entity_id": "CB-A",
+      "booking_period": "2026-09",
+      "operation_id": "PERIOD-OP-1",
+      "action": "begin_close",
+      "expected_version": "0",
+      "actor_id": "d30_closer",
+      "expected_head_sequence": "3"
+     },
+     "result": {
+      "operation_id": "PERIOD-OP-1",
+      "action": "begin_close",
+      "actor_id": "d30_closer",
+      "recorded_at": "2026-10-01T00:00:00.000Z",
+      "version": "1",
+      "phase": "CLOSING",
+      "generation": "1",
+      "close_version": "0",
+      "frozen_head_sequence": "3",
+      "closing_at": "2026-10-01T00:00:00.000Z",
+      "closed_at": null,
+      "journal_head_sequence": "3",
+      "checks": [],
+      "approval_receipt": null
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,414 @@
+{
+ "source": "datasets/bitemporal-cases.json",
+ "case": "F06-correction-receipt-equality",
+ "python": "query_balance",
+ "args": [
+  {
+   "schema_version": "d30-balance-fold-v1",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_ada_usd",
+   "currency": "USD",
+   "effective_cutoff": "2026-10-20T23:59:59.999Z",
+   "knowledge_cutoff": "2026-10-22T08:02:00.000Z",
+   "checkpoint": null
+  },
+  [
+   {
+    "schema_version": "d30-committed-group-v1",
+    "group_id": "G-FUNDING",
+    "kind": "posting",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "available_at": "2026-10-20T09:02:00.000Z",
+    "journals": [
+     {
+      "command": {
+       "schema_version": "d30-journal-v1",
+       "ledger_id": "CB-GENERAL",
+       "entity_id": "CB-A",
+       "journal_id": "J-FUNDING",
+       "business_operation_id": "OP-FUNDING",
+       "currency": "USD",
+       "effective_at": "2026-10-20T09:00:00.000Z",
+       "source_available_at": "2026-10-20T09:00:00.000Z",
+       "booking_period": "2026-10",
+       "legs": [
+        {
+         "account_id": "cash_usd",
+         "side": "debit",
+         "amount_minor": "100000"
+        },
+        {
+         "account_id": "deposits_ada_usd",
+         "side": "credit",
+         "amount_minor": "100000"
+        }
+       ]
+      },
+      "sequence": "1",
+      "recorded_at": "2026-10-20T09:01:00.000Z",
+      "adjustment_reason": ""
+     }
+    ],
+    "correction": null
+   },
+   {
+    "schema_version": "d30-committed-group-v1",
+    "group_id": "G-WRONG",
+    "kind": "posting",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "available_at": "2026-10-20T10:02:00.000Z",
+    "journals": [
+     {
+      "command": {
+       "schema_version": "d30-journal-v1",
+       "ledger_id": "CB-GENERAL",
+       "entity_id": "CB-A",
+       "journal_id": "J-WRONG-TRANSFER",
+       "business_operation_id": "OP-WRONG-TRANSFER",
+       "currency": "USD",
+       "effective_at": "2026-10-20T10:00:00.000Z",
+       "source_available_at": "2026-10-20T10:00:00.000Z",
+       "booking_period": "2026-10",
+       "legs": [
+        {
+         "account_id": "deposits_ada_usd",
+         "side": "debit",
+         "amount_minor": "2500"
+        },
+        {
+         "account_id": "deposits_ben_usd",
+         "side": "credit",
+         "amount_minor": "2500"
+        }
+       ]
+      },
+      "sequence": "2",
+      "recorded_at": "2026-10-20T10:01:00.000Z",
+      "adjustment_reason": ""
+     }
+    ],
+    "correction": null
+   },
+   {
+    "schema_version": "d30-committed-group-v1",
+    "group_id": "G-CORRECTION",
+    "kind": "correction",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "available_at": "2026-10-22T08:02:00.000Z",
+    "journals": [
+     {
+      "command": {
+       "schema_version": "d30-journal-v1",
+       "ledger_id": "CB-GENERAL",
+       "entity_id": "CB-A",
+       "journal_id": "J-REVERSE-TRANSFER",
+       "business_operation_id": "OP-REVERSE-TRANSFER",
+       "currency": "USD",
+       "effective_at": "2026-10-20T10:00:00.000Z",
+       "source_available_at": "2026-10-22T08:00:00.000Z",
+       "booking_period": "2026-10",
+       "legs": [
+        {
+         "account_id": "deposits_ada_usd",
+         "side": "credit",
+         "amount_minor": "2500"
+        },
+        {
+         "account_id": "deposits_ben_usd",
+         "side": "debit",
+         "amount_minor": "2500"
+        }
+       ]
+      },
+      "sequence": "3",
+      "recorded_at": "2026-10-22T08:01:00.100Z",
+      "adjustment_reason": ""
+     },
+     {
+      "command": {
+       "schema_version": "d30-journal-v1",
+       "ledger_id": "CB-GENERAL",
+       "entity_id": "CB-A",
+       "journal_id": "J-CORRECT-TRANSFER",
+       "business_operation_id": "OP-CORRECT-TRANSFER",
+       "currency": "USD",
+       "effective_at": "2026-10-20T10:00:00.000Z",
+       "source_available_at": "2026-10-22T08:00:00.000Z",
+       "booking_period": "2026-10",
+       "legs": [
+        {
+         "account_id": "deposits_ada_usd",
+         "side": "debit",
+         "amount_minor": "2400"
+        },
+        {
+         "account_id": "deposits_cora_usd",
+         "side": "credit",
+         "amount_minor": "2400"
+        }
+       ]
+      },
+      "sequence": "4",
+      "recorded_at": "2026-10-22T08:01:00.300Z",
+      "adjustment_reason": ""
+     }
+    ],
+    "correction": {
+     "correction_id": "CORR-TRANSFER-1",
+     "original_journal_id": "J-WRONG-TRANSFER",
+     "reversal_journal_id": "J-REVERSE-TRANSFER",
+     "replacement_journal_id": "J-CORRECT-TRANSFER",
+     "reason": "Correct beneficiary and amount"
+    }
+   },
+   {
+    "schema_version": "d30-committed-group-v1",
+    "group_id": "G-FEE",
+    "kind": "posting",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "available_at": "2026-10-23T10:02:00.000Z",
+    "journals": [
+     {
+      "command": {
+       "schema_version": "d30-journal-v1",
+       "ledger_id": "CB-GENERAL",
+       "entity_id": "CB-A",
+       "journal_id": "J-FEE",
+       "business_operation_id": "OP-FEE",
+       "currency": "USD",
+       "effective_at": "2026-10-23T10:00:00.000Z",
+       "source_available_at": "2026-10-23T10:00:00.000Z",
+       "booking_period": "2026-10",
+       "legs": [
+        {
+         "account_id": "deposits_ada_usd",
+         "side": "debit",
+         "amount_minor": "250"
+        },
+        {
+         "account_id": "fee_income_usd",
+         "side": "credit",
+         "amount_minor": "250"
+        }
+       ]
+      },
+      "sequence": "5",
+      "recorded_at": "2026-10-23T10:01:00.000Z",
+      "adjustment_reason": ""
+     }
+    ],
+    "correction": null
+   }
+  ],
+  [
+   {
+    "account_id": "cash_usd",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "asset",
+    "normal_side": "debit",
+    "status": "active"
+   },
+   {
+    "account_id": "deposits_ada_usd",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "liability",
+    "normal_side": "credit",
+    "status": "active"
+   },
+   {
+    "account_id": "deposits_ben_usd",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "liability",
+    "normal_side": "credit",
+    "status": "active"
+   },
+   {
+    "account_id": "deposits_cora_usd",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "liability",
+    "normal_side": "credit",
+    "status": "active"
+   },
+   {
+    "account_id": "fee_income_usd",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "income",
+    "normal_side": "credit",
+    "status": "active"
+   },
+   {
+    "account_id": "interest_expense_usd",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "expense",
+    "normal_side": "debit",
+    "status": "active"
+   },
+   {
+    "account_id": "opening_equity_usd",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "equity",
+    "normal_side": "credit",
+    "status": "active"
+   },
+   {
+    "account_id": "unallocated_receipts_usd",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "liability",
+    "normal_side": "credit",
+    "status": "active"
+   },
+   {
+    "account_id": "cash_eur",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "currency": "EUR",
+    "account_type": "asset",
+    "normal_side": "debit",
+    "status": "active"
+   },
+   {
+    "account_id": "deposits_ada_eur",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "currency": "EUR",
+    "account_type": "liability",
+    "normal_side": "credit",
+    "status": "active"
+   },
+   {
+    "account_id": "closed_deposits_usd",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "liability",
+    "normal_side": "credit",
+    "status": "closed"
+   },
+   {
+    "account_id": "other_entity_cash_usd",
+    "ledger_id": "CB-OTHER",
+    "entity_id": "CB-B",
+    "currency": "USD",
+    "account_type": "asset",
+    "normal_side": "debit",
+    "status": "active"
+   }
+  ],
+  {
+   "head": {
+    "stream_id": "CB-GENERAL-EXPORT-V1",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "observed_at": "2026-10-24T12:00:00.000Z",
+    "head_sequence": "5",
+    "receipt_ref": "RECEIPT-HEAD-5"
+   },
+   "checkpoint_registry": []
+  }
+ ],
+ "expected": {
+  "status": "ok",
+  "code": "BITEMPORAL_VIEW",
+  "balance": {
+   "account_id": "deposits_ada_usd",
+   "currency": "USD",
+   "normal_side": "credit",
+   "raw_balance_minor": "-97600",
+   "normal_balance_minor": "97600"
+  },
+  "coverage": {
+   "stream_id": "CB-GENERAL-EXPORT-V1",
+   "receipt_ref": "RECEIPT-HEAD-5",
+   "head_sequence": "5",
+   "validated_through_sequence": "5",
+   "visible_through_sequence": "4",
+   "observed_at": "2026-10-24T12:00:00.000Z"
+  },
+  "trace": [
+   {
+    "group_id": "G-FUNDING",
+    "first_sequence": "1",
+    "last_sequence": "1",
+    "available_at": "2026-10-20T09:02:00.000Z",
+    "selected_journal_ids": [
+     "J-FUNDING"
+    ],
+    "raw_delta_minor": "-100000",
+    "raw_balance_minor": "-100000",
+    "normal_balance_minor": "100000"
+   },
+   {
+    "group_id": "G-WRONG",
+    "first_sequence": "2",
+    "last_sequence": "2",
+    "available_at": "2026-10-20T10:02:00.000Z",
+    "selected_journal_ids": [
+     "J-WRONG-TRANSFER"
+    ],
+    "raw_delta_minor": "2500",
+    "raw_balance_minor": "-97500",
+    "normal_balance_minor": "97500"
+   },
+   {
+    "group_id": "G-CORRECTION",
+    "first_sequence": "3",
+    "last_sequence": "4",
+    "available_at": "2026-10-22T08:02:00.000Z",
+    "selected_journal_ids": [
+     "J-REVERSE-TRANSFER",
+     "J-CORRECT-TRANSFER"
+    ],
+    "raw_delta_minor": "-100",
+    "raw_balance_minor": "-97600",
+    "normal_balance_minor": "97600"
+   }
+  ],
+  "versions": [
+   {
+    "knowledge_from": null,
+    "knowledge_to": "2026-10-20T09:02:00.000Z",
+    "raw_balance_minor": "0",
+    "normal_balance_minor": "0"
+   },
+   {
+    "knowledge_from": "2026-10-20T09:02:00.000Z",
+    "knowledge_to": "2026-10-20T10:02:00.000Z",
+    "raw_balance_minor": "-100000",
+    "normal_balance_minor": "100000"
+   },
+   {
+    "knowledge_from": "2026-10-20T10:02:00.000Z",
+    "knowledge_to": "2026-10-22T08:02:00.000Z",
+    "raw_balance_minor": "-97500",
+    "normal_balance_minor": "97500"
+   },
+   {
+    "knowledge_from": "2026-10-22T08:02:00.000Z",
+    "knowledge_to": null,
+    "raw_balance_minor": "-97600",
+    "normal_balance_minor": "97600"
+   }
+  ]
+ }
+}

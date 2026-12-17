@@ -1,14 +1,16 @@
 ---
 name: fintech-algorithms
-description: Compute market-data, trading and quantitative analytics with the `fintech-algorithms` npm package — 717 zero-dependency TypeScript algorithms covering statistics and financial-mathematics foundations (mean, median, percentiles, standard deviation, correlation, regression, distributions, z-scores, log returns, volatility, drawdown, Sharpe, value at risk), technical indicators (RSI, MACD, moving averages, Bollinger Bands, ATR, OBV, Stochastic), candlestick and chart patterns, market breadth, bar construction from tick data, OHLC validation and cleaning, corporate actions, index and benchmark construction, market microstructure, matching engines, execution and TCA, statistical time series, credit risk and probability of default, classifier and score validation (ROC, AUC, Brier, calibration), on-chain metrics and EPS analytics, volatility and covariance estimation (GARCH, realized variance, Ledoit-Wolf shrinkage), portfolio construction (Markowitz mean-variance, minimum variance, risk parity, Black-Litterman, Kelly). Use when asked to analyse a price series, compute a statistic or summary, compute or explain an indicator, detect a candlestick or chart pattern, build bars from ticks, validate or clean market data, score or validate a model, wire up a market-data provider, or when writing code that needs any of these calculations to be correct rather than approximated.
+description: Compute market-data, trading and quantitative analytics with the `fintech-algorithms` npm package — 776 TypeScript algorithms covering statistics and financial-mathematics foundations (mean, median, percentiles, standard deviation, correlation, regression, distributions, z-scores, log returns, volatility, drawdown, Sharpe, value at risk), technical indicators (RSI, MACD, moving averages, Bollinger Bands, ATR, OBV, Stochastic), candlestick and chart patterns, market breadth, bar construction from tick data, OHLC validation and cleaning, corporate actions, index and benchmark construction, market microstructure, matching engines, execution and TCA, statistical time series, credit risk and probability of default, classifier and score validation (ROC, AUC, Brier, calibration), on-chain metrics and EPS analytics, volatility and covariance estimation (GARCH, realized variance, Ledoit-Wolf shrinkage), portfolio construction (Markowitz mean-variance, minimum variance, risk parity, Black-Litterman, Kelly), factor investing, payment simulation and banking ledger reconciliation. Use when asked to analyse a price series, compute a statistic or summary, compute or explain an indicator, detect a candlestick or chart pattern, build bars from ticks, validate or clean market data, score or validate a model, wire up a market-data provider, or when writing code that needs any of these calculations to be correct rather than approximated.
 metadata:
-  version: 0.13.2
+  version: 0.13.3
 ---
 
 # fintech-algorithms
 
-717 pure functions for market, financial and statistical calculations. Plain arrays and
-objects in, plain values out. Zero runtime dependencies, Node >= 22, ESM.
+776 algorithms for market data, finance, payments and ledger reconciliation.
+Node >= 22.12 supports both ESM and CommonJS. Use `await` for the five ledger
+integrity functions from `D30-F05-A04` through `D30-F05-A08`. Signed checkpoints
+require Web Crypto with Ed25519 support.
 
 **Docs:** https://docs.thefintechbuilder.com ·
 **Authoritative agent guide:** https://docs.thefintechbuilder.com/guides/ai-agents/
@@ -25,11 +27,11 @@ Four rules. Breaking any one produces output that looks right and is wrong.
    across the library: `bollingerBands` returns `percent_b`, `macd` rows return
    `fastEma`. Read the captured example output for that topic. See
    `references/pitfalls.md`.
-3. **State the verification tier** on any numeric claim. `verified` (601 topics)
+3. **State the verification tier** on any numeric claim. `verified` (682 topics)
    means the arithmetic is replayed and asserted on every build against expected
    values the catalog computed with a Python implementation written alongside
    the TypeScript — cross-language parity, not an independent third-party
-   figure. Say it that way if asked. `contract` (74 topics) means the signature
+   figure. Say it that way if asked. `contract` (94 topics) means the signature
    and shape are checked but nothing asserts the numbers.
 4. **Analysis, not advice.** These functions compute quantities. An indicator
    crossing is an observation about a series — not a prediction, not a signal,
@@ -104,7 +106,7 @@ Check the installed version matches the docs with
 overbought" → RSI. "Smooth this" → which moving average, and why that one.
 
 **2. Narrow by archetype before fetching anything.** Five input shapes cover all
-717 topics, and the archetype is on every index line:
+776 topics, and the archetype is on every index line:
 
 | Archetype | Takes | Returns | Count |
 |---|---|---|---|
@@ -112,7 +114,7 @@ overbought" → RSI. "Smooth this" → which moving average, and why that one.
 | `tape-aggregate` | `Trade[]` + config | `Bar[]` | 7 |
 | `row-classify` | rows | one verdict per row | 24 |
 | `snapshot-evaluate` | one snapshot + decision time | one verdict | 6 |
-| `record-transform` | domain-specific | domain-specific | 501 |
+| `record-transform` | domain-specific | domain-specific | 602 |
 
 `record-transform` is the residual bucket — read that topic's own contract.
 Details and executed examples: `references/archetypes.md`.
@@ -196,7 +198,7 @@ the correct answer, not an obstacle to route around.
 
 ## Coverage
 
-19 domains: Financial Mathematics, Statistics, and Data Foundations (120) ·
+22 domains: Financial Mathematics, Statistics, and Data Foundations (120) ·
 Market Data Engineering (31) · Corporate Actions and Security Master Data (20) ·
 Index and Benchmark Engineering (40) · Market Breadth and Internals (28) · Price
 Action and Candlesticks (52) · Technical Indicators (137) · Geometric Chart
@@ -205,10 +207,8 @@ Matching Engines and Venue Logic (21) · Execution and Transaction Cost Analysis
 (9) · Fundamental Analysis and Valuation (52) · Credit Risk and Default (7) ·
 Digital Assets and On-Chain Finance (10) · Model Validation and Backtesting (10)
 · Earnings and Per-Share Analytics (8) · Volatility and Covariance (22) ·
-Portfolio Construction (20).
-
-Technical Indicators, Price Action and Geometric Chart Patterns are complete for
-the first time in 0.13.0 — every topic in the catalog is installable.
+Portfolio Construction (20) · Factor Investing and Asset Pricing (30) ·
+Payments and Money Movement (1) · Banking Ledger and Reconciliation (28).
 
 **Reach for the foundations domain first.** Financial Mathematics, Statistics,
 and Data Foundations is the base layer the rest of the library is built on — one

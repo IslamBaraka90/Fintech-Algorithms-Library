@@ -1,0 +1,208 @@
+{
+ "source": "datasets/cases.json",
+ "case": "accept-original",
+ "python": "process_scheduled_accrual",
+ "args": [
+  {
+   "schema_version": "d30-accrual-state-v1",
+   "ledger_id": "CB-CLOSE-2026",
+   "entity_id": "CB-A",
+   "schedule_id": "OPERATING-ESTIMATE",
+   "currency": "USD",
+   "records": []
+  },
+  {
+   "schema_version": "d30-accrual-command-v1",
+   "ledger_id": "CB-CLOSE-2026",
+   "entity_id": "CB-A",
+   "schedule_id": "OPERATING-ESTIMATE",
+   "currency": "USD",
+   "period": "2026-09",
+   "kind": "accrual",
+   "expected_version": "0",
+   "template_version_id": "TERMS-1",
+   "amount_minor": "25000",
+   "expense_account_id": "operating_accrual_expense_usd",
+   "payable_account_id": "operating_accrual_payable_usd",
+   "journal_id": "J-1",
+   "business_operation_id": "OP-1",
+   "effective_at": "2026-09-30T23:59:59.999Z",
+   "booking_period": "2026-09",
+   "source_available_at": "2026-10-02T10:00:00.000Z"
+  },
+  {
+   "schema_version": "d30-accrual-plan-v1",
+   "ledger_id": "CB-CLOSE-2026",
+   "entity_id": "CB-A",
+   "schedule_id": "OPERATING-ESTIMATE",
+   "currency": "USD",
+   "period_start": "2026-09",
+   "period_end": "2026-10",
+   "template_head": {
+    "schema_version": "d30-accrual-template-head-v1",
+    "source_id": "ESTIMATES",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "schedule_id": "OPERATING-ESTIMATE",
+    "coverage_start": "2026-09",
+    "coverage_end": "2026-12",
+    "head_revision": "1",
+    "observed_at": "2026-12-02T00:00:00.000Z",
+    "receipt_ref": "TEMPLATE-EXPORT"
+   },
+   "template_versions": [
+    {
+     "schema_version": "d30-accrual-template-v1",
+     "source_id": "ESTIMATES",
+     "version_id": "TERMS-1",
+     "revision": "1",
+     "supersedes_revision": null,
+     "effective_period": "2026-09",
+     "available_at": "2026-08-31T12:00:00.000Z",
+     "status": "active",
+     "amount_minor": "25000",
+     "expense_account_id": "operating_accrual_expense_usd",
+     "payable_account_id": "operating_accrual_payable_usd"
+    }
+   ]
+  },
+  {
+   "authorized_scopes": [
+    {
+     "ledger_id": "CB-CLOSE-2026",
+     "entity_id": "CB-A",
+     "schedule_id": "OPERATING-ESTIMATE"
+    }
+   ],
+   "now": "2026-10-02T12:00:00.000Z",
+   "accounts": [
+    {
+     "account_id": "operating_accrual_expense_usd",
+     "ledger_id": "CB-CLOSE-2026",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "expense",
+     "normal_side": "debit",
+     "status": "active"
+    },
+    {
+     "account_id": "operating_accrual_payable_usd",
+     "ledger_id": "CB-CLOSE-2026",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    }
+   ],
+   "open_periods": [
+    "2026-09",
+    "2026-10"
+   ]
+  }
+ ],
+ "expected": {
+  "status": "committed",
+  "code": "SCHEDULED_POSTING_RECORDED",
+  "result": {
+   "instruction_key": {
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "schedule_id": "OPERATING-ESTIMATE",
+    "period": "2026-09",
+    "kind": "accrual"
+   },
+   "version": "1",
+   "recorded_at": "2026-10-02T12:00:00.000Z",
+   "journal": {
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "journal_id": "J-1",
+    "business_operation_id": "OP-1",
+    "currency": "USD",
+    "effective_at": "2026-09-30T23:59:59.999Z",
+    "source_available_at": "2026-10-02T10:00:00.000Z",
+    "booking_period": "2026-09",
+    "schema_version": "d30-journal-v1",
+    "legs": [
+     {
+      "account_id": "operating_accrual_expense_usd",
+      "side": "debit",
+      "amount_minor": "25000"
+     },
+     {
+      "account_id": "operating_accrual_payable_usd",
+      "side": "credit",
+      "amount_minor": "25000"
+     }
+    ]
+   },
+   "original_journal_id": null
+  },
+  "state": {
+   "schema_version": "d30-accrual-state-v1",
+   "ledger_id": "CB-CLOSE-2026",
+   "entity_id": "CB-A",
+   "schedule_id": "OPERATING-ESTIMATE",
+   "currency": "USD",
+   "records": [
+    {
+     "command": {
+      "schema_version": "d30-accrual-command-v1",
+      "ledger_id": "CB-CLOSE-2026",
+      "entity_id": "CB-A",
+      "schedule_id": "OPERATING-ESTIMATE",
+      "currency": "USD",
+      "period": "2026-09",
+      "kind": "accrual",
+      "expected_version": "0",
+      "template_version_id": "TERMS-1",
+      "amount_minor": "25000",
+      "expense_account_id": "operating_accrual_expense_usd",
+      "payable_account_id": "operating_accrual_payable_usd",
+      "journal_id": "J-1",
+      "business_operation_id": "OP-1",
+      "effective_at": "2026-09-30T23:59:59.999Z",
+      "booking_period": "2026-09",
+      "source_available_at": "2026-10-02T10:00:00.000Z"
+     },
+     "result": {
+      "instruction_key": {
+       "ledger_id": "CB-CLOSE-2026",
+       "entity_id": "CB-A",
+       "schedule_id": "OPERATING-ESTIMATE",
+       "period": "2026-09",
+       "kind": "accrual"
+      },
+      "version": "1",
+      "recorded_at": "2026-10-02T12:00:00.000Z",
+      "journal": {
+       "ledger_id": "CB-CLOSE-2026",
+       "entity_id": "CB-A",
+       "journal_id": "J-1",
+       "business_operation_id": "OP-1",
+       "currency": "USD",
+       "effective_at": "2026-09-30T23:59:59.999Z",
+       "source_available_at": "2026-10-02T10:00:00.000Z",
+       "booking_period": "2026-09",
+       "schema_version": "d30-journal-v1",
+       "legs": [
+        {
+         "account_id": "operating_accrual_expense_usd",
+         "side": "debit",
+         "amount_minor": "25000"
+        },
+        {
+         "account_id": "operating_accrual_payable_usd",
+         "side": "credit",
+         "amount_minor": "25000"
+        }
+       ]
+      },
+      "original_journal_id": null
+     }
+    }
+   ]
+  }
+ }
+}

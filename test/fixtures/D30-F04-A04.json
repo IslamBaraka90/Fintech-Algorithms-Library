@@ -1,0 +1,214 @@
+{
+ "source": "datasets/fx-cases.json",
+ "case": "FX01-asset-rate-rise",
+ "python": "propose_fx_revaluation",
+ "args": [
+  {
+   "schema_version": "d30-fx-revaluation-v1",
+   "revaluation_id": "FX-CLOSE-001",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "period": "2026-10",
+   "knowledge_cutoff": "2026-11-02T12:00:00.000Z",
+   "profile": "ias21-ordinary-eur-usd-v1",
+   "rounding": "half-even-target-v1",
+   "account_map": {
+    "valuation_account_id": "eur_position_valuation_usd",
+    "fx_gain_account_id": "fx_gain_usd",
+    "fx_loss_account_id": "fx_loss_usd"
+   }
+  },
+  {
+   "schema_version": "d30-close-source-v1",
+   "evidence_id": "POSITION-CLOSE-001",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "period": "2026-10",
+   "currency": "USD",
+   "basis": "functional-usd",
+   "knowledge_cutoff": "2026-11-02T12:00:00.000Z",
+   "observed_at": "2026-11-03T00:00:00.000Z",
+   "head_sequence": "20",
+   "receipt_ref": "POSITION-RECEIPT-001",
+   "position_id": "EUR-TRADE-001",
+   "position_version_ref": "POSITION-V1",
+   "valuation_account_id": "eur_position_valuation_usd",
+   "native_currency": "EUR",
+   "foreign_quantity_minor": "100000",
+   "carrying_minor": "108000",
+   "raw_balance_minor": "108000",
+   "nature": "asset",
+   "classification": "monetary",
+   "exchangeable": true,
+   "hedge_accounting": false,
+   "net_investment": false,
+   "hyperinflation": false,
+   "available_at": "2026-11-01T08:00:00.000Z",
+   "position_basis_ref": "ORDINARY-MONETARY-POSITION"
+  },
+  [
+   {
+    "schema_version": "d30-fx-rate-version-v1",
+    "source_id": "CEDAR-FX-OBSERVED",
+    "rate_version_id": "RATE-V1",
+    "revision": "1",
+    "supersedes_revision": null,
+    "source_version_ref": "RATE-DOCUMENT-V1",
+    "measurement_at": "2026-10-31T23:59:59.999Z",
+    "available_at": "2026-11-01T08:00:00.000Z",
+    "base_currency": "EUR",
+    "quote_currency": "USD",
+    "rate": {
+     "numerator": "11",
+     "denominator": "10"
+    }
+   }
+  ],
+  {
+   "accounts": [
+    {
+     "account_id": "eur_position_valuation_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "status": "active"
+    },
+    {
+     "account_id": "fx_gain_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "income",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "fx_loss_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "expense",
+     "normal_side": "debit",
+     "status": "active"
+    }
+   ],
+   "rate_head": {
+    "schema_version": "d30-fx-rate-head-v1",
+    "source_id": "CEDAR-FX-OBSERVED",
+    "measurement_at": "2026-10-31T23:59:59.999Z",
+    "observed_at": "2026-11-03T00:00:00.000Z",
+    "head_revision": "1",
+    "receipt_ref": "RATE-HEAD-001"
+   }
+  }
+ ],
+ "expected": {
+  "status": "ok",
+  "code": "FX_REVALUATION_CALCULATED",
+  "scope": {
+   "revaluation_id": "FX-CLOSE-001",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "period": "2026-10",
+   "currency": "USD",
+   "basis": "functional-usd",
+   "measurement_at": "2026-10-31T23:59:59.999Z",
+   "knowledge_cutoff": "2026-11-02T12:00:00.000Z"
+  },
+  "position_snapshot": {
+   "schema_version": "d30-close-source-v1",
+   "evidence_id": "POSITION-CLOSE-001",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "period": "2026-10",
+   "currency": "USD",
+   "basis": "functional-usd",
+   "knowledge_cutoff": "2026-11-02T12:00:00.000Z",
+   "observed_at": "2026-11-03T00:00:00.000Z",
+   "head_sequence": "20",
+   "receipt_ref": "POSITION-RECEIPT-001",
+   "position_id": "EUR-TRADE-001",
+   "position_version_ref": "POSITION-V1",
+   "valuation_account_id": "eur_position_valuation_usd",
+   "native_currency": "EUR",
+   "foreign_quantity_minor": "100000",
+   "carrying_minor": "108000",
+   "raw_balance_minor": "108000",
+   "nature": "asset",
+   "classification": "monetary",
+   "exchangeable": true,
+   "hedge_accounting": false,
+   "net_investment": false,
+   "hyperinflation": false,
+   "available_at": "2026-11-01T08:00:00.000Z",
+   "position_basis_ref": "ORDINARY-MONETARY-POSITION"
+  },
+  "selected_rate": {
+   "schema_version": "d30-fx-rate-version-v1",
+   "source_id": "CEDAR-FX-OBSERVED",
+   "rate_version_id": "RATE-V1",
+   "revision": "1",
+   "supersedes_revision": null,
+   "source_version_ref": "RATE-DOCUMENT-V1",
+   "measurement_at": "2026-10-31T23:59:59.999Z",
+   "available_at": "2026-11-01T08:00:00.000Z",
+   "base_currency": "EUR",
+   "quote_currency": "USD",
+   "rate": {
+    "numerator": "11",
+    "denominator": "10"
+   }
+  },
+  "coverage": {
+   "source_id": "CEDAR-FX-OBSERVED",
+   "receipt_ref": "RATE-HEAD-001",
+   "observed_at": "2026-11-03T00:00:00.000Z",
+   "head_revision": "1",
+   "validated_through_revision": "1",
+   "visible_through_revision": "1"
+  },
+  "calculation": {
+   "foreign_quantity_minor": "100000",
+   "carrying_before_minor": "108000",
+   "normalized_usd_per_eur": {
+    "numerator": "11",
+    "denominator": "10"
+   },
+   "exact_target_minor": {
+    "numerator": "110000",
+    "denominator": "1"
+   },
+   "rounded_target_minor": "110000",
+   "rounding_residual_minor": {
+    "numerator": "0",
+    "denominator": "1"
+   },
+   "adjustment_minor": "2000",
+   "gain_loss": "gain",
+   "foreign_quantity_after_minor": "100000"
+  },
+  "proposal": {
+   "status": "ready",
+   "code": "POSTING_PROPOSAL",
+   "currency": "USD",
+   "booking_period": "2026-10",
+   "effective_at": "2026-10-31T23:59:59.999Z",
+   "source_available_at": "2026-11-01T08:00:00.000Z",
+   "amount_minor": "2000",
+   "legs": [
+    {
+     "account_id": "eur_position_valuation_usd",
+     "side": "debit",
+     "amount_minor": "2000"
+    },
+    {
+     "account_id": "fx_gain_usd",
+     "side": "credit",
+     "amount_minor": "2000"
+    }
+   ]
+  }
+ }
+}

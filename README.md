@@ -8,9 +8,13 @@
 [![types included](https://img.shields.io/badge/types-included-blue.svg)](https://www.typescriptlang.org/)
 [![license](https://img.shields.io/npm/l/fintech-algorithms.svg)](LICENSE)
 
-**Corporate actions, index construction, market breadth, market microstructure,
-matching engines, execution algorithms and technical indicators — as plain
-TypeScript functions with zero dependencies.**
+**TypeScript algorithms for market data, investing, payments and banking
+ledgers with no runtime dependency installs.**
+
+The ledger integrity examples for `D30-F05-A04` through `D30-F05-A08` use
+`await`. Signed checkpoints require Web Crypto with Ed25519 support. The
+package includes code from `@noble/curves` and `@noble/hashes` under the
+licenses in [vendor/NOTICES.txt](vendor/NOTICES.txt).
 
 📖 **[Documentation → docs.thefintechbuilder.com](https://docs.thefintechbuilder.com)**
 — a reference page for every algorithm, with a worked example whose output was
@@ -158,9 +162,14 @@ and `require(esm)` is unflagged from 22.12 onward.
 ## Verified against published worked examples
 
 <!-- coverage:start -->
-**503 of 597 topics** have their arithmetic replayed and asserted on every build
+The package ships **776 topics**. Tests compare results with reference values for **692**.
+The index below excludes 120 shared foundations topics.
+
+**562 of 656 topics** have their arithmetic replayed and asserted on every build
 (145 via `{ input, expected }`, 143 via a separate input and expected-output
-pair, 11 via row fixtures, 30 via bar/checkpoint fixtures).
+pair, 11 via row fixtures, 30 via bar/checkpoint fixtures,
+152 via native-port fixtures, 22 via scenario lists and
+59 via ordered Python reference calls).
 
 Worth being precise about what that proves. The expected values come from the
 catalog, computed by a Python implementation written alongside the TypeScript
@@ -204,7 +213,7 @@ Every topic is an instance of one of five archetypes:
 <!-- shapes:start -->
 | Archetype | Signature | Count | Example |
 |---|---|--:|---|
-| `record-transform` | `(input) → output` | 423 | backward-split-adjustment |
+| `record-transform` | `(input) → output` | 482 | backward-split-adjustment |
 | `series-transform` | `(values, ...params) → (number\|null)[]` | 137 | ema, rsi, macd |
 | `row-classify` | `(rows, config?) → verdict[]` | 24 | ohlc-consistency-validator |
 | `tape-aggregate` | `(trades, config) → bar[]` | 7 | time-bars, volume-bars |
@@ -247,7 +256,7 @@ than something to browse, so it is documented and exported but deliberately not
 listed here. `topics.length` counts everything.
 
 <!-- stats:start -->
-**597 topics** · 18 domains · 78 families
+**656 topics** · 21 domains · 89 families
 
 | Domain | Topics | Families | Name |
 |---|--:|--:|---|
@@ -264,9 +273,12 @@ listed here. `topics.length` counts everything.
 | D12 | 21 | 4 | Matching Engines and Venue Logic |
 | D13 | 9 | 2 | Execution and Transaction Cost Analysis |
 | D14 | 20 | 4 | Portfolio Construction |
+| D17 | 30 | 5 | Factor Investing and Asset Pricing |
 | D18 | 52 | 6 | Fundamental Analysis and Valuation |
 | D21 | 7 | 1 | Credit Risk and Default |
 | D25 | 10 | 2 | Digital Assets and On-Chain Finance |
+| D28 | 1 | 1 | Payments and Money Movement |
+| D30 | 28 | 5 | Banking Ledger and Reconciliation |
 | D40 | 10 | 1 | Model Validation and Backtesting |
 | D46 | 8 | 2 | Earnings and Per-Share Analytics |
 <!-- stats:end -->
@@ -450,6 +462,19 @@ tier, diagrams and source.
 **Practical Constraints** — [Turnover-Constrained Optimization](https://docs.thefintechbuilder.com/portfolio-construction/practical-constraints/turnover-constrained-optimization/) · [Transaction-Cost-Aware Optimization](https://docs.thefintechbuilder.com/portfolio-construction/practical-constraints/transaction-cost-aware-optimization/) · [Cardinality-Constrained Portfolio](https://docs.thefintechbuilder.com/portfolio-construction/practical-constraints/cardinality-constrained-portfolio/) · [Long/Short Gross-Net Constraints](https://docs.thefintechbuilder.com/portfolio-construction/practical-constraints/long-short-gross-net-constraints/) · [Tax-Aware Portfolio Optimization](https://docs.thefintechbuilder.com/portfolio-construction/practical-constraints/tax-aware-portfolio-optimization/)
 
 
+### D17 — Factor Investing and Asset Pricing · 30 topics
+
+**Asset-Pricing Models** — [CAPM Beta](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/asset-pricing-models/capm-beta/) · [Fama-French Three-Factor Model](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/asset-pricing-models/fama-french-three-factor-model/) · [Carhart Four-Factor Model](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/asset-pricing-models/carhart-four-factor-model/) · [Fama-French Five-Factor Model](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/asset-pricing-models/fama-french-five-factor-model/) · [Arbitrage Pricing Theory](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/asset-pricing-models/arbitrage-pricing-theory/)
+
+**Cross-Sectional Factors** — [Value Factor Score](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/cross-sectional-factors/value-factor-score/) · [Size Factor Score](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/cross-sectional-factors/size-factor-score/) · [Momentum Factor Score](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/cross-sectional-factors/momentum-factor-score/) · [Quality Factor Score](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/cross-sectional-factors/quality-factor-score/) · [Low-Volatility Factor Score](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/cross-sectional-factors/low-volatility-factor-score/) · [Profitability Factor Score](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/cross-sectional-factors/profitability-factor-score/)
+
+**Factor Construction** — [Quantile Portfolio Sort](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/factor-construction/quantile-portfolio-sort/) · [Z-Score Composite Factor](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/factor-construction/z-score-composite-factor/) · [Sector-Neutral Factor](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/factor-construction/sector-neutral-factor/) · [Beta-Neutral Factor](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/factor-construction/beta-neutral-factor/) · [Residualized Factor](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/factor-construction/residualized-factor/) · [Winsorized Rank Factor](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/factor-construction/winsorized-rank-factor/)
+
+**Factor Evaluation** — [Information Coefficient](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/factor-evaluation/information-coefficient/) · [Rank Information Coefficient](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/factor-evaluation/rank-information-coefficient/) · [Factor Turnover](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/factor-evaluation/factor-turnover/) · [Quantile Spread Return](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/factor-evaluation/quantile-spread-return/) · [Factor Decay Curve](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/factor-evaluation/factor-decay-curve/)
+
+**Market Efficiency and Behavioral Dynamics** — [Variance-Ratio Random-Walk Test](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/variance-ratio-random-walk-test/) · [Runs Test for Return Independence](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/runs-test-for-return-independence/) · [Martingale-Difference Dependence Tests](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/martingale-difference-dependence-tests/) · [Momentum and Reversal Horizon Decomposition](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/momentum-and-reversal-horizon-decomposition/) · [Cross-Sectional Herding Detection](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/cross-sectional-herding-detection/) · [Overreaction and Underreaction Event Analysis](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/overreaction-and-underreaction-event-analysis/) · [Extrapolative-Expectations Proxy Construction](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/extrapolative-expectations-proxy-construction/) · [Adaptive-Markets Predictability Stability Test](https://docs.thefintechbuilder.com/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/adaptive-markets-predictability-stability-test/)
+
+
 ### D18 — Fundamental Analysis and Valuation · 52 topics
 
 **Statement Ratios** — [DuPont Decomposition](https://docs.thefintechbuilder.com/fundamental-analysis-and-valuation/statement-ratios/dupont-decomposition/) · [ROIC Calculation](https://docs.thefintechbuilder.com/fundamental-analysis-and-valuation/statement-ratios/roic-calculation/) · [Cash Conversion Cycle](https://docs.thefintechbuilder.com/fundamental-analysis-and-valuation/statement-ratios/cash-conversion-cycle/) · [Interest-Coverage Ratio](https://docs.thefintechbuilder.com/fundamental-analysis-and-valuation/statement-ratios/interest-coverage-ratio/) · [Net-Debt/EBITDA](https://docs.thefintechbuilder.com/fundamental-analysis-and-valuation/statement-ratios/net-debt-ebitda/) · [Common-Size Statements](https://docs.thefintechbuilder.com/fundamental-analysis-and-valuation/statement-ratios/common-size-statements/)
@@ -475,6 +500,24 @@ tier, diagrams and source.
 **AMM Pricing** — [Constant-Product AMM](https://docs.thefintechbuilder.com/digital-assets-and-on-chain-finance/amm-pricing/constant-product-amm/) · [Constant-Sum AMM](https://docs.thefintechbuilder.com/digital-assets-and-on-chain-finance/amm-pricing/constant-sum-amm/) · [StableSwap Invariant](https://docs.thefintechbuilder.com/digital-assets-and-on-chain-finance/amm-pricing/stableswap-invariant/) · [Weighted-Product AMM](https://docs.thefintechbuilder.com/digital-assets-and-on-chain-finance/amm-pricing/weighted-product-amm/) · [Concentrated-Liquidity Position](https://docs.thefintechbuilder.com/digital-assets-and-on-chain-finance/amm-pricing/concentrated-liquidity-position/)
 
 **Liquidity and Liquidation** — [Impermanent-Loss Calculation](https://docs.thefintechbuilder.com/digital-assets-and-on-chain-finance/liquidity-and-liquidation/impermanent-loss-calculation/) · [Liquidity-Provider Fee APR](https://docs.thefintechbuilder.com/digital-assets-and-on-chain-finance/liquidity-and-liquidation/liquidity-provider-fee-apr/) · [Collateral-Health Factor](https://docs.thefintechbuilder.com/digital-assets-and-on-chain-finance/liquidity-and-liquidation/collateral-health-factor/) · [Liquidation-Price Calculation](https://docs.thefintechbuilder.com/digital-assets-and-on-chain-finance/liquidity-and-liquidation/liquidation-price-calculation/) · [Liquidation Waterfall](https://docs.thefintechbuilder.com/digital-assets-and-on-chain-finance/liquidity-and-liquidation/liquidation-waterfall/)
+
+
+### D28 — Payments and Money Movement · 1 topics
+
+**Retry and Recovery** — [Idempotent Payment Deduplication](https://docs.thefintechbuilder.com/payments-and-money-movement/retry-and-recovery/idempotent-payment-deduplication/)
+
+
+### D30 — Banking Ledger and Reconciliation · 28 topics
+
+**Ledger Posting** — [Double-Entry Posting Engine](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/ledger-posting/double-entry-posting-engine/) · [Idempotent Journal Posting](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/ledger-posting/idempotent-journal-posting/) · [Event-Sourced Balance Fold](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/ledger-posting/event-sourced-balance-fold/) · [Available/Ledger Balance Calculation](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/ledger-posting/available-ledger-balance-calculation/) · [Pending-Transaction Reservation](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/ledger-posting/pending-transaction-reservation/)
+
+**Interest and Fees** — [Daily Simple Interest Accrual](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/interest-and-fees/daily-simple-interest-accrual/) · [Compound Interest Accrual](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/interest-and-fees/compound-interest-accrual/) · [Average-Daily-Balance Interest](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/interest-and-fees/average-daily-balance-interest/) · [Tiered Fee Calculation](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/interest-and-fees/tiered-fee-calculation/) · [Minimum-Balance Fee](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/interest-and-fees/minimum-balance-fee/)
+
+**Reconciliation** — [Exact Reference Match](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/reconciliation/exact-reference-match/) · [Fuzzy Transaction Match](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/reconciliation/fuzzy-transaction-match/) · [Many-to-Many Reconciliation](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/reconciliation/many-to-many-reconciliation/) · [Suspense-Account Resolution](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/reconciliation/suspense-account-resolution/) · [Balance-Proof Algorithm](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/reconciliation/balance-proof-algorithm/)
+
+**Period Close** — [Accrual/Reversal Scheduler](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/period-close/accrual-reversal-scheduler/) · [Trial-Balance Validation](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/period-close/trial-balance-validation/) · [Intercompany Elimination](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/period-close/intercompany-elimination/) · [FX Revaluation Posting](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/period-close/fx-revaluation-posting/) · [Period-Lock Control](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/period-close/period-lock-control/)
+
+**Tamper-Evident Ledger Integrity** — [Append-Only Journal Enforcement](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/append-only-journal-enforcement/) · [Correcting and Reversing Entry Algorithm](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/correcting-and-reversing-entry-algorithm/) · [Bitemporal Ledger Versioning](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/bitemporal-ledger-versioning/) · [Hash-Chained Journal](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/hash-chained-journal/) · [Merkle-Batched Journal Commitment](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/merkle-batched-journal-commitment/) · [Signed Ledger Checkpoint](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/signed-ledger-checkpoint/) · [External WORM/Blockchain Anchor](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/external-worm-blockchain-anchor/) · [End-to-End Ledger Integrity Verification](https://docs.thefintechbuilder.com/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/end-to-end-ledger-integrity-verification/)
 
 
 ### D40 — Model Validation and Backtesting · 10 topics

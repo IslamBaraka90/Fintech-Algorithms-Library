@@ -108,9 +108,14 @@ const shapesBlock = [
 ].join("\n");
 
 const coverageBlock = [
+  `The package ships **${rows.length} topics**. Tests compare results with reference values for **${manifest.topics.filter(t => t.fixture).length}**.`,
+  `The index below excludes ${rows.length - documented.length} shared foundations topics.`,
+  ``,
   `**${verified} of ${documented.length} topics** have their arithmetic replayed and asserted on every build`,
   `(${conventions.A ?? 0} via \`{ input, expected }\`, ${conventions.D ?? 0} via a separate input and expected-output`,
-  `pair, ${conventions.B ?? 0} via row fixtures, ${conventions.C ?? 0} via bar/checkpoint fixtures).`,
+  `pair, ${conventions.B ?? 0} via row fixtures, ${conventions.C ?? 0} via bar/checkpoint fixtures,`,
+  `${conventions.E ?? 0} via native-port fixtures, ${conventions.F ?? 0} via scenario lists and`,
+  `${conventions.G ?? 0} via ordered Python reference calls).`,
   ``,
   `Worth being precise about what that proves. The expected values come from the`,
   `catalog, computed by a Python implementation written alongside the TypeScript`,

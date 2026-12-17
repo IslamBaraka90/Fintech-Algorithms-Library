@@ -4,34 +4,17 @@
 
 | | |
 |---|---|
-| Topics | **717** · 19 domains · 90 families |
-| Verified arithmetic | **623 / 717** replayed and asserted on every build |
-| `api:` contracts | **717 / 717** |
-| Worked examples | **717 / 717**, every one executed |
+| Topics | **776** · 22 domains · 101 families |
+| Verified arithmetic | **682 / 776** replayed and asserted on every build |
+| `api:` contracts | **776 / 776** |
+| Worked examples | **776 / 776**, every one executed |
 | Build | `tsc` clean |
-| Tests | **1,352 pass, 0 fail** |
-| Published | `0.13.1` on npm; `main` is ahead — see [CHANGELOG.md](CHANGELOG.md) |
-| Held back | none |
+| Tests | **1,470 pass, 0 fail** |
+| Release | [0.13.3](CHANGELOG.md) |
 
-**The catalog and the package now hold the same set.** Every domain either ships
-or is refused by a gate that prints its reason, and nothing is currently refused.
-That is a first, and it is the thing that makes the release worth cutting.
-
-## Ready to release
-
-`0.13.2` is written and waiting for a tag. It adds the Portfolio Construction
-domain. Nothing is removed or renamed, so it is a patch by the rule at the top
-of the changelog.
-
-```bash
-npm run verify
-npm version patch
-git push origin main --follow-tags
-```
-
-That is the only trigger. CI re-verifies, packs, smoke-tests the tarball from
-ESM and CommonJS, publishes with provenance, creates a GitHub Release from the
-changelog section, and asks the reference site to rebuild.
+All 776 topics in the release manifest resolve through the package.
+The 59 additions include 30 factor investing topics, one payment simulation
+and 28 banking ledger topics. All 59 have Python reference results.
 
 ## What is actually left
 

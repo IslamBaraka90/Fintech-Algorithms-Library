@@ -1,0 +1,618 @@
+{
+ "source": "datasets/cases.json",
+ "case": "F01-full35-threshold-met",
+ "python": "calculate_minimum_balance_fee",
+ "args": [
+  {
+   "schema_version": "d30-minimum-balance-fee-v1",
+   "calculation_id": "CALC-MINIMUM-EXAMPLE",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_product_usd",
+   "currency": "USD",
+   "account_type": "liability",
+   "normal_side": "credit",
+   "period_start": "2026-10-01",
+   "period_end": "2026-11-05",
+   "knowledge_cutoff": "2026-11-05T12:00:00.000Z",
+   "opened_at": "2026-09-01T00:00:00.000Z",
+   "closed_at": null,
+   "policy": {
+    "policy_version_id": "CEDAR-MINIMUM-V1",
+    "fee_kind": "minimum-balance",
+    "threshold_minor": "75000",
+    "fee_minor": "250",
+    "allowed_low_days": "0",
+    "effective_from": "2026-01-01",
+    "effective_until": "2027-01-01",
+    "available_at": "2025-12-31T12:00:00.000Z"
+   },
+   "waiver": null,
+   "days": [
+    {
+     "date": "2026-10-01",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-02T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261001"
+    },
+    {
+     "date": "2026-10-02",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-03T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261002"
+    },
+    {
+     "date": "2026-10-03",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-04T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261003"
+    },
+    {
+     "date": "2026-10-04",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-05T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261004"
+    },
+    {
+     "date": "2026-10-05",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-06T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261005"
+    },
+    {
+     "date": "2026-10-06",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-07T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261006"
+    },
+    {
+     "date": "2026-10-07",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-08T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261007"
+    },
+    {
+     "date": "2026-10-08",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-09T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261008"
+    },
+    {
+     "date": "2026-10-09",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-10T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261009"
+    },
+    {
+     "date": "2026-10-10",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-11T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261010"
+    },
+    {
+     "date": "2026-10-11",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-12T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261011"
+    },
+    {
+     "date": "2026-10-12",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-13T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261012"
+    },
+    {
+     "date": "2026-10-13",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-14T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261013"
+    },
+    {
+     "date": "2026-10-14",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-15T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261014"
+    },
+    {
+     "date": "2026-10-15",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-16T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261015"
+    },
+    {
+     "date": "2026-10-16",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-17T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261016"
+    },
+    {
+     "date": "2026-10-17",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-18T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261017"
+    },
+    {
+     "date": "2026-10-18",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-19T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261018"
+    },
+    {
+     "date": "2026-10-19",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-20T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261019"
+    },
+    {
+     "date": "2026-10-20",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-21T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261020"
+    },
+    {
+     "date": "2026-10-21",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-22T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261021"
+    },
+    {
+     "date": "2026-10-22",
+     "balance_minor": "97600",
+     "balance_available_at": "2026-10-23T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261022"
+    },
+    {
+     "date": "2026-10-23",
+     "balance_minor": "97600",
+     "balance_available_at": "2026-10-24T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261023"
+    },
+    {
+     "date": "2026-10-24",
+     "balance_minor": "85600",
+     "balance_available_at": "2026-10-25T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261024"
+    },
+    {
+     "date": "2026-10-25",
+     "balance_minor": "85600",
+     "balance_available_at": "2026-10-26T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261025"
+    },
+    {
+     "date": "2026-10-26",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-10-27T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261026"
+    },
+    {
+     "date": "2026-10-27",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-10-28T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261027"
+    },
+    {
+     "date": "2026-10-28",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-10-29T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261028"
+    },
+    {
+     "date": "2026-10-29",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-10-30T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261029"
+    },
+    {
+     "date": "2026-10-30",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-10-31T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261030"
+    },
+    {
+     "date": "2026-10-31",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-01T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261031"
+    },
+    {
+     "date": "2026-11-01",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-02T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261101"
+    },
+    {
+     "date": "2026-11-02",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-03T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261102"
+    },
+    {
+     "date": "2026-11-03",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-04T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261103"
+    },
+    {
+     "date": "2026-11-04",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-05T00:00:01.000Z",
+     "balance_receipt_ref": "PRODUCT-DATE-20261104"
+    }
+   ]
+  }
+ ],
+ "expected": {
+  "status": "ok",
+  "code": "THRESHOLD_MET",
+  "decision": {
+   "calculation_id": "CALC-MINIMUM-EXAMPLE",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_product_usd",
+   "currency": "USD",
+   "period_start": "2026-10-01",
+   "period_end": "2026-11-05",
+   "knowledge_cutoff": "2026-11-05T12:00:00.000Z",
+   "fee_kind": "minimum-balance",
+   "policy_version_id": "CEDAR-MINIMUM-V1",
+   "day_count_value": "35",
+   "balance_sum_minor": "3222400",
+   "minimum_balance_minor": "75600",
+   "minimum_balance_dates": [
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-10-31",
+    "2026-11-01",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04"
+   ],
+   "average_balance_exact": {
+    "numerator": "644480",
+    "denominator": "7"
+   },
+   "threshold_minor": "75000",
+   "fee_minor": "250",
+   "low_balance_dates": [],
+   "low_day_count": "0",
+   "allowed_low_days": "0",
+   "amount_minor": "0",
+   "waiver": null
+  },
+  "trace": [
+   {
+    "date": "2026-10-01",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-02T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261001",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-02",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-03T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261002",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-03",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-04T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261003",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-04",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-05T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261004",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-05",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-06T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261005",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-06",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-07T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261006",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-07",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-08T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261007",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-08",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-09T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261008",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-09",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-10T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261009",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-10",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-11T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261010",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-11",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-12T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261011",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-12",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-13T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261012",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-13",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-14T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261013",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-14",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-15T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261014",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-15",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-16T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261015",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-16",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-17T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261016",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-17",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-18T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261017",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-18",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-19T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261018",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-19",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-20T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261019",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-20",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-21T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261020",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-21",
+    "balance_minor": "100000",
+    "balance_available_at": "2026-10-22T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261021",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "100000"
+   },
+   {
+    "date": "2026-10-22",
+    "balance_minor": "97600",
+    "balance_available_at": "2026-10-23T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261022",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "97600"
+   },
+   {
+    "date": "2026-10-23",
+    "balance_minor": "97600",
+    "balance_available_at": "2026-10-24T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261023",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "97600"
+   },
+   {
+    "date": "2026-10-24",
+    "balance_minor": "85600",
+    "balance_available_at": "2026-10-25T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261024",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "85600"
+   },
+   {
+    "date": "2026-10-25",
+    "balance_minor": "85600",
+    "balance_available_at": "2026-10-26T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261025",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "85600"
+   },
+   {
+    "date": "2026-10-26",
+    "balance_minor": "75600",
+    "balance_available_at": "2026-10-27T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261026",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "75600"
+   },
+   {
+    "date": "2026-10-27",
+    "balance_minor": "75600",
+    "balance_available_at": "2026-10-28T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261027",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "75600"
+   },
+   {
+    "date": "2026-10-28",
+    "balance_minor": "75600",
+    "balance_available_at": "2026-10-29T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261028",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "75600"
+   },
+   {
+    "date": "2026-10-29",
+    "balance_minor": "75600",
+    "balance_available_at": "2026-10-30T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261029",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "75600"
+   },
+   {
+    "date": "2026-10-30",
+    "balance_minor": "75600",
+    "balance_available_at": "2026-10-31T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261030",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "75600"
+   },
+   {
+    "date": "2026-10-31",
+    "balance_minor": "75600",
+    "balance_available_at": "2026-11-01T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261031",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "75600"
+   },
+   {
+    "date": "2026-11-01",
+    "balance_minor": "75600",
+    "balance_available_at": "2026-11-02T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261101",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "75600"
+   },
+   {
+    "date": "2026-11-02",
+    "balance_minor": "75600",
+    "balance_available_at": "2026-11-03T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261102",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "75600"
+   },
+   {
+    "date": "2026-11-03",
+    "balance_minor": "75600",
+    "balance_available_at": "2026-11-04T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261103",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "75600"
+   },
+   {
+    "date": "2026-11-04",
+    "balance_minor": "75600",
+    "balance_available_at": "2026-11-05T00:00:01.000Z",
+    "balance_receipt_ref": "PRODUCT-DATE-20261104",
+    "is_low": false,
+    "cumulative_low_days": "0",
+    "running_minimum_minor": "75600"
+   }
+  ],
+  "posting_proposal": {
+   "schema_version": "d30-minimum-balance-fee-proposal-v1",
+   "calculation_id": "CALC-MINIMUM-EXAMPLE",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_product_usd",
+   "currency": "USD",
+   "period_start": "2026-10-01",
+   "period_end": "2026-11-05",
+   "knowledge_cutoff": "2026-11-05T12:00:00.000Z",
+   "status": "zero",
+   "amount_minor": "0",
+   "legs": []
+  }
+ }
+}

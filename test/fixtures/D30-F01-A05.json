@@ -1,0 +1,430 @@
+{
+ "source": "datasets/reservation-cases.json",
+ "case": "canonical-no-double-subtraction",
+ "python": "transition",
+ "args": [
+  {
+   "schema_version": "d30-reservation-state-v1",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_ada_usd",
+   "currency": "USD",
+   "opening_balance_minor": "97600",
+   "holds": [],
+   "operations": [],
+   "events": [],
+   "event_sequence": "0",
+   "last_recorded_at": "0001-01-01T00:00:00.000Z",
+   "journal_state": {
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "accounts": [
+     {
+      "account_id": "cash_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "asset",
+      "normal_side": "debit",
+      "status": "active"
+     },
+     {
+      "account_id": "deposits_ada_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "deposits_ben_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "deposits_cora_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "fee_income_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "income",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "interest_expense_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "expense",
+      "normal_side": "debit",
+      "status": "active"
+     },
+     {
+      "account_id": "opening_equity_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "equity",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "unallocated_receipts_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "cash_eur",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "EUR",
+      "account_type": "asset",
+      "normal_side": "debit",
+      "status": "active"
+     },
+     {
+      "account_id": "deposits_ada_eur",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "EUR",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "closed_deposits_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "closed"
+     },
+     {
+      "account_id": "other_entity_cash_usd",
+      "ledger_id": "CB-OTHER",
+      "entity_id": "CB-B",
+      "currency": "USD",
+      "account_type": "asset",
+      "normal_side": "debit",
+      "status": "active"
+     },
+     {
+      "account_id": "card_settlement_payable_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "active"
+     }
+    ],
+    "last_sequence": "0",
+    "last_recorded_at": "0001-01-01T00:00:00.000Z",
+    "journals": []
+   }
+  },
+  {
+   "schema_version": "d30-reservation-command-v1",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_ada_usd",
+   "currency": "USD",
+   "hold_id": "H1",
+   "hold_operation_id": "HOP-R1",
+   "action": "reserve",
+   "amount_minor": "30000",
+   "expires_at": "2026-10-22T12:00:00.000Z"
+  },
+  {
+   "recorded_at": "2026-10-22T10:00:00.000Z",
+   "open_periods": [
+    "2026-10"
+   ],
+   "allow_current_period_adjustment": false,
+   "adjustment_reason": ""
+  }
+ ],
+ "expected": {
+  "status": "committed",
+  "reason": null,
+  "result": {
+   "hold": {
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "account_id": "deposits_ada_usd",
+    "currency": "USD",
+    "hold_id": "H1",
+    "original_minor": "30000",
+    "captured_minor": "0",
+    "released_minor": "0",
+    "remaining_minor": "30000",
+    "created_at": "2026-10-22T10:00:00.000Z",
+    "updated_at": "2026-10-22T10:00:00.000Z",
+    "expires_at": "2026-10-22T12:00:00.000Z",
+    "version": "1",
+    "status": "active"
+   },
+   "hold_event_sequence": "1",
+   "recorded_at": "2026-10-22T10:00:00.000Z",
+   "journal": null,
+   "availability": {
+    "posted_balance_minor": "97600",
+    "reserved_minor": "30000",
+    "available_minor": "67600",
+    "spendable_minor": "67600",
+    "shortfall_minor": "0"
+   }
+  },
+  "state": {
+   "schema_version": "d30-reservation-state-v1",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_ada_usd",
+   "currency": "USD",
+   "opening_balance_minor": "97600",
+   "holds": [
+    {
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "account_id": "deposits_ada_usd",
+     "currency": "USD",
+     "hold_id": "H1",
+     "original_minor": "30000",
+     "captured_minor": "0",
+     "released_minor": "0",
+     "remaining_minor": "30000",
+     "created_at": "2026-10-22T10:00:00.000Z",
+     "updated_at": "2026-10-22T10:00:00.000Z",
+     "expires_at": "2026-10-22T12:00:00.000Z",
+     "version": "1",
+     "status": "active"
+    }
+   ],
+   "operations": [
+    {
+     "command": {
+      "schema_version": "d30-reservation-command-v1",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "account_id": "deposits_ada_usd",
+      "currency": "USD",
+      "hold_id": "H1",
+      "hold_operation_id": "HOP-R1",
+      "action": "reserve",
+      "amount_minor": "30000",
+      "expires_at": "2026-10-22T12:00:00.000Z"
+     },
+     "result": {
+      "hold": {
+       "ledger_id": "CB-GENERAL",
+       "entity_id": "CB-A",
+       "account_id": "deposits_ada_usd",
+       "currency": "USD",
+       "hold_id": "H1",
+       "original_minor": "30000",
+       "captured_minor": "0",
+       "released_minor": "0",
+       "remaining_minor": "30000",
+       "created_at": "2026-10-22T10:00:00.000Z",
+       "updated_at": "2026-10-22T10:00:00.000Z",
+       "expires_at": "2026-10-22T12:00:00.000Z",
+       "version": "1",
+       "status": "active"
+      },
+      "hold_event_sequence": "1",
+      "recorded_at": "2026-10-22T10:00:00.000Z",
+      "journal": null,
+      "availability": {
+       "posted_balance_minor": "97600",
+       "reserved_minor": "30000",
+       "available_minor": "67600",
+       "spendable_minor": "67600",
+       "shortfall_minor": "0"
+      }
+     }
+    }
+   ],
+   "events": [
+    {
+     "hold_operation_id": "HOP-R1",
+     "action": "reserve",
+     "result": {
+      "hold": {
+       "ledger_id": "CB-GENERAL",
+       "entity_id": "CB-A",
+       "account_id": "deposits_ada_usd",
+       "currency": "USD",
+       "hold_id": "H1",
+       "original_minor": "30000",
+       "captured_minor": "0",
+       "released_minor": "0",
+       "remaining_minor": "30000",
+       "created_at": "2026-10-22T10:00:00.000Z",
+       "updated_at": "2026-10-22T10:00:00.000Z",
+       "expires_at": "2026-10-22T12:00:00.000Z",
+       "version": "1",
+       "status": "active"
+      },
+      "hold_event_sequence": "1",
+      "recorded_at": "2026-10-22T10:00:00.000Z",
+      "journal": null,
+      "availability": {
+       "posted_balance_minor": "97600",
+       "reserved_minor": "30000",
+       "available_minor": "67600",
+       "spendable_minor": "67600",
+       "shortfall_minor": "0"
+      }
+     }
+    }
+   ],
+   "event_sequence": "1",
+   "last_recorded_at": "2026-10-22T10:00:00.000Z",
+   "journal_state": {
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "accounts": [
+     {
+      "account_id": "cash_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "asset",
+      "normal_side": "debit",
+      "status": "active"
+     },
+     {
+      "account_id": "deposits_ada_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "deposits_ben_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "deposits_cora_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "fee_income_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "income",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "interest_expense_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "expense",
+      "normal_side": "debit",
+      "status": "active"
+     },
+     {
+      "account_id": "opening_equity_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "equity",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "unallocated_receipts_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "cash_eur",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "EUR",
+      "account_type": "asset",
+      "normal_side": "debit",
+      "status": "active"
+     },
+     {
+      "account_id": "deposits_ada_eur",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "EUR",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "active"
+     },
+     {
+      "account_id": "closed_deposits_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "closed"
+     },
+     {
+      "account_id": "other_entity_cash_usd",
+      "ledger_id": "CB-OTHER",
+      "entity_id": "CB-B",
+      "currency": "USD",
+      "account_type": "asset",
+      "normal_side": "debit",
+      "status": "active"
+     },
+     {
+      "account_id": "card_settlement_payable_usd",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "account_type": "liability",
+      "normal_side": "credit",
+      "status": "active"
+     }
+    ],
+    "last_sequence": "0",
+    "last_recorded_at": "0001-01-01T00:00:00.000Z",
+    "journals": []
+   }
+  }
+ }
+}

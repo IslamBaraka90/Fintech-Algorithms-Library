@@ -1,0 +1,1639 @@
+{
+ "source": "datasets/compound-cases.json",
+ "case": "C01-35days-daily-delayed",
+ "python": "accrue_compound",
+ "args": [
+  {
+   "schema_version": "d30-compound-interest-v1",
+   "calculation_id": "CALC-COMPOUND-CEDAR",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_product_usd",
+   "currency": "USD",
+   "period_start": "2026-10-01",
+   "period_end": "2026-11-05",
+   "knowledge_cutoff": "2026-11-05T00:00:00.000Z",
+   "day_count": "ACT_365_FIXED",
+   "balance_basis": "external_principal_excluding_model_interest",
+   "capitalization": "daily",
+   "credit_dates": [],
+   "opening_state": {
+    "as_of": "2026-10-01",
+    "credited_minor": "0",
+    "capitalized": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "uncapitalized": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   "rate_versions": [
+    {
+     "rate_version_id": "RATE-BASE",
+     "rate_ppm": "50000",
+     "effective_from": "2026-10-01",
+     "available_at": "2026-09-30T12:00:00.000Z"
+    }
+   ],
+   "days": [
+    {
+     "date": "2026-10-01",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-02T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-01",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-02",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-03T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-02",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-03",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-04T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-03",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-04",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-05T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-04",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-05",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-06T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-05",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-06",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-07T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-06",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-07",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-08T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-07",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-08",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-09T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-08",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-09",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-10T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-09",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-10",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-11T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-10",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-11",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-12T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-11",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-12",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-13T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-12",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-13",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-14T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-13",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-14",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-15T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-14",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-15",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-16T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-15",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-16",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-17T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-16",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-17",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-18T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-17",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-18",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-19T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-18",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-19",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-20T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-19",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-20",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-21T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-20",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-21",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-10-22T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-21",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-22",
+     "balance_minor": "97600",
+     "balance_available_at": "2026-10-23T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-22",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-23",
+     "balance_minor": "97600",
+     "balance_available_at": "2026-10-24T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-23",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-24",
+     "balance_minor": "85600",
+     "balance_available_at": "2026-10-25T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-24",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-25",
+     "balance_minor": "85600",
+     "balance_available_at": "2026-10-26T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-25",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-26",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-10-27T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-26",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-27",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-10-28T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-27",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-28",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-10-29T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-28",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-29",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-10-30T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-29",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-30",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-10-31T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-30",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-10-31",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-01T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-10-31",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-11-01",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-02T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-11-01",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-11-02",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-03T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-11-02",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-11-03",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-04T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-11-03",
+     "rate_version_id": "RATE-BASE"
+    },
+    {
+     "date": "2026-11-04",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "BAL-2026-11-04",
+     "rate_version_id": "RATE-BASE"
+    }
+   ]
+  }
+ ],
+ "expected": {
+  "status": "ok",
+  "code": "COMPOUND_INTEREST_ACCRUED",
+  "accrual": {
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_product_usd",
+   "currency": "USD",
+   "period_start": "2026-10-01",
+   "period_end": "2026-11-05",
+   "day_count": "ACT_365_FIXED",
+   "balance_basis": "external_principal_excluding_model_interest",
+   "capitalization": "daily",
+   "knowledge_cutoff": "2026-11-05T00:00:00.000Z",
+   "day_count_value": 35,
+   "earned_exact": {
+    "numerator": "7281629028135683917136722146750537407876496103360218202480383177807550912514666143737311129783323464715716140282755766763783972805501",
+    "denominator": "16455084022397571666365506986683408117265651560969087199579153525700000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "scheduled_credit_minor": "0",
+   "projected_principal_minor": "75600",
+   "pending_entitlement_exact": {
+    "numerator": "7281629028135683917136722146750537407876496103360218202480383177807550912514666143737311129783323464715716140282755766763783972805501",
+    "denominator": "16455084022397571666365506986683408117265651560969087199579153525700000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "pending_round_half_even_minor": "443",
+   "pending_estimate_residual": {
+    "numerator": "-7973193786440331063197448350212388072187538149087426933181834077549087485333856262688870216676535284283859717244233236216027194499",
+    "denominator": "16455084022397571666365506986683408117265651560969087199579153525700000000000000000000000000000000000000000000000000000000000000000"
+   }
+  },
+  "closing_state": {
+   "as_of": "2026-11-05",
+   "credited_minor": "0",
+   "capitalized": {
+    "numerator": "7281629028135683917136722146750537407876496103360218202480383177807550912514666143737311129783323464715716140282755766763783972805501",
+    "denominator": "16455084022397571666365506986683408117265651560969087199579153525700000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "uncapitalized": {
+    "numerator": "0",
+    "denominator": "1"
+   },
+   "rounding_carry": {
+    "numerator": "0",
+    "denominator": "1"
+   }
+  },
+  "credit_proposals": [],
+  "trace": [
+   {
+    "date": "2026-10-01",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-01",
+    "balance_available_at": "2026-10-02T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "100000",
+     "denominator": "1"
+    },
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-02",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-02",
+    "balance_available_at": "2026-10-03T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "7301000",
+     "denominator": "73"
+    },
+    "exact_daily_interest": {
+     "numerator": "73010",
+     "denominator": "5329"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "146010",
+     "denominator": "5329"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "146010",
+     "denominator": "5329"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-03",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-03",
+    "balance_available_at": "2026-10-04T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "533046010",
+     "denominator": "5329"
+    },
+    "exact_daily_interest": {
+     "numerator": "53304601",
+     "denominator": "3890170"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "159891901",
+     "denominator": "3890170"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "159891901",
+     "denominator": "3890170"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-04",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-04",
+    "balance_available_at": "2026-10-05T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "389176891901",
+     "denominator": "3890170"
+    },
+    "exact_daily_interest": {
+     "numerator": "389176891901",
+     "denominator": "28398241000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "1556387769201",
+     "denominator": "28398241000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "1556387769201",
+     "denominator": "28398241000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-05",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-05",
+    "balance_available_at": "2026-10-06T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "2841380487769201",
+     "denominator": "28398241000"
+    },
+    "exact_daily_interest": {
+     "numerator": "2841380487769201",
+     "denominator": "207307159300000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "14203011202936501",
+     "denominator": "207307159300000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "14203011202936501",
+     "denominator": "207307159300000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-06",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-06",
+    "balance_available_at": "2026-10-07T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "20744918941202936501",
+     "denominator": "207307159300000"
+    },
+    "exact_daily_interest": {
+     "numerator": "20744918941202936501",
+     "denominator": "1513342262890000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "124426900722639393801",
+     "denominator": "1513342262890000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "124426900722639393801",
+     "denominator": "1513342262890000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-07",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-07",
+    "balance_available_at": "2026-10-08T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "151458653189722639393801",
+     "denominator": "1513342262890000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "151458653189722639393801",
+     "denominator": "11047398519097000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "1059775028464990214141101",
+     "denominator": "11047398519097000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "1059775028464990214141101",
+     "denominator": "11047398519097000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-08",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-08",
+    "balance_available_at": "2026-10-09T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "1105799626938164990214141101",
+     "denominator": "11047398519097000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "1105799626938164990214141101",
+     "denominator": "80646009189408100000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "8842157334732593553444178401",
+     "denominator": "80646009189408100000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "8842157334732593553444178401",
+     "denominator": "80646009189408100000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-09",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-09",
+    "balance_available_at": "2026-10-10T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "8073443076275542593553444178401",
+     "denominator": "80646009189408100000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "8073443076275542593553444178401",
+     "denominator": "588715867082679130000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "72621191619823475533695946505701",
+     "denominator": "588715867082679130000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "72621191619823475533695946505701",
+     "denominator": "588715867082679130000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-10",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-10",
+    "balance_available_at": "2026-10-11T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "58944207899887736475533695946505701",
+     "denominator": "588715867082679130000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "58944207899887736475533695946505701",
+     "denominator": "4297625829703557649000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "589078906724599107871514105438123001",
+     "denominator": "4297625829703557649000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "589078906724599107871514105438123001",
+     "denominator": "4297625829703557649000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-11",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-11",
+    "balance_available_at": "2026-10-12T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "430351661877080364007871514105438123001",
+     "denominator": "4297625829703557649000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "430351661877080364007871514105438123001",
+     "denominator": "31372668556835970837700000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "4730627680966653851469924483803736030301",
+     "denominator": "31372668556835970837700000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "4730627680966653851469924483803736030301",
+     "denominator": "31372668556835970837700000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-12",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-12",
+    "balance_available_at": "2026-10-13T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "3141997483364563737621469924483803736030301",
+     "denominator": "31372668556835970837700000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "3141997483364563737621469924483803736030301",
+     "denominator": "229020480464902587115210000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "37675579554421136853351918656251076757227601",
+     "denominator": "229020480464902587115210000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "37675579554421136853351918656251076757227601",
+     "denominator": "229020480464902587115210000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-13",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-13",
+    "balance_available_at": "2026-10-14T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "22939723626044679848374351918656251076757227601",
+     "denominator": "229020480464902587115210000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "22939723626044679848374351918656251076757227601",
+     "denominator": "1671849507393788885941033000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "297971454373318978877843358109289111404518714901",
+     "denominator": "1671849507393788885941033000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "297971454373318978877843358109289111404518714901",
+     "denominator": "1671849507393788885941033000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-14",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-14",
+    "balance_available_at": "2026-10-15T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "167482922193752207572981143358109289111404518714901",
+     "denominator": "1671849507393788885941033000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "167482922193752207572981143358109289111404518714901",
+     "denominator": "12204501403974658867369540900000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "2342674539118980753381237657555919802364391137492201",
+     "denominator": "12204501403974658867369540900000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "2342674539118980753381237657555919802364391137492201",
+     "denominator": "12204501403974658867369540900000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-15",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-15",
+    "balance_available_at": "2026-10-16T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "1222792814936584867490335327657555919802364391137492201",
+     "denominator": "12204501403974658867369540900000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "1222792814936584867490335327657555919802364391137492201",
+     "denominator": "89092860249015009731797648570000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "18324316950505144367173370227815770477062419694830559501",
+     "denominator": "89092860249015009731797648570000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "18324316950505144367173370227815770477062419694830559501",
+     "denominator": "89092860249015009731797648570000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-16",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-16",
+    "balance_available_at": "2026-10-17T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "8927610341852006117546938227227815770477062419694830559501",
+     "denominator": "89092860249015009731797648570000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "8927610341852006117546938227227815770477062419694830559501",
+     "denominator": "650377879817809571042122834561000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "142695124080539559997912540890282940253032726191957914916801",
+     "denominator": "650377879817809571042122834561000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "142695124080539559997912540890282940253032726191957914916801",
+     "denominator": "650377879817809571042122834561000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-17",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-17",
+    "balance_available_at": "2026-10-18T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "65180483105861496664210195996990282940253032726191957914916801",
+     "denominator": "650377879817809571042122834561000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "65180483105861496664210195996990282940253032726191957914916801",
+     "denominator": "4747758522670009868607496692295300000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "1106854888893800284648971744496055746787391933927484736807564101",
+     "denominator": "4747758522670009868607496692295300000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "1106854888893800284648971744496055746787391933927484736807564101",
+     "denominator": "4747758522670009868607496692295300000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-18",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-18",
+    "balance_available_at": "2026-10-19T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "475882707155894787145398640974026055746787391933927484736807564101",
+     "denominator": "4747758522670009868607496692295300000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "475882707155894787145398640974026055746787391933927484736807564101",
+     "denominator": "34658637215491072040834725853755690000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "8555923396080636865082892375795233007294748509604566063432025501401",
+     "denominator": "34658637215491072040834725853755690000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "8555923396080636865082892375795233007294748509604566063432025501401",
+     "denominator": "34658637215491072040834725853755690000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-19",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-19",
+    "balance_available_at": "2026-10-20T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "3474419644945187840948555477751364233007294748509604566063432025501401",
+     "denominator": "34658637215491072040834725853755690000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "3474419644945187840948555477751364233007294748509604566063432025501401",
+     "denominator": "253008051673084825898093498732416537000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "65932660436333836956053669821056565186258958868622936829117218185728701",
+     "denominator": "253008051673084825898093498732416537000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "65932660436333836956053669821056565186258958868622936829117218185728701",
+     "denominator": "253008051673084825898093498732416537000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-20",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-20",
+    "balance_available_at": "2026-10-21T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "25366737827744816426765403543062710265186258958868622936829117218185728701",
+     "denominator": "253008051673084825898093498732416537000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "25366737827744816426765403543062710265186258958868622936829117218185728701",
+     "denominator": "1846958777213519229056082540746640720100000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "506675159012981826205957193236775636124876658699816061789384809974005246001",
+     "denominator": "1846958777213519229056082540746640720100000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "506675159012981826205957193236775636124876658699816061789384809974005246001",
+     "denominator": "1846958777213519229056082540746640720100000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-21",
+    "external_principal_minor": "100000",
+    "balance_receipt_ref": "BAL-2026-10-21",
+    "balance_available_at": "2026-10-22T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "185202552880364904731814211267900847646124876658699816061789384809974005246001",
+     "denominator": "1846958777213519229056082540746640720100000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "185202552880364904731814211267900847646124876658699816061789384809974005246001",
+     "denominator": "13482799073658690372109402547450477256730000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "3883931213675132236035301721896362991357724485167357067124298497620212301053301",
+     "denominator": "13482799073658690372109402547450477256730000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "100000",
+    "capitalized_after": {
+     "numerator": "3883931213675132236035301721896362991357724485167357067124298497620212301053301",
+     "denominator": "13482799073658690372109402547450477256730000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-22",
+    "external_principal_minor": "97600",
+    "balance_receipt_ref": "BAL-2026-10-22",
+    "balance_available_at": "2026-10-23T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "1319805120802763312553912990353062943248205724485167357067124298497620212301053301",
+     "denominator": "13482799073658690372109402547450477256730000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "1319805120802763312553912990353062943248205724485167357067124298497620212301053301",
+     "denominator": "98424433237708439716398638596388483974129000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "29672502980631228635611615560196512780159594466206873947074503331125170009990150601",
+     "denominator": "98424433237708439716398638596388483974129000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "97600",
+    "capitalized_after": {
+     "numerator": "29672502980631228635611615560196512780159594466206873947074503331125170009990150601",
+     "denominator": "98424433237708439716398638596388483974129000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-23",
+    "external_principal_minor": "97600",
+    "balance_receipt_ref": "BAL-2026-10-23",
+    "balance_available_at": "2026-10-24T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "9635897186980974944956118742567712548655149994466206873947074503331125170009990150601",
+     "denominator": "98424433237708439716398638596388483974129000000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "9635897186980974944956118742567712548655149994466206873947074503331125170009990150601",
+     "denominator": "718498362635271609929710061753635933011141700000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "226245168945588943984920912332002255843820189597776386687590948820544866242938089537901",
+     "denominator": "718498362635271609929710061753635933011141700000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "97600",
+    "capitalized_after": {
+     "numerator": "226245168945588943984920912332002255843820189597776386687590948820544866242938089537901",
+     "denominator": "718498362635271609929710061753635933011141700000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-24",
+    "external_principal_minor": "85600",
+    "balance_receipt_ref": "BAL-2026-10-24",
+    "balance_available_at": "2026-10-25T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "61729705010524838753968102198443238121597549709597776386687590948820544866242938089537901",
+     "denominator": "718498362635271609929710061753635933011141700000000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "61729705010524838753968102198443238121597549709597776386687590948820544866242938089537901",
+     "denominator": "5245038047237482752486883450801542310981334410000000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "1713319438313324129843890762222059705781484933773365399206101517338798068439690991716215201",
+     "denominator": "5245038047237482752486883450801542310981334410000000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "85600",
+    "capitalized_after": {
+     "numerator": "1713319438313324129843890762222059705781484933773365399206101517338798068439690991716215201",
+     "denominator": "5245038047237482752486883450801542310981334410000000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-25",
+    "external_principal_minor": "85600",
+    "balance_receipt_ref": "BAL-2026-10-25",
+    "balance_available_at": "2026-10-26T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "450688576281841847742721114150834081525783710429773365399206101517338798068439690991716215201",
+     "denominator": "5245038047237482752486883450801542310981334410000000000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "450688576281841847742721114150834081525783710429773365399206101517338798068439690991716215201",
+     "denominator": "38288777744833624093154249190851258870163741193000000000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "12957920475969107995603123678371869933730623726975340779603747178090564697678183930520087182501",
+     "denominator": "38288777744833624093154249190851258870163741193000000000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "85600",
+    "capitalized_after": {
+     "numerator": "12957920475969107995603123678371869933730623726975340779603747178090564697678183930520087182501",
+     "denominator": "38288777744833624093154249190851258870163741193000000000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-26",
+    "external_principal_minor": "75600",
+    "balance_receipt_ref": "BAL-2026-10-26",
+    "balance_available_at": "2026-10-27T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "2907589517985391089438064362506727040518109457917775340779603747178090564697678183930520087182501",
+     "denominator": "38288777744833624093154249190851258870163741193000000000000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "2907589517985391089438064362506727040518109457917775340779603747178090564697678183930520087182501",
+     "denominator": "279508077537285455880026019093214189752195310708900000000000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "97500408992559879457340867214621377556751662664837763031886958147239212857748420876727156519439801",
+     "denominator": "279508077537285455880026019093214189752195310708900000000000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "75600",
+    "capitalized_after": {
+     "numerator": "97500408992559879457340867214621377556751662664837763031886958147239212857748420876727156519439801",
+     "denominator": "279508077537285455880026019093214189752195310708900000000000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-27",
+    "external_principal_minor": "75600",
+    "balance_receipt_ref": "BAL-2026-10-27",
+    "balance_available_at": "2026-10-28T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "21228311070811340343987307910661614122822717152257677763031886958147239212857748420876727156519439801",
+     "denominator": "279508077537285455880026019093214189752195310708900000000000000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "21228311070811340343987307910661614122822717152257677763031886958147239212857748420876727156519439801",
+     "denominator": "2040408966022183827924189939380463585191025768174970000000000000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "732981296716498460382575638577397670287109854605573347895806681432993493074421220820984969748429987101",
+     "denominator": "2040408966022183827924189939380463585191025768174970000000000000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "75600",
+    "capitalized_after": {
+     "numerator": "732981296716498460382575638577397670287109854605573347895806681432993493074421220820984969748429987101",
+     "denominator": "2040408966022183827924189939380463585191025768174970000000000000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-28",
+    "external_principal_minor": "75600",
+    "balance_receipt_ref": "BAL-2026-10-28",
+    "balance_available_at": "2026-10-29T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "154987899127993595851451335055740444710728657928633305347895806681432993493074421220820984969748429987101",
+     "denominator": "2040408966022183827924189939380463585191025768174970000000000000000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "154987899127993595851451335055740444710728657928633305347895806681432993493074421220820984969748429987101",
+     "denominator": "14894985451961941943846586557477384171894488107677281000000000000000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "5505751365158432356644253496670743437806630596549318744987284581142285492936349333214011264133287335824401",
+     "denominator": "14894985451961941943846586557477384171894488107677281000000000000000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "75600",
+    "capitalized_after": {
+     "numerator": "5505751365158432356644253496670743437806630596549318744987284581142285492936349333214011264133287335824401",
+     "denominator": "14894985451961941943846586557477384171894488107677281000000000000000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-29",
+    "external_principal_minor": "75600",
+    "balance_receipt_ref": "BAL-2026-10-29",
+    "balance_available_at": "2026-10-30T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "1131566651533481243311446197241960986833029931536951762344987284581142285492936349333214011264133287335824401",
+     "denominator": "14894985451961941943846586557477384171894488107677281000000000000000000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "1131566651533481243311446197241960986833029931536951762344987284581142285492936349333214011264133287335824401",
+     "denominator": "108733393799322176190080081869584904454829763186044151300000000000000000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "41323551617190037446814496722938388082821433286346978600752164726919826383928286481795496239437130838853951701",
+     "denominator": "108733393799322176190080081869584904454829763186044151300000000000000000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "75600",
+    "capitalized_after": {
+     "numerator": "41323551617190037446814496722938388082821433286346978600752164726919826383928286481795496239437130838853951701",
+     "denominator": "108733393799322176190080081869584904454829763186044151300000000000000000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-30",
+    "external_principal_minor": "75600",
+    "balance_receipt_ref": "BAL-2026-10-30",
+    "balance_available_at": "2026-10-31T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "8261568122845946557416868686063557164867951530151284816880752164726919826383928286481795496239437130838853951701",
+     "denominator": "108733393799322176190080081869584904454829763186044151300000000000000000000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "8261568122845946557416868686063557164867951530151284816880752164726919826383928286481795496239437130838853951701",
+     "denominator": "793753774735051886187584597647969802520257271258122304490000000000000000000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "309923494928333219919162694763513790169464414520484228602371554671241652429060419603588918044130492254472701369001",
+     "denominator": "793753774735051886187584597647969802520257271258122304490000000000000000000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "75600",
+    "capitalized_after": {
+     "numerator": "309923494928333219919162694763513790169464414520484228602371554671241652429060419603588918044130492254472701369001",
+     "denominator": "793753774735051886187584597647969802520257271258122304490000000000000000000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-10-31",
+    "external_principal_minor": "75600",
+    "balance_receipt_ref": "BAL-2026-10-31",
+    "balance_available_at": "2026-11-01T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "60317708864898255815700558276950030860700914121634530448046371554671241652429060419603588918044130492254472701369001",
+     "denominator": "793753774735051886187584597647969802520257271258122304490000000000000000000000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "60317708864898255815700558276950030860700914121634530448046371554671241652429060419603588918044130492254472701369001",
+     "denominator": "5794402555565878769169367562830179558397878080184292822777000000000000000000000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "2322759221841730761225588230050600699097791140121169399245358720654735304384570123525802690640196723949905192695076301",
+     "denominator": "5794402555565878769169367562830179558397878080184292822777000000000000000000000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "75600",
+    "capitalized_after": {
+     "numerator": "2322759221841730761225588230050600699097791140121169399245358720654735304384570123525802690640196723949905192695076301",
+     "denominator": "5794402555565878769169367562830179558397878080184292822777000000000000000000000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-11-01",
+    "external_principal_minor": "75600",
+    "balance_receipt_ref": "BAL-2026-11-01",
+    "balance_available_at": "2026-11-02T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "440379592422622165710429775980012175313977374002053706801186558720654735304384570123525802690640196723949905192695076301",
+     "denominator": "5794402555565878769169367562830179558397878080184292822777000000000000000000000000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "440379592422622165710429775980012175313977374002053706801186558720654735304384570123525802690640196723949905192695076301",
+     "denominator": "42299138655630915014936383208660310776304509985345337606272100000000000000000000000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "17396521911867256722657223855349397278727852696886590321292305219500222457311746471861885444364076281558257811866752073601",
+     "denominator": "42299138655630915014936383208660310776304509985345337606272100000000000000000000000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "75600",
+    "capitalized_after": {
+     "numerator": "17396521911867256722657223855349397278727852696886590321292305219500222457311746471861885444364076281558257811866752073601",
+     "denominator": "42299138655630915014936383208660310776304509985345337606272100000000000000000000000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-11-02",
+    "external_principal_minor": "75600",
+    "balance_receipt_ref": "BAL-2026-11-02",
+    "balance_available_at": "2026-11-03T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "3215211404277564431851847794430068891967348807588994113355463065219500222457311746471861885444364076281558257811866752073601",
+     "denominator": "42299138655630915014936383208660310776304509985345337606272100000000000000000000000000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "3215211404277564431851847794430068891967348807588994113355463065219500222457311746471861885444364076281558257811866752073601",
+     "denominator": "308783712186105679609035597423220268667022922893020964525786330000000000000000000000000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "130209821360908538507249581938480669026680673494861103458789291167571124160833060991063625629302120931656840284439156889360901",
+     "denominator": "308783712186105679609035597423220268667022922893020964525786330000000000000000000000000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "75600",
+    "capitalized_after": {
+     "numerator": "130209821360908538507249581938480669026680673494861103458789291167571124160833060991063625629302120931656840284439156889360901",
+     "denominator": "308783712186105679609035597423220268667022922893020964525786330000000000000000000000000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-11-03",
+    "external_principal_minor": "75600",
+    "balance_receipt_ref": "BAL-2026-11-03",
+    "balance_available_at": "2026-11-04T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "23474258462630497916950340747133932980253613644207246021608235839167571124160833060991063625629302120931656840284439156889360901",
+     "denominator": "308783712186105679609035597423220268667022922893020964525786330000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "23474258462630497916950340747133932980253613644207246021608235839167571124160833060991063625629302120931656840284439156889360901",
+     "denominator": "2254121098958571461145959861189507961269267337119053041038240209000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "974005954397262829019872288898042816875022530156693301270770061362436777498242178295755530719534784922026590916690284449223938201",
+     "denominator": "2254121098958571461145959861189507961269267337119053041038240209000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "75600",
+    "capitalized_after": {
+     "numerator": "974005954397262829019872288898042816875022530156693301270770061362436777498242178295755530719534784922026590916690284449223938201",
+     "denominator": "2254121098958571461145959861189507961269267337119053041038240209000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "date": "2026-11-04",
+    "external_principal_minor": "75600",
+    "balance_receipt_ref": "BAL-2026-11-04",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-BASE",
+    "rate_ppm": "50000",
+    "credited_before_minor": "0",
+    "interest_base_exact": {
+     "numerator": "171385561035665265291654437794824844688831633216357103203761729861762436777498242178295755530719534784922026590916690284449223938201",
+     "denominator": "2254121098958571461145959861189507961269267337119053041038240209000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exact_daily_interest": {
+     "numerator": "171385561035665265291654437794824844688831633216357103203761729861762436777498242178295755530719534784922026590916690284449223938201",
+     "denominator": "16455084022397571666365506986683408117265651560969087199579153525700000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "7281629028135683917136722146750537407876496103360218202480383177807550912514666143737311129783323464715716140282755766763783972805501",
+     "denominator": "16455084022397571666365506986683408117265651560969087199579153525700000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "capitalization_applied": true,
+    "credit_scheduled": false,
+    "credit_minor": "0",
+    "projected_principal_after_minor": "75600",
+    "capitalized_after": {
+     "numerator": "7281629028135683917136722146750537407876496103360218202480383177807550912514666143737311129783323464715716140282755766763783972805501",
+     "denominator": "16455084022397571666365506986683408117265651560969087199579153525700000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "uncapitalized_after": {
+     "numerator": "0",
+     "denominator": "1"
+    },
+    "rounding_carry_after": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   }
+  ]
+ }
+}

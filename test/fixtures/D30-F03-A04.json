@@ -1,0 +1,581 @@
+{
+ "source": "datasets/suspense-cases.json",
+ "case": "S01-partial400",
+ "python": "resolve_suspense",
+ "args": [
+  {
+   "schema_version": "d30-suspense-state-v1",
+   "item": {
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "reconciliation_account_id": "CEDAR-SETTLEMENT",
+    "suspense_item_id": "SP-700",
+    "currency": "USD",
+    "original_minor": "700",
+    "suspense_account_id": "unidentified_payments_usd",
+    "origin_row_ref": {
+     "source_id": "CEDAR-INTERNAL",
+     "row_id": "I-MISSING",
+     "revision": "1",
+     "sequence": "4",
+     "source_version_ref": "LEDGER-EXPORT-V1"
+    },
+    "origin_journal": {
+     "journal_id": "J-ORIGIN-700",
+     "recorded_at": "2026-10-20T12:00:00.000Z",
+     "legs": [
+      {
+       "account_id": "unidentified_payments_usd",
+       "side": "debit",
+       "amount_minor": "700"
+      },
+      {
+       "account_id": "cash_usd",
+       "side": "credit",
+       "amount_minor": "700"
+      }
+     ]
+    }
+   },
+   "records": []
+  },
+  {
+   "schema_version": "d30-suspense-command-v1",
+   "operation": "resolve",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "reconciliation_account_id": "CEDAR-SETTLEMENT",
+   "suspense_item_id": "SP-700",
+   "business_operation_id": "OP-1",
+   "expected_version": "0",
+   "resolution_id": "R-1",
+   "amount_minor": "400",
+   "destination_account_id": "payment_service_expense_usd",
+   "journal_id": "J-1",
+   "effective_at": "2026-10-22T09:30:00.000Z",
+   "booking_period": "2026-10",
+   "investigation_id": "INV-1",
+   "approval_id": "AP-1",
+   "maker_id": "MAKER-A",
+   "reason": "Investigated supporting records"
+  },
+  {
+   "authorized_scopes": [
+    {
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "reconciliation_account_id": "CEDAR-SETTLEMENT",
+     "suspense_item_id": "SP-700"
+    }
+   ],
+   "now": "2026-10-22T10:00:00.000Z",
+   "source": {
+    "query": {
+     "schema_version": "d30-suspense-evidence-v1",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "reconciliation_account_id": "CEDAR-SETTLEMENT",
+     "period_start": "2026-10-20",
+     "period_end": "2026-10-21",
+     "knowledge_cutoff": "2026-10-22T09:00:00.000Z",
+     "reference_policy": "BYTE_EXACT_ASCII_V1"
+    },
+    "internal_groups": [
+     {
+      "schema_version": "d30-reconciliation-group-v1",
+      "group_id": "INT-INITIAL",
+      "source_id": "CEDAR-INTERNAL",
+      "available_at": "2026-10-21T08:00:00.000Z",
+      "events": [
+       {
+        "sequence": "1",
+        "row_id": "I-FUND",
+        "revision": "1",
+        "supersedes_revision": null,
+        "source_version_ref": "LEDGER-EXPORT-V1",
+        "action": "upsert",
+        "movement": {
+         "booking_status": "booked",
+         "booking_date": "2026-10-20",
+         "value_date": "2026-10-20",
+         "currency": "USD",
+         "direction": "inflow",
+         "amount_minor": "5000",
+         "reference": {
+          "namespace": "CEDAR-PAYMENT",
+          "value": "PAY-001"
+         },
+         "description": "Synthetic settlement",
+         "is_reversal": false
+        }
+       },
+       {
+        "sequence": "2",
+        "row_id": "I-OUT",
+        "revision": "1",
+        "supersedes_revision": null,
+        "source_version_ref": "LEDGER-EXPORT-V1",
+        "action": "upsert",
+        "movement": {
+         "booking_status": "booked",
+         "booking_date": "2026-10-20",
+         "value_date": "2026-10-20",
+         "currency": "USD",
+         "direction": "outflow",
+         "amount_minor": "1200",
+         "reference": {
+          "namespace": "CEDAR-PAYMENT",
+          "value": "PAY-002"
+         },
+         "description": "Synthetic settlement",
+         "is_reversal": false
+        }
+       },
+       {
+        "sequence": "3",
+        "row_id": "I-REV",
+        "revision": "1",
+        "supersedes_revision": null,
+        "source_version_ref": "LEDGER-EXPORT-V1",
+        "action": "upsert",
+        "movement": {
+         "booking_status": "booked",
+         "booking_date": "2026-10-20",
+         "value_date": "2026-10-20",
+         "currency": "USD",
+         "direction": "inflow",
+         "amount_minor": "1200",
+         "reference": {
+          "namespace": "CEDAR-PAYMENT",
+          "value": "REV-002"
+         },
+         "description": "Synthetic settlement",
+         "is_reversal": true
+        }
+       },
+       {
+        "sequence": "4",
+        "row_id": "I-MISSING",
+        "revision": "1",
+        "supersedes_revision": null,
+        "source_version_ref": "LEDGER-EXPORT-V1",
+        "action": "upsert",
+        "movement": {
+         "booking_status": "booked",
+         "booking_date": "2026-10-20",
+         "value_date": "2026-10-20",
+         "currency": "USD",
+         "direction": "outflow",
+         "amount_minor": "700",
+         "reference": null,
+         "description": "Synthetic settlement",
+         "is_reversal": false
+        }
+       }
+      ]
+     }
+    ],
+    "external_groups": [
+     {
+      "schema_version": "d30-reconciliation-group-v1",
+      "group_id": "EXT-INITIAL",
+      "source_id": "CEDAR-EXTERNAL",
+      "available_at": "2026-10-21T08:01:00.000Z",
+      "events": [
+       {
+        "sequence": "1",
+        "row_id": "E-FUND",
+        "revision": "1",
+        "supersedes_revision": null,
+        "source_version_ref": "BANK-STATEMENT-V1",
+        "action": "upsert",
+        "movement": {
+         "booking_status": "booked",
+         "booking_date": "2026-10-20",
+         "value_date": "2026-10-20",
+         "currency": "USD",
+         "direction": "inflow",
+         "amount_minor": "5000",
+         "reference": {
+          "namespace": "CEDAR-PAYMENT",
+          "value": "PAY-001"
+         },
+         "description": "Synthetic settlement",
+         "is_reversal": false
+        }
+       },
+       {
+        "sequence": "2",
+        "row_id": "E-OUT",
+        "revision": "1",
+        "supersedes_revision": null,
+        "source_version_ref": "BANK-STATEMENT-V1",
+        "action": "upsert",
+        "movement": {
+         "booking_status": "booked",
+         "booking_date": "2026-10-20",
+         "value_date": "2026-10-20",
+         "currency": "USD",
+         "direction": "outflow",
+         "amount_minor": "1100",
+         "reference": {
+          "namespace": "CEDAR-PAYMENT",
+          "value": "PAY-002"
+         },
+         "description": "Synthetic settlement",
+         "is_reversal": false
+        }
+       },
+       {
+        "sequence": "3",
+        "row_id": "E-REV",
+        "revision": "1",
+        "supersedes_revision": null,
+        "source_version_ref": "BANK-STATEMENT-V1",
+        "action": "upsert",
+        "movement": {
+         "booking_status": "booked",
+         "booking_date": "2026-10-20",
+         "value_date": "2026-10-20",
+         "currency": "USD",
+         "direction": "inflow",
+         "amount_minor": "1200",
+         "reference": {
+          "namespace": "CEDAR-PAYMENT",
+          "value": "REV-002"
+         },
+         "description": "Synthetic settlement",
+         "is_reversal": true
+        }
+       },
+       {
+        "sequence": "4",
+        "row_id": "E-MISSING",
+        "revision": "1",
+        "supersedes_revision": null,
+        "source_version_ref": "BANK-STATEMENT-V1",
+        "action": "upsert",
+        "movement": {
+         "booking_status": "booked",
+         "booking_date": "2026-10-20",
+         "value_date": "2026-10-20",
+         "currency": "USD",
+         "direction": "outflow",
+         "amount_minor": "700",
+         "reference": {
+          "namespace": "CEDAR-PAYMENT",
+          "value": "NOTPROVIDED"
+         },
+         "description": "Synthetic settlement",
+         "is_reversal": false
+        }
+       }
+      ]
+     },
+     {
+      "schema_version": "d30-reconciliation-group-v1",
+      "group_id": "EXT-REVISION",
+      "source_id": "CEDAR-EXTERNAL",
+      "available_at": "2026-10-22T09:00:00.000Z",
+      "events": [
+       {
+        "sequence": "5",
+        "row_id": "E-OUT",
+        "revision": "2",
+        "supersedes_revision": "1",
+        "source_version_ref": "BANK-STATEMENT-V2",
+        "action": "upsert",
+        "movement": {
+         "booking_status": "booked",
+         "booking_date": "2026-10-20",
+         "value_date": "2026-10-20",
+         "currency": "USD",
+         "direction": "outflow",
+         "amount_minor": "1200",
+         "reference": {
+          "namespace": "CEDAR-PAYMENT",
+          "value": "PAY-002"
+         },
+         "description": "Synthetic settlement",
+         "is_reversal": false
+        }
+       },
+       {
+        "sequence": "6",
+        "row_id": "E-MISSING",
+        "revision": "2",
+        "supersedes_revision": "1",
+        "source_version_ref": "BANK-STATEMENT-V2",
+        "action": "withdraw",
+        "movement": null
+       }
+      ]
+     }
+    ],
+    "context": {
+     "internal_head": {
+      "schema_version": "d30-reconciliation-head-v1",
+      "source_id": "CEDAR-INTERNAL",
+      "side": "internal",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "reconciliation_account_id": "CEDAR-SETTLEMENT",
+      "coverage_start": "2026-10-19",
+      "coverage_end": "2026-10-23",
+      "observed_at": "2026-10-23T12:00:00.000Z",
+      "head_sequence": "4",
+      "receipt_ref": "HEAD-INTERNAL"
+     },
+     "external_head": {
+      "schema_version": "d30-reconciliation-head-v1",
+      "source_id": "CEDAR-EXTERNAL",
+      "side": "external",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "reconciliation_account_id": "CEDAR-SETTLEMENT",
+      "coverage_start": "2026-10-19",
+      "coverage_end": "2026-10-23",
+      "observed_at": "2026-10-23T12:00:00.000Z",
+      "head_sequence": "6",
+      "receipt_ref": "HEAD-EXTERNAL"
+     }
+    }
+   },
+   "investigation": {
+    "investigation_id": "INV-1",
+    "status": "verified",
+    "origin_row_ref": {
+     "source_id": "CEDAR-INTERNAL",
+     "row_id": "I-MISSING",
+     "revision": "1",
+     "sequence": "4",
+     "source_version_ref": "LEDGER-EXPORT-V1"
+    },
+    "destination_account_id": "payment_service_expense_usd",
+    "amount_minor": "400",
+    "available_at": "2026-10-22T08:30:00.000Z",
+    "receipt_ref": "RECEIPT-INV-1"
+   },
+   "approval": {
+    "approval_id": "AP-1",
+    "status": "approved",
+    "maker_id": "MAKER-A",
+    "checker_id": "CHECKER-B",
+    "available_at": "2026-10-22T09:45:00.000Z",
+    "receipt_ref": "RECEIPT-AP-1",
+    "command": {
+     "schema_version": "d30-suspense-command-v1",
+     "operation": "resolve",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "reconciliation_account_id": "CEDAR-SETTLEMENT",
+     "suspense_item_id": "SP-700",
+     "business_operation_id": "OP-1",
+     "expected_version": "0",
+     "resolution_id": "R-1",
+     "amount_minor": "400",
+     "destination_account_id": "payment_service_expense_usd",
+     "journal_id": "J-1",
+     "effective_at": "2026-10-22T09:30:00.000Z",
+     "booking_period": "2026-10",
+     "investigation_id": "INV-1",
+     "approval_id": "AP-1",
+     "maker_id": "MAKER-A",
+     "reason": "Investigated supporting records"
+    }
+   },
+   "accounts": [
+    {
+     "account_id": "unidentified_payments_usd",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "currency": "USD",
+     "status": "active",
+     "allowed_destination": false
+    },
+    {
+     "account_id": "payment_service_expense_usd",
+     "account_type": "expense",
+     "normal_side": "debit",
+     "currency": "USD",
+     "status": "active",
+     "allowed_destination": true
+    },
+    {
+     "account_id": "receivable_counterparty_usd",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "currency": "USD",
+     "status": "active",
+     "allowed_destination": true
+    },
+    {
+     "account_id": "cash_usd",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "currency": "USD",
+     "status": "active",
+     "allowed_destination": false
+    }
+   ],
+   "open_periods": [
+    "2026-10"
+   ]
+  }
+ ],
+ "expected": {
+  "status": "committed",
+  "code": "SUSPENSE_CLASSIFICATION_ACCEPTED",
+  "result": {
+   "business_operation_id": "OP-1",
+   "resolution_id": "R-1",
+   "operation": "resolve",
+   "version": "1",
+   "recorded_at": "2026-10-22T10:00:00.000Z",
+   "classified_minor": "400",
+   "remaining_minor": "300",
+   "cash_delta_minor": "-700",
+   "active_resolution_ids": [
+    "R-1"
+   ],
+   "investigation_receipt": {
+    "investigation_id": "INV-1",
+    "receipt_ref": "RECEIPT-INV-1",
+    "available_at": "2026-10-22T08:30:00.000Z"
+   },
+   "approval_receipt": {
+    "approval_id": "AP-1",
+    "maker_id": "MAKER-A",
+    "checker_id": "CHECKER-B",
+    "receipt_ref": "RECEIPT-AP-1",
+    "available_at": "2026-10-22T09:45:00.000Z"
+   },
+   "journals": [
+    {
+     "journal_id": "J-1",
+     "effective_at": "2026-10-22T09:30:00.000Z",
+     "booking_period": "2026-10",
+     "recorded_at": "2026-10-22T10:00:00.000Z",
+     "legs": [
+      {
+       "account_id": "payment_service_expense_usd",
+       "side": "debit",
+       "amount_minor": "400"
+      },
+      {
+       "account_id": "unidentified_payments_usd",
+       "side": "credit",
+       "amount_minor": "400"
+      }
+     ]
+    }
+   ],
+   "links": null
+  },
+  "state": {
+   "schema_version": "d30-suspense-state-v1",
+   "item": {
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "reconciliation_account_id": "CEDAR-SETTLEMENT",
+    "suspense_item_id": "SP-700",
+    "currency": "USD",
+    "original_minor": "700",
+    "suspense_account_id": "unidentified_payments_usd",
+    "origin_row_ref": {
+     "source_id": "CEDAR-INTERNAL",
+     "row_id": "I-MISSING",
+     "revision": "1",
+     "sequence": "4",
+     "source_version_ref": "LEDGER-EXPORT-V1"
+    },
+    "origin_journal": {
+     "journal_id": "J-ORIGIN-700",
+     "recorded_at": "2026-10-20T12:00:00.000Z",
+     "legs": [
+      {
+       "account_id": "unidentified_payments_usd",
+       "side": "debit",
+       "amount_minor": "700"
+      },
+      {
+       "account_id": "cash_usd",
+       "side": "credit",
+       "amount_minor": "700"
+      }
+     ]
+    }
+   },
+   "records": [
+    {
+     "command": {
+      "schema_version": "d30-suspense-command-v1",
+      "operation": "resolve",
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "reconciliation_account_id": "CEDAR-SETTLEMENT",
+      "suspense_item_id": "SP-700",
+      "business_operation_id": "OP-1",
+      "expected_version": "0",
+      "resolution_id": "R-1",
+      "amount_minor": "400",
+      "destination_account_id": "payment_service_expense_usd",
+      "journal_id": "J-1",
+      "effective_at": "2026-10-22T09:30:00.000Z",
+      "booking_period": "2026-10",
+      "investigation_id": "INV-1",
+      "approval_id": "AP-1",
+      "maker_id": "MAKER-A",
+      "reason": "Investigated supporting records"
+     },
+     "result": {
+      "business_operation_id": "OP-1",
+      "resolution_id": "R-1",
+      "operation": "resolve",
+      "version": "1",
+      "recorded_at": "2026-10-22T10:00:00.000Z",
+      "classified_minor": "400",
+      "remaining_minor": "300",
+      "cash_delta_minor": "-700",
+      "active_resolution_ids": [
+       "R-1"
+      ],
+      "investigation_receipt": {
+       "investigation_id": "INV-1",
+       "receipt_ref": "RECEIPT-INV-1",
+       "available_at": "2026-10-22T08:30:00.000Z"
+      },
+      "approval_receipt": {
+       "approval_id": "AP-1",
+       "maker_id": "MAKER-A",
+       "checker_id": "CHECKER-B",
+       "receipt_ref": "RECEIPT-AP-1",
+       "available_at": "2026-10-22T09:45:00.000Z"
+      },
+      "journals": [
+       {
+        "journal_id": "J-1",
+        "effective_at": "2026-10-22T09:30:00.000Z",
+        "booking_period": "2026-10",
+        "recorded_at": "2026-10-22T10:00:00.000Z",
+        "legs": [
+         {
+          "account_id": "payment_service_expense_usd",
+          "side": "debit",
+          "amount_minor": "400"
+         },
+         {
+          "account_id": "unidentified_payments_usd",
+          "side": "credit",
+          "amount_minor": "400"
+         }
+        ]
+       }
+      ],
+      "links": null
+     }
+    }
+   ]
+  }
+ }
+}

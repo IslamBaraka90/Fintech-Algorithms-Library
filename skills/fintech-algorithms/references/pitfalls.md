@@ -188,10 +188,10 @@ are wrong rather than absent.
 
 ## 13. State the verification tier
 
-601 topics are `verified`: the arithmetic is replayed and asserted on every build
+682 topics are `verified`: the arithmetic is replayed and asserted on every build
 against values the catalog computed with a Python implementation written
 alongside the TypeScript — cross-language parity, not an independent third-party
-figure. 74 are `contract`: signature and shape are checked against the compiled
+figure. 94 are `contract`: signature and shape are checked against the compiled
 code, but nothing asserts the numbers.
 
 Both guarantee the signature. Only `verified` guarantees the arithmetic against
@@ -206,7 +206,7 @@ That sentence is useful and honest. Omitting it overstates what was checked.
 
 ## 14. When the topic does not exist, say so
 
-717 named topics, no catch-all. Do **not** invent a subpath, reshape another
+776 named topics, no catch-all. Do **not** invent a subpath, reshape another
 topic's payload because the names look similar, or silently substitute a nearby
 algorithm. Every subpath mirrors its docs URL exactly, so a plausible guess is
 wrong in a way that reads as right.

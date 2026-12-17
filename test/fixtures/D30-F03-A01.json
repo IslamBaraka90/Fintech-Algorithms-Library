@@ -1,0 +1,593 @@
+{
+ "source": "datasets/reconciliation-cases.json",
+ "case": "R01-revision-receipt-equality",
+ "python": "exact_reference_match",
+ "args": [
+  {
+   "schema_version": "d30-exact-reference-match-v1",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "reconciliation_account_id": "CEDAR-SETTLEMENT",
+   "period_start": "2026-10-20",
+   "period_end": "2026-10-21",
+   "knowledge_cutoff": "2026-10-22T09:00:00.000Z",
+   "reference_policy": "BYTE_EXACT_ASCII_V1"
+  },
+  [
+   {
+    "schema_version": "d30-reconciliation-group-v1",
+    "group_id": "INT-INITIAL",
+    "source_id": "CEDAR-INTERNAL",
+    "available_at": "2026-10-21T08:00:00.000Z",
+    "events": [
+     {
+      "sequence": "1",
+      "row_id": "I-FUND",
+      "revision": "1",
+      "supersedes_revision": null,
+      "source_version_ref": "LEDGER-EXPORT-V1",
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "booking_date": "2026-10-20",
+       "value_date": "2026-10-20",
+       "currency": "USD",
+       "direction": "inflow",
+       "amount_minor": "5000",
+       "reference": {
+        "namespace": "CEDAR-PAYMENT",
+        "value": "PAY-001"
+       },
+       "description": "Synthetic settlement",
+       "is_reversal": false
+      }
+     },
+     {
+      "sequence": "2",
+      "row_id": "I-OUT",
+      "revision": "1",
+      "supersedes_revision": null,
+      "source_version_ref": "LEDGER-EXPORT-V1",
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "booking_date": "2026-10-20",
+       "value_date": "2026-10-20",
+       "currency": "USD",
+       "direction": "outflow",
+       "amount_minor": "1200",
+       "reference": {
+        "namespace": "CEDAR-PAYMENT",
+        "value": "PAY-002"
+       },
+       "description": "Synthetic settlement",
+       "is_reversal": false
+      }
+     },
+     {
+      "sequence": "3",
+      "row_id": "I-REV",
+      "revision": "1",
+      "supersedes_revision": null,
+      "source_version_ref": "LEDGER-EXPORT-V1",
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "booking_date": "2026-10-20",
+       "value_date": "2026-10-20",
+       "currency": "USD",
+       "direction": "inflow",
+       "amount_minor": "1200",
+       "reference": {
+        "namespace": "CEDAR-PAYMENT",
+        "value": "REV-002"
+       },
+       "description": "Synthetic settlement",
+       "is_reversal": true
+      }
+     },
+     {
+      "sequence": "4",
+      "row_id": "I-MISSING",
+      "revision": "1",
+      "supersedes_revision": null,
+      "source_version_ref": "LEDGER-EXPORT-V1",
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "booking_date": "2026-10-20",
+       "value_date": "2026-10-20",
+       "currency": "USD",
+       "direction": "outflow",
+       "amount_minor": "700",
+       "reference": null,
+       "description": "Synthetic settlement",
+       "is_reversal": false
+      }
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "schema_version": "d30-reconciliation-group-v1",
+    "group_id": "EXT-INITIAL",
+    "source_id": "CEDAR-EXTERNAL",
+    "available_at": "2026-10-21T08:01:00.000Z",
+    "events": [
+     {
+      "sequence": "1",
+      "row_id": "E-FUND",
+      "revision": "1",
+      "supersedes_revision": null,
+      "source_version_ref": "BANK-STATEMENT-V1",
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "booking_date": "2026-10-20",
+       "value_date": "2026-10-20",
+       "currency": "USD",
+       "direction": "inflow",
+       "amount_minor": "5000",
+       "reference": {
+        "namespace": "CEDAR-PAYMENT",
+        "value": "PAY-001"
+       },
+       "description": "Synthetic settlement",
+       "is_reversal": false
+      }
+     },
+     {
+      "sequence": "2",
+      "row_id": "E-OUT",
+      "revision": "1",
+      "supersedes_revision": null,
+      "source_version_ref": "BANK-STATEMENT-V1",
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "booking_date": "2026-10-20",
+       "value_date": "2026-10-20",
+       "currency": "USD",
+       "direction": "outflow",
+       "amount_minor": "1100",
+       "reference": {
+        "namespace": "CEDAR-PAYMENT",
+        "value": "PAY-002"
+       },
+       "description": "Synthetic settlement",
+       "is_reversal": false
+      }
+     },
+     {
+      "sequence": "3",
+      "row_id": "E-REV",
+      "revision": "1",
+      "supersedes_revision": null,
+      "source_version_ref": "BANK-STATEMENT-V1",
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "booking_date": "2026-10-20",
+       "value_date": "2026-10-20",
+       "currency": "USD",
+       "direction": "inflow",
+       "amount_minor": "1200",
+       "reference": {
+        "namespace": "CEDAR-PAYMENT",
+        "value": "REV-002"
+       },
+       "description": "Synthetic settlement",
+       "is_reversal": true
+      }
+     },
+     {
+      "sequence": "4",
+      "row_id": "E-MISSING",
+      "revision": "1",
+      "supersedes_revision": null,
+      "source_version_ref": "BANK-STATEMENT-V1",
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "booking_date": "2026-10-20",
+       "value_date": "2026-10-20",
+       "currency": "USD",
+       "direction": "outflow",
+       "amount_minor": "700",
+       "reference": {
+        "namespace": "CEDAR-PAYMENT",
+        "value": "NOTPROVIDED"
+       },
+       "description": "Synthetic settlement",
+       "is_reversal": false
+      }
+     }
+    ]
+   },
+   {
+    "schema_version": "d30-reconciliation-group-v1",
+    "group_id": "EXT-REVISION",
+    "source_id": "CEDAR-EXTERNAL",
+    "available_at": "2026-10-22T09:00:00.000Z",
+    "events": [
+     {
+      "sequence": "5",
+      "row_id": "E-OUT",
+      "revision": "2",
+      "supersedes_revision": "1",
+      "source_version_ref": "BANK-STATEMENT-V2",
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "booking_date": "2026-10-20",
+       "value_date": "2026-10-20",
+       "currency": "USD",
+       "direction": "outflow",
+       "amount_minor": "1200",
+       "reference": {
+        "namespace": "CEDAR-PAYMENT",
+        "value": "PAY-002"
+       },
+       "description": "Synthetic settlement",
+       "is_reversal": false
+      }
+     },
+     {
+      "sequence": "6",
+      "row_id": "E-MISSING",
+      "revision": "2",
+      "supersedes_revision": "1",
+      "source_version_ref": "BANK-STATEMENT-V2",
+      "action": "withdraw",
+      "movement": null
+     }
+    ]
+   }
+  ],
+  {
+   "internal_head": {
+    "schema_version": "d30-reconciliation-head-v1",
+    "source_id": "CEDAR-INTERNAL",
+    "side": "internal",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "reconciliation_account_id": "CEDAR-SETTLEMENT",
+    "coverage_start": "2026-10-19",
+    "coverage_end": "2026-10-23",
+    "observed_at": "2026-10-23T12:00:00.000Z",
+    "head_sequence": "4",
+    "receipt_ref": "HEAD-INTERNAL"
+   },
+   "external_head": {
+    "schema_version": "d30-reconciliation-head-v1",
+    "source_id": "CEDAR-EXTERNAL",
+    "side": "external",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "reconciliation_account_id": "CEDAR-SETTLEMENT",
+    "coverage_start": "2026-10-19",
+    "coverage_end": "2026-10-23",
+    "observed_at": "2026-10-23T12:00:00.000Z",
+    "head_sequence": "6",
+    "receipt_ref": "HEAD-EXTERNAL"
+   }
+  }
+ ],
+ "expected": {
+  "status": "ok",
+  "code": "EXACT_MATCH_COMPLETE",
+  "coverage": {
+   "internal": {
+    "source_id": "CEDAR-INTERNAL",
+    "receipt_ref": "HEAD-INTERNAL",
+    "observed_at": "2026-10-23T12:00:00.000Z",
+    "coverage_start": "2026-10-19",
+    "coverage_end": "2026-10-23",
+    "head_sequence": "4",
+    "validated_through_sequence": "4",
+    "visible_through_sequence": "4"
+   },
+   "external": {
+    "source_id": "CEDAR-EXTERNAL",
+    "receipt_ref": "HEAD-EXTERNAL",
+    "observed_at": "2026-10-23T12:00:00.000Z",
+    "coverage_start": "2026-10-19",
+    "coverage_end": "2026-10-23",
+    "head_sequence": "6",
+    "validated_through_sequence": "6",
+    "visible_through_sequence": "6"
+   }
+  },
+  "selected": {
+   "internal": [
+    {
+     "row_ref": {
+      "source_id": "CEDAR-INTERNAL",
+      "row_id": "I-FUND",
+      "revision": "1",
+      "sequence": "1",
+      "source_version_ref": "LEDGER-EXPORT-V1"
+     },
+     "group_id": "INT-INITIAL",
+     "available_at": "2026-10-21T08:00:00.000Z",
+     "movement": {
+      "booking_status": "booked",
+      "booking_date": "2026-10-20",
+      "value_date": "2026-10-20",
+      "currency": "USD",
+      "direction": "inflow",
+      "amount_minor": "5000",
+      "reference": {
+       "namespace": "CEDAR-PAYMENT",
+       "value": "PAY-001"
+      },
+      "description": "Synthetic settlement",
+      "is_reversal": false
+     }
+    },
+    {
+     "row_ref": {
+      "source_id": "CEDAR-INTERNAL",
+      "row_id": "I-MISSING",
+      "revision": "1",
+      "sequence": "4",
+      "source_version_ref": "LEDGER-EXPORT-V1"
+     },
+     "group_id": "INT-INITIAL",
+     "available_at": "2026-10-21T08:00:00.000Z",
+     "movement": {
+      "booking_status": "booked",
+      "booking_date": "2026-10-20",
+      "value_date": "2026-10-20",
+      "currency": "USD",
+      "direction": "outflow",
+      "amount_minor": "700",
+      "reference": null,
+      "description": "Synthetic settlement",
+      "is_reversal": false
+     }
+    },
+    {
+     "row_ref": {
+      "source_id": "CEDAR-INTERNAL",
+      "row_id": "I-OUT",
+      "revision": "1",
+      "sequence": "2",
+      "source_version_ref": "LEDGER-EXPORT-V1"
+     },
+     "group_id": "INT-INITIAL",
+     "available_at": "2026-10-21T08:00:00.000Z",
+     "movement": {
+      "booking_status": "booked",
+      "booking_date": "2026-10-20",
+      "value_date": "2026-10-20",
+      "currency": "USD",
+      "direction": "outflow",
+      "amount_minor": "1200",
+      "reference": {
+       "namespace": "CEDAR-PAYMENT",
+       "value": "PAY-002"
+      },
+      "description": "Synthetic settlement",
+      "is_reversal": false
+     }
+    },
+    {
+     "row_ref": {
+      "source_id": "CEDAR-INTERNAL",
+      "row_id": "I-REV",
+      "revision": "1",
+      "sequence": "3",
+      "source_version_ref": "LEDGER-EXPORT-V1"
+     },
+     "group_id": "INT-INITIAL",
+     "available_at": "2026-10-21T08:00:00.000Z",
+     "movement": {
+      "booking_status": "booked",
+      "booking_date": "2026-10-20",
+      "value_date": "2026-10-20",
+      "currency": "USD",
+      "direction": "inflow",
+      "amount_minor": "1200",
+      "reference": {
+       "namespace": "CEDAR-PAYMENT",
+       "value": "REV-002"
+      },
+      "description": "Synthetic settlement",
+      "is_reversal": true
+     }
+    }
+   ],
+   "external": [
+    {
+     "row_ref": {
+      "source_id": "CEDAR-EXTERNAL",
+      "row_id": "E-FUND",
+      "revision": "1",
+      "sequence": "1",
+      "source_version_ref": "BANK-STATEMENT-V1"
+     },
+     "group_id": "EXT-INITIAL",
+     "available_at": "2026-10-21T08:01:00.000Z",
+     "movement": {
+      "booking_status": "booked",
+      "booking_date": "2026-10-20",
+      "value_date": "2026-10-20",
+      "currency": "USD",
+      "direction": "inflow",
+      "amount_minor": "5000",
+      "reference": {
+       "namespace": "CEDAR-PAYMENT",
+       "value": "PAY-001"
+      },
+      "description": "Synthetic settlement",
+      "is_reversal": false
+     }
+    },
+    {
+     "row_ref": {
+      "source_id": "CEDAR-EXTERNAL",
+      "row_id": "E-OUT",
+      "revision": "2",
+      "sequence": "5",
+      "source_version_ref": "BANK-STATEMENT-V2"
+     },
+     "group_id": "EXT-REVISION",
+     "available_at": "2026-10-22T09:00:00.000Z",
+     "movement": {
+      "booking_status": "booked",
+      "booking_date": "2026-10-20",
+      "value_date": "2026-10-20",
+      "currency": "USD",
+      "direction": "outflow",
+      "amount_minor": "1200",
+      "reference": {
+       "namespace": "CEDAR-PAYMENT",
+       "value": "PAY-002"
+      },
+      "description": "Synthetic settlement",
+      "is_reversal": false
+     }
+    },
+    {
+     "row_ref": {
+      "source_id": "CEDAR-EXTERNAL",
+      "row_id": "E-REV",
+      "revision": "1",
+      "sequence": "3",
+      "source_version_ref": "BANK-STATEMENT-V1"
+     },
+     "group_id": "EXT-INITIAL",
+     "available_at": "2026-10-21T08:01:00.000Z",
+     "movement": {
+      "booking_status": "booked",
+      "booking_date": "2026-10-20",
+      "value_date": "2026-10-20",
+      "currency": "USD",
+      "direction": "inflow",
+      "amount_minor": "1200",
+      "reference": {
+       "namespace": "CEDAR-PAYMENT",
+       "value": "REV-002"
+      },
+      "description": "Synthetic settlement",
+      "is_reversal": true
+     }
+    }
+   ],
+   "withdrawn": {
+    "internal": [],
+    "external": [
+     {
+      "row_ref": {
+       "source_id": "CEDAR-EXTERNAL",
+       "row_id": "E-MISSING",
+       "revision": "2",
+       "sequence": "6",
+       "source_version_ref": "BANK-STATEMENT-V2"
+      },
+      "group_id": "EXT-REVISION",
+      "available_at": "2026-10-22T09:00:00.000Z"
+     }
+    ]
+   },
+   "out_of_window_counts": {
+    "internal": "0",
+    "external": "0"
+   }
+  },
+  "matches": [
+   {
+    "reference": {
+     "namespace": "CEDAR-PAYMENT",
+     "value": "PAY-001"
+    },
+    "internal_row_ref": {
+     "source_id": "CEDAR-INTERNAL",
+     "row_id": "I-FUND",
+     "revision": "1",
+     "sequence": "1",
+     "source_version_ref": "LEDGER-EXPORT-V1"
+    },
+    "external_row_ref": {
+     "source_id": "CEDAR-EXTERNAL",
+     "row_id": "E-FUND",
+     "revision": "1",
+     "sequence": "1",
+     "source_version_ref": "BANK-STATEMENT-V1"
+    },
+    "currency": "USD",
+    "direction": "inflow",
+    "amount_minor": "5000",
+    "is_reversal": false,
+    "booking_date_gap_days": 0
+   },
+   {
+    "reference": {
+     "namespace": "CEDAR-PAYMENT",
+     "value": "PAY-002"
+    },
+    "internal_row_ref": {
+     "source_id": "CEDAR-INTERNAL",
+     "row_id": "I-OUT",
+     "revision": "1",
+     "sequence": "2",
+     "source_version_ref": "LEDGER-EXPORT-V1"
+    },
+    "external_row_ref": {
+     "source_id": "CEDAR-EXTERNAL",
+     "row_id": "E-OUT",
+     "revision": "2",
+     "sequence": "5",
+     "source_version_ref": "BANK-STATEMENT-V2"
+    },
+    "currency": "USD",
+    "direction": "outflow",
+    "amount_minor": "1200",
+    "is_reversal": false,
+    "booking_date_gap_days": 0
+   },
+   {
+    "reference": {
+     "namespace": "CEDAR-PAYMENT",
+     "value": "REV-002"
+    },
+    "internal_row_ref": {
+     "source_id": "CEDAR-INTERNAL",
+     "row_id": "I-REV",
+     "revision": "1",
+     "sequence": "3",
+     "source_version_ref": "LEDGER-EXPORT-V1"
+    },
+    "external_row_ref": {
+     "source_id": "CEDAR-EXTERNAL",
+     "row_id": "E-REV",
+     "revision": "1",
+     "sequence": "3",
+     "source_version_ref": "BANK-STATEMENT-V1"
+    },
+    "currency": "USD",
+    "direction": "inflow",
+    "amount_minor": "1200",
+    "is_reversal": true,
+    "booking_date_gap_days": 0
+   }
+  ],
+  "unmatched": [
+   {
+    "side": "internal",
+    "row_ref": {
+     "source_id": "CEDAR-INTERNAL",
+     "row_id": "I-MISSING",
+     "revision": "1",
+     "sequence": "4",
+     "source_version_ref": "LEDGER-EXPORT-V1"
+    },
+    "reason": "MISSING_REFERENCE",
+    "mismatches": []
+   }
+  ],
+  "ambiguous": []
+ }
+}

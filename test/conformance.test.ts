@@ -6,7 +6,7 @@
  * the same values the standalone per-algorithm repo asserts, so a green run
  * means the package, the article and the repo agree on the arithmetic.
  *
- * The catalog stores verified numbers in three shapes. `scripts/sync.mjs` copies
+ * The catalog stores results in several shapes. `scripts/sync.mjs` copies
  * each fixture verbatim and records which one applies in `_manifest.json`:
  *
  *   A  { input, expected }                      — call entry(input), compare fields
@@ -14,9 +14,12 @@
  *   C  { bars, checkpoints } or scenarios[]     — call entry(<price series by
  *                                                 parameter name>), compare each
  *                                                 checkpoint at its index
+ *   D  paired input and expected output files
  *   E  implementation-fixtures.json             — native-port contract: exact
  *                                                 EPS output, or indicator latest,
  *                                                 warm-up, causality and boundaries
+ *   F  scenario lists
+ *   G  ordered arguments with Python results (including async calls)
  *
  * Fixtures are never edited here. Tests run straight off `src/` via Node's
  * type-stripping — no build required.
@@ -36,7 +39,7 @@ interface ManifestTopic {
   entry: string;
   archetype: string;
   fixture: string | null;
-  convention: "A" | "B" | "C" | "D" | "E" | "F" | "none";
+  convention: "A" | "B" | "C" | "D" | "E" | "F" | "G" | "none";
   entryParams: string[];
   fixtureKeys: string[];
 }
@@ -260,6 +263,22 @@ function conventionDArgs(topic: ManifestTopic, input: unknown): unknown[] {
 describe("conformance: catalog worked examples", () => {
   test("the catalog still ships fixtures to check", () => {
     assert.ok(runnable.length > 0, "no runnable fixtures found — did scripts/sync.mjs run?");
+  });
+
+  describe("G · Python reference calls", () => {
+    for (const topic of runnable.filter((t) => t.convention === "G")) {
+      test(`${topic.id} — ${topic.path}`, async () => {
+        const {args, expected} = loadFixture(topic) as { args: unknown[]; expected: unknown };
+        const run = await loadEntry(topic);
+        const input = structuredClone(args);
+        const actual = await run(...input);
+        assert.deepStrictEqual(input, args, "mutated input");
+        // Factor regressions use floating point. Money, hashes, timestamps,
+        // journal snapshots and payment decisions must match exactly.
+        if (topic.id.startsWith("D17-")) expectedSubset(actual, expected, topic.id);
+        else assert.deepStrictEqual(actual, expected);
+      });
+    }
   });
 
   // --- Convention A --------------------------------------------------------

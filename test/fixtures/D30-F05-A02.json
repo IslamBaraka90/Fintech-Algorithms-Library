@@ -1,0 +1,755 @@
+{
+ "source": "datasets/cases.json",
+ "case": "canonical",
+ "python": "correct_journal",
+ "args": [
+  {
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "accounts": [
+    {
+     "account_id": "cash_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "status": "active"
+    },
+    {
+     "account_id": "deposits_ada_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "deposits_ben_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "deposits_cora_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "fee_income_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "income",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "interest_expense_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "expense",
+     "normal_side": "debit",
+     "status": "active"
+    },
+    {
+     "account_id": "opening_equity_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "equity",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "unallocated_receipts_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "cash_eur",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "EUR",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "status": "active"
+    },
+    {
+     "account_id": "deposits_ada_eur",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "EUR",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "closed_deposits_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "closed"
+    },
+    {
+     "account_id": "other_entity_cash_usd",
+     "ledger_id": "CB-OTHER",
+     "entity_id": "CB-B",
+     "currency": "USD",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "status": "active"
+    }
+   ],
+   "next_sequence": "3",
+   "journals": [
+    {
+     "schema_version": "d30-journal-v1",
+     "entity_id": "CB-A",
+     "ledger_id": "CB-GENERAL",
+     "journal_id": "J-FUNDING",
+     "business_operation_id": "OP-FUNDING",
+     "currency": "USD",
+     "effective_at": "2026-10-20T09:00:00.000Z",
+     "source_available_at": "2026-10-20T09:00:00.000Z",
+     "booking_period": "2026-10",
+     "legs": [
+      {
+       "account_id": "cash_usd",
+       "side": "debit",
+       "amount_minor": "100000"
+      },
+      {
+       "account_id": "deposits_ada_usd",
+       "side": "credit",
+       "amount_minor": "100000"
+      }
+     ],
+     "sequence": "1",
+     "recorded_at": "2026-10-20T09:01:00.000Z",
+     "adjustment_reason": ""
+    },
+    {
+     "schema_version": "d30-journal-v1",
+     "entity_id": "CB-A",
+     "ledger_id": "CB-GENERAL",
+     "journal_id": "J-WRONG-TRANSFER",
+     "business_operation_id": "OP-WRONG",
+     "currency": "USD",
+     "effective_at": "2026-10-20T10:00:00.000Z",
+     "source_available_at": "2026-10-20T10:00:00.000Z",
+     "booking_period": "2026-10",
+     "legs": [
+      {
+       "account_id": "deposits_ada_usd",
+       "side": "debit",
+       "amount_minor": "2500"
+      },
+      {
+       "account_id": "deposits_ben_usd",
+       "side": "credit",
+       "amount_minor": "2500"
+      }
+     ],
+     "sequence": "2",
+     "recorded_at": "2026-10-20T10:01:00.000Z",
+     "adjustment_reason": ""
+    }
+   ],
+   "operations": {
+    "OP-FUNDING": {
+     "signature": "{\"booking_period\":\"2026-10\",\"business_operation_id\":\"OP-FUNDING\",\"currency\":\"USD\",\"effective_at\":\"2026-10-20T09:00:00.000Z\",\"entity_id\":\"CB-A\",\"journal_id\":\"J-FUNDING\",\"ledger_id\":\"CB-GENERAL\",\"legs\":[{\"account_id\":\"cash_usd\",\"amount_minor\":\"100000\",\"side\":\"debit\"},{\"account_id\":\"deposits_ada_usd\",\"amount_minor\":\"100000\",\"side\":\"credit\"}],\"schema_version\":\"d30-journal-v1\",\"source_available_at\":\"2026-10-20T09:00:00.000Z\"}",
+     "journal": {
+      "schema_version": "d30-journal-v1",
+      "entity_id": "CB-A",
+      "ledger_id": "CB-GENERAL",
+      "journal_id": "J-FUNDING",
+      "business_operation_id": "OP-FUNDING",
+      "currency": "USD",
+      "effective_at": "2026-10-20T09:00:00.000Z",
+      "source_available_at": "2026-10-20T09:00:00.000Z",
+      "booking_period": "2026-10",
+      "legs": [
+       {
+        "account_id": "cash_usd",
+        "side": "debit",
+        "amount_minor": "100000"
+       },
+       {
+        "account_id": "deposits_ada_usd",
+        "side": "credit",
+        "amount_minor": "100000"
+       }
+      ],
+      "sequence": "1",
+      "recorded_at": "2026-10-20T09:01:00.000Z",
+      "adjustment_reason": ""
+     }
+    },
+    "OP-WRONG": {
+     "signature": "{\"booking_period\":\"2026-10\",\"business_operation_id\":\"OP-WRONG\",\"currency\":\"USD\",\"effective_at\":\"2026-10-20T10:00:00.000Z\",\"entity_id\":\"CB-A\",\"journal_id\":\"J-WRONG-TRANSFER\",\"ledger_id\":\"CB-GENERAL\",\"legs\":[{\"account_id\":\"deposits_ada_usd\",\"amount_minor\":\"2500\",\"side\":\"debit\"},{\"account_id\":\"deposits_ben_usd\",\"amount_minor\":\"2500\",\"side\":\"credit\"}],\"schema_version\":\"d30-journal-v1\",\"source_available_at\":\"2026-10-20T10:00:00.000Z\"}",
+     "journal": {
+      "schema_version": "d30-journal-v1",
+      "entity_id": "CB-A",
+      "ledger_id": "CB-GENERAL",
+      "journal_id": "J-WRONG-TRANSFER",
+      "business_operation_id": "OP-WRONG",
+      "currency": "USD",
+      "effective_at": "2026-10-20T10:00:00.000Z",
+      "source_available_at": "2026-10-20T10:00:00.000Z",
+      "booking_period": "2026-10",
+      "legs": [
+       {
+        "account_id": "deposits_ada_usd",
+        "side": "debit",
+        "amount_minor": "2500"
+       },
+       {
+        "account_id": "deposits_ben_usd",
+        "side": "credit",
+        "amount_minor": "2500"
+       }
+      ],
+      "sequence": "2",
+      "recorded_at": "2026-10-20T10:01:00.000Z",
+      "adjustment_reason": ""
+     }
+    }
+   },
+   "corrections": []
+  },
+  {
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "currency": "USD",
+   "effective_at": "2026-10-20T10:00:00.000Z",
+   "source_available_at": "2026-10-22T08:00:00.000Z",
+   "booking_period": "2026-10",
+   "schema_version": "d30-correction-v1",
+   "correction_id": "CORR-TRANSFER-1",
+   "original_journal_id": "J-WRONG-TRANSFER",
+   "reversal_journal_id": "J-REVERSE-TRANSFER",
+   "reversal_business_operation_id": "OP-REVERSE",
+   "reason": "Wrong beneficiary and amount",
+   "replacement": {
+    "schema_version": "d30-journal-v1",
+    "entity_id": "CB-A",
+    "ledger_id": "CB-GENERAL",
+    "journal_id": "J-CORRECT-TRANSFER",
+    "business_operation_id": "OP-REPLACE",
+    "currency": "USD",
+    "effective_at": "2026-10-20T10:00:00.000Z",
+    "source_available_at": "2026-10-22T08:00:00.000Z",
+    "booking_period": "2026-10",
+    "legs": [
+     {
+      "account_id": "deposits_ada_usd",
+      "side": "debit",
+      "amount_minor": "2400"
+     },
+     {
+      "account_id": "deposits_cora_usd",
+      "side": "credit",
+      "amount_minor": "2400"
+     }
+    ]
+   }
+  },
+  {
+   "recorded_at": "2026-10-22T08:01:00.000Z",
+   "open_periods": [
+    "2026-10"
+   ],
+   "allow_current_period_adjustment": false,
+   "adjustment_reason": ""
+  }
+ ],
+ "expected": {
+  "status": "committed",
+  "code": "CORRECTION_POSTED",
+  "outcome": {
+   "relationship": {
+    "correction_id": "CORR-TRANSFER-1",
+    "original_journal_id": "J-WRONG-TRANSFER",
+    "reversal_journal_id": "J-REVERSE-TRANSFER",
+    "reason": "Wrong beneficiary and amount",
+    "replacement_journal_id": "J-CORRECT-TRANSFER",
+    "recorded_at": "2026-10-22T08:01:00.000Z"
+   },
+   "reversal": {
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "effective_at": "2026-10-20T10:00:00.000Z",
+    "source_available_at": "2026-10-22T08:00:00.000Z",
+    "booking_period": "2026-10",
+    "schema_version": "d30-journal-v1",
+    "journal_id": "J-REVERSE-TRANSFER",
+    "business_operation_id": "OP-REVERSE",
+    "legs": [
+     {
+      "account_id": "deposits_ada_usd",
+      "side": "credit",
+      "amount_minor": "2500"
+     },
+     {
+      "account_id": "deposits_ben_usd",
+      "side": "debit",
+      "amount_minor": "2500"
+     }
+    ],
+    "sequence": "3",
+    "recorded_at": "2026-10-22T08:01:00.000Z",
+    "adjustment_reason": ""
+   },
+   "replacement": {
+    "schema_version": "d30-journal-v1",
+    "entity_id": "CB-A",
+    "ledger_id": "CB-GENERAL",
+    "journal_id": "J-CORRECT-TRANSFER",
+    "business_operation_id": "OP-REPLACE",
+    "currency": "USD",
+    "effective_at": "2026-10-20T10:00:00.000Z",
+    "source_available_at": "2026-10-22T08:00:00.000Z",
+    "booking_period": "2026-10",
+    "legs": [
+     {
+      "account_id": "deposits_ada_usd",
+      "side": "debit",
+      "amount_minor": "2400"
+     },
+     {
+      "account_id": "deposits_cora_usd",
+      "side": "credit",
+      "amount_minor": "2400"
+     }
+    ],
+    "sequence": "4",
+    "recorded_at": "2026-10-22T08:01:00.000Z",
+    "adjustment_reason": ""
+   }
+  },
+  "resulting_state": {
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "accounts": [
+    {
+     "account_id": "cash_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "status": "active"
+    },
+    {
+     "account_id": "deposits_ada_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "deposits_ben_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "deposits_cora_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "fee_income_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "income",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "interest_expense_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "expense",
+     "normal_side": "debit",
+     "status": "active"
+    },
+    {
+     "account_id": "opening_equity_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "equity",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "unallocated_receipts_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "cash_eur",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "EUR",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "status": "active"
+    },
+    {
+     "account_id": "deposits_ada_eur",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "EUR",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "closed_deposits_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "closed"
+    },
+    {
+     "account_id": "other_entity_cash_usd",
+     "ledger_id": "CB-OTHER",
+     "entity_id": "CB-B",
+     "currency": "USD",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "status": "active"
+    }
+   ],
+   "next_sequence": "5",
+   "journals": [
+    {
+     "schema_version": "d30-journal-v1",
+     "entity_id": "CB-A",
+     "ledger_id": "CB-GENERAL",
+     "journal_id": "J-FUNDING",
+     "business_operation_id": "OP-FUNDING",
+     "currency": "USD",
+     "effective_at": "2026-10-20T09:00:00.000Z",
+     "source_available_at": "2026-10-20T09:00:00.000Z",
+     "booking_period": "2026-10",
+     "legs": [
+      {
+       "account_id": "cash_usd",
+       "side": "debit",
+       "amount_minor": "100000"
+      },
+      {
+       "account_id": "deposits_ada_usd",
+       "side": "credit",
+       "amount_minor": "100000"
+      }
+     ],
+     "sequence": "1",
+     "recorded_at": "2026-10-20T09:01:00.000Z",
+     "adjustment_reason": ""
+    },
+    {
+     "schema_version": "d30-journal-v1",
+     "entity_id": "CB-A",
+     "ledger_id": "CB-GENERAL",
+     "journal_id": "J-WRONG-TRANSFER",
+     "business_operation_id": "OP-WRONG",
+     "currency": "USD",
+     "effective_at": "2026-10-20T10:00:00.000Z",
+     "source_available_at": "2026-10-20T10:00:00.000Z",
+     "booking_period": "2026-10",
+     "legs": [
+      {
+       "account_id": "deposits_ada_usd",
+       "side": "debit",
+       "amount_minor": "2500"
+      },
+      {
+       "account_id": "deposits_ben_usd",
+       "side": "credit",
+       "amount_minor": "2500"
+      }
+     ],
+     "sequence": "2",
+     "recorded_at": "2026-10-20T10:01:00.000Z",
+     "adjustment_reason": ""
+    },
+    {
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "effective_at": "2026-10-20T10:00:00.000Z",
+     "source_available_at": "2026-10-22T08:00:00.000Z",
+     "booking_period": "2026-10",
+     "schema_version": "d30-journal-v1",
+     "journal_id": "J-REVERSE-TRANSFER",
+     "business_operation_id": "OP-REVERSE",
+     "legs": [
+      {
+       "account_id": "deposits_ada_usd",
+       "side": "credit",
+       "amount_minor": "2500"
+      },
+      {
+       "account_id": "deposits_ben_usd",
+       "side": "debit",
+       "amount_minor": "2500"
+      }
+     ],
+     "sequence": "3",
+     "recorded_at": "2026-10-22T08:01:00.000Z",
+     "adjustment_reason": ""
+    },
+    {
+     "schema_version": "d30-journal-v1",
+     "entity_id": "CB-A",
+     "ledger_id": "CB-GENERAL",
+     "journal_id": "J-CORRECT-TRANSFER",
+     "business_operation_id": "OP-REPLACE",
+     "currency": "USD",
+     "effective_at": "2026-10-20T10:00:00.000Z",
+     "source_available_at": "2026-10-22T08:00:00.000Z",
+     "booking_period": "2026-10",
+     "legs": [
+      {
+       "account_id": "deposits_ada_usd",
+       "side": "debit",
+       "amount_minor": "2400"
+      },
+      {
+       "account_id": "deposits_cora_usd",
+       "side": "credit",
+       "amount_minor": "2400"
+      }
+     ],
+     "sequence": "4",
+     "recorded_at": "2026-10-22T08:01:00.000Z",
+     "adjustment_reason": ""
+    }
+   ],
+   "operations": {
+    "OP-FUNDING": {
+     "signature": "{\"booking_period\":\"2026-10\",\"business_operation_id\":\"OP-FUNDING\",\"currency\":\"USD\",\"effective_at\":\"2026-10-20T09:00:00.000Z\",\"entity_id\":\"CB-A\",\"journal_id\":\"J-FUNDING\",\"ledger_id\":\"CB-GENERAL\",\"legs\":[{\"account_id\":\"cash_usd\",\"amount_minor\":\"100000\",\"side\":\"debit\"},{\"account_id\":\"deposits_ada_usd\",\"amount_minor\":\"100000\",\"side\":\"credit\"}],\"schema_version\":\"d30-journal-v1\",\"source_available_at\":\"2026-10-20T09:00:00.000Z\"}",
+     "journal": {
+      "schema_version": "d30-journal-v1",
+      "entity_id": "CB-A",
+      "ledger_id": "CB-GENERAL",
+      "journal_id": "J-FUNDING",
+      "business_operation_id": "OP-FUNDING",
+      "currency": "USD",
+      "effective_at": "2026-10-20T09:00:00.000Z",
+      "source_available_at": "2026-10-20T09:00:00.000Z",
+      "booking_period": "2026-10",
+      "legs": [
+       {
+        "account_id": "cash_usd",
+        "side": "debit",
+        "amount_minor": "100000"
+       },
+       {
+        "account_id": "deposits_ada_usd",
+        "side": "credit",
+        "amount_minor": "100000"
+       }
+      ],
+      "sequence": "1",
+      "recorded_at": "2026-10-20T09:01:00.000Z",
+      "adjustment_reason": ""
+     }
+    },
+    "OP-WRONG": {
+     "signature": "{\"booking_period\":\"2026-10\",\"business_operation_id\":\"OP-WRONG\",\"currency\":\"USD\",\"effective_at\":\"2026-10-20T10:00:00.000Z\",\"entity_id\":\"CB-A\",\"journal_id\":\"J-WRONG-TRANSFER\",\"ledger_id\":\"CB-GENERAL\",\"legs\":[{\"account_id\":\"deposits_ada_usd\",\"amount_minor\":\"2500\",\"side\":\"debit\"},{\"account_id\":\"deposits_ben_usd\",\"amount_minor\":\"2500\",\"side\":\"credit\"}],\"schema_version\":\"d30-journal-v1\",\"source_available_at\":\"2026-10-20T10:00:00.000Z\"}",
+     "journal": {
+      "schema_version": "d30-journal-v1",
+      "entity_id": "CB-A",
+      "ledger_id": "CB-GENERAL",
+      "journal_id": "J-WRONG-TRANSFER",
+      "business_operation_id": "OP-WRONG",
+      "currency": "USD",
+      "effective_at": "2026-10-20T10:00:00.000Z",
+      "source_available_at": "2026-10-20T10:00:00.000Z",
+      "booking_period": "2026-10",
+      "legs": [
+       {
+        "account_id": "deposits_ada_usd",
+        "side": "debit",
+        "amount_minor": "2500"
+       },
+       {
+        "account_id": "deposits_ben_usd",
+        "side": "credit",
+        "amount_minor": "2500"
+       }
+      ],
+      "sequence": "2",
+      "recorded_at": "2026-10-20T10:01:00.000Z",
+      "adjustment_reason": ""
+     }
+    },
+    "OP-REVERSE": {
+     "signature": "{\"booking_period\":\"2026-10\",\"business_operation_id\":\"OP-REVERSE\",\"currency\":\"USD\",\"effective_at\":\"2026-10-20T10:00:00.000Z\",\"entity_id\":\"CB-A\",\"journal_id\":\"J-REVERSE-TRANSFER\",\"ledger_id\":\"CB-GENERAL\",\"legs\":[{\"account_id\":\"deposits_ada_usd\",\"amount_minor\":\"2500\",\"side\":\"credit\"},{\"account_id\":\"deposits_ben_usd\",\"amount_minor\":\"2500\",\"side\":\"debit\"}],\"schema_version\":\"d30-journal-v1\",\"source_available_at\":\"2026-10-22T08:00:00.000Z\"}",
+     "journal": {
+      "ledger_id": "CB-GENERAL",
+      "entity_id": "CB-A",
+      "currency": "USD",
+      "effective_at": "2026-10-20T10:00:00.000Z",
+      "source_available_at": "2026-10-22T08:00:00.000Z",
+      "booking_period": "2026-10",
+      "schema_version": "d30-journal-v1",
+      "journal_id": "J-REVERSE-TRANSFER",
+      "business_operation_id": "OP-REVERSE",
+      "legs": [
+       {
+        "account_id": "deposits_ada_usd",
+        "side": "credit",
+        "amount_minor": "2500"
+       },
+       {
+        "account_id": "deposits_ben_usd",
+        "side": "debit",
+        "amount_minor": "2500"
+       }
+      ],
+      "sequence": "3",
+      "recorded_at": "2026-10-22T08:01:00.000Z",
+      "adjustment_reason": ""
+     }
+    },
+    "OP-REPLACE": {
+     "signature": "{\"booking_period\":\"2026-10\",\"business_operation_id\":\"OP-REPLACE\",\"currency\":\"USD\",\"effective_at\":\"2026-10-20T10:00:00.000Z\",\"entity_id\":\"CB-A\",\"journal_id\":\"J-CORRECT-TRANSFER\",\"ledger_id\":\"CB-GENERAL\",\"legs\":[{\"account_id\":\"deposits_ada_usd\",\"amount_minor\":\"2400\",\"side\":\"debit\"},{\"account_id\":\"deposits_cora_usd\",\"amount_minor\":\"2400\",\"side\":\"credit\"}],\"schema_version\":\"d30-journal-v1\",\"source_available_at\":\"2026-10-22T08:00:00.000Z\"}",
+     "journal": {
+      "schema_version": "d30-journal-v1",
+      "entity_id": "CB-A",
+      "ledger_id": "CB-GENERAL",
+      "journal_id": "J-CORRECT-TRANSFER",
+      "business_operation_id": "OP-REPLACE",
+      "currency": "USD",
+      "effective_at": "2026-10-20T10:00:00.000Z",
+      "source_available_at": "2026-10-22T08:00:00.000Z",
+      "booking_period": "2026-10",
+      "legs": [
+       {
+        "account_id": "deposits_ada_usd",
+        "side": "debit",
+        "amount_minor": "2400"
+       },
+       {
+        "account_id": "deposits_cora_usd",
+        "side": "credit",
+        "amount_minor": "2400"
+       }
+      ],
+      "sequence": "4",
+      "recorded_at": "2026-10-22T08:01:00.000Z",
+      "adjustment_reason": ""
+     }
+    }
+   },
+   "corrections": [
+    {
+     "correction_id": "CORR-TRANSFER-1",
+     "signature": "{\"booking_period\":\"2026-10\",\"correction_id\":\"CORR-TRANSFER-1\",\"currency\":\"USD\",\"effective_at\":\"2026-10-20T10:00:00.000Z\",\"entity_id\":\"CB-A\",\"ledger_id\":\"CB-GENERAL\",\"original_journal_id\":\"J-WRONG-TRANSFER\",\"reason\":\"Wrong beneficiary and amount\",\"replacement\":{\"booking_period\":\"2026-10\",\"business_operation_id\":\"OP-REPLACE\",\"currency\":\"USD\",\"effective_at\":\"2026-10-20T10:00:00.000Z\",\"entity_id\":\"CB-A\",\"journal_id\":\"J-CORRECT-TRANSFER\",\"ledger_id\":\"CB-GENERAL\",\"legs\":[{\"account_id\":\"deposits_ada_usd\",\"amount_minor\":\"2400\",\"side\":\"debit\"},{\"account_id\":\"deposits_cora_usd\",\"amount_minor\":\"2400\",\"side\":\"credit\"}],\"schema_version\":\"d30-journal-v1\",\"source_available_at\":\"2026-10-22T08:00:00.000Z\"},\"reversal_business_operation_id\":\"OP-REVERSE\",\"reversal_journal_id\":\"J-REVERSE-TRANSFER\",\"schema_version\":\"d30-correction-v1\",\"source_available_at\":\"2026-10-22T08:00:00.000Z\"}",
+     "outcome": {
+      "relationship": {
+       "correction_id": "CORR-TRANSFER-1",
+       "original_journal_id": "J-WRONG-TRANSFER",
+       "reversal_journal_id": "J-REVERSE-TRANSFER",
+       "reason": "Wrong beneficiary and amount",
+       "replacement_journal_id": "J-CORRECT-TRANSFER",
+       "recorded_at": "2026-10-22T08:01:00.000Z"
+      },
+      "reversal": {
+       "ledger_id": "CB-GENERAL",
+       "entity_id": "CB-A",
+       "currency": "USD",
+       "effective_at": "2026-10-20T10:00:00.000Z",
+       "source_available_at": "2026-10-22T08:00:00.000Z",
+       "booking_period": "2026-10",
+       "schema_version": "d30-journal-v1",
+       "journal_id": "J-REVERSE-TRANSFER",
+       "business_operation_id": "OP-REVERSE",
+       "legs": [
+        {
+         "account_id": "deposits_ada_usd",
+         "side": "credit",
+         "amount_minor": "2500"
+        },
+        {
+         "account_id": "deposits_ben_usd",
+         "side": "debit",
+         "amount_minor": "2500"
+        }
+       ],
+       "sequence": "3",
+       "recorded_at": "2026-10-22T08:01:00.000Z",
+       "adjustment_reason": ""
+      },
+      "replacement": {
+       "schema_version": "d30-journal-v1",
+       "entity_id": "CB-A",
+       "ledger_id": "CB-GENERAL",
+       "journal_id": "J-CORRECT-TRANSFER",
+       "business_operation_id": "OP-REPLACE",
+       "currency": "USD",
+       "effective_at": "2026-10-20T10:00:00.000Z",
+       "source_available_at": "2026-10-22T08:00:00.000Z",
+       "booking_period": "2026-10",
+       "legs": [
+        {
+         "account_id": "deposits_ada_usd",
+         "side": "debit",
+         "amount_minor": "2400"
+        },
+        {
+         "account_id": "deposits_cora_usd",
+         "side": "credit",
+         "amount_minor": "2400"
+        }
+       ],
+       "sequence": "4",
+       "recorded_at": "2026-10-22T08:01:00.000Z",
+       "adjustment_reason": ""
+      }
+     }
+    }
+   ]
+  }
+ }
+}

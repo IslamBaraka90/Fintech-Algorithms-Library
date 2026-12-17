@@ -6,6 +6,32 @@ The package is pre-1.0. Breaking changes go in the minor version, additive and
 corrective changes in the patch — so `0.11.0 → 0.12.0` can break you and
 `0.12.0 → 0.12.1` cannot.
 
+## 0.13.3 — 2026-12-17
+
+The library now exports **776 algorithms across 22 domains and 101 families**.
+The 717 existing subpaths and their entry points are unchanged.
+
+### New algorithms
+
+- 30 factor investing and asset pricing algorithms, including CAPM beta.
+- 1 payment simulation in Payments and Money Movement.
+- 28 banking ledger and reconciliation algorithms covering journal posting,
+  reservations, reconciliation, scheduled accruals and integrity checks.
+
+### Integration and checks
+
+- The generator now follows the catalog's declared TypeScript source and
+  function. This resolves seven ambiguous ledger exports and keeps helpers
+  separate from the primary `run` function.
+- All 59 additions have executable examples checked against Python results.
+  This brings result checks to 682 algorithms. The other 94 have contract
+  checks only.
+- Use `await` for the five asynchronous ledger integrity functions
+  (`D30-F05-A04` through `D30-F05-A08`). Signed checkpoints use Web Crypto
+  and a bundled Ed25519 implementation from `@noble/curves`. The package
+  still requires no runtime dependency installs. See `vendor/NOTICES.txt`
+  for the upstream licenses.
+
 ## 0.13.2 — 2026-09-22
 
 Portfolio Construction. Nothing is removed or renamed: every subpath published

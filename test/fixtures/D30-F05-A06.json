@@ -1,0 +1,114 @@
+{
+ "source": "datasets/signed-cases.json",
+ "case": "SC001",
+ "python": "verify_signed_checkpoint",
+ "args": [
+  {
+   "schema_version": "d30-signed-checkpoint-verification-v1",
+   "stream_id": "CB-GENERAL-EXPORT-V1",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "verification_at": "2026-10-25T12:00:00.000Z",
+   "policy": "current-trust-at-verification-v1",
+   "expected_checkpoint": {
+    "schema_version": "d30-integrity-checkpoint-v1",
+    "checkpoint_id": "CHECKPOINT-4",
+    "stream_id": "CB-GENERAL-EXPORT-V1",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "created_at": "2026-10-24T12:00:00.000Z",
+    "through_sequence": "4",
+    "group_count": "3",
+    "chain_head": "8af37be6b7835169129ae57b561d98c0fe36e231921c76029f5aff8c9540beea",
+    "merkle_root": "34ad17bffd657e7227adb7083eb1be5d0a7f9bcd5ba6b404313dce2242393192",
+    "merkle_size": "3"
+   }
+  },
+  {
+   "schema_version": "d30-signed-checkpoint-v1",
+   "key_id": "PUBLIC-RFC8032-TEST1",
+   "algorithm": "Ed25519",
+   "checkpoint": {
+    "schema_version": "d30-integrity-checkpoint-v1",
+    "checkpoint_id": "CHECKPOINT-4",
+    "stream_id": "CB-GENERAL-EXPORT-V1",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "created_at": "2026-10-24T12:00:00.000Z",
+    "through_sequence": "4",
+    "group_count": "3",
+    "chain_head": "8af37be6b7835169129ae57b561d98c0fe36e231921c76029f5aff8c9540beea",
+    "merkle_root": "34ad17bffd657e7227adb7083eb1be5d0a7f9bcd5ba6b404313dce2242393192",
+    "merkle_size": "3"
+   },
+   "signature_hex": "827854b4fb68bd04743c5cf9ec14651aaf498f070504181e5e24299970d4d681886762a9cbb8a00ed8f0dd3d8aeab81cd43ae28651422aa62cb93bcbc049fa0b"
+  },
+  {
+   "schema_version": "d30-checkpoint-trust-registry-v1",
+   "stream_id": "CB-GENERAL-EXPORT-V1",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "observed_at": "2026-10-25T13:00:00.000Z",
+   "receipt_ref": "INDEPENDENT-TRUST-RECEIPT",
+   "keys": [
+    {
+     "key_id": "PUBLIC-RFC8032-TEST1",
+     "algorithm": "Ed25519",
+     "public_key_hex": "d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a",
+     "valid_from": "2026-01-01T00:00:00.000Z",
+     "valid_until": "2027-01-01T00:00:00.000Z",
+     "revoked_at": null
+    }
+   ]
+  }
+ ],
+ "expected": {
+  "status": "pass",
+  "code": "TRUSTED_CHECKPOINT_BOUND",
+  "scope": {
+   "stream_id": "CB-GENERAL-EXPORT-V1",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "verification_at": "2026-10-25T12:00:00.000Z",
+   "policy": "current-trust-at-verification-v1"
+  },
+  "checkpoint": {
+   "schema_version": "d30-integrity-checkpoint-v1",
+   "checkpoint_id": "CHECKPOINT-4",
+   "stream_id": "CB-GENERAL-EXPORT-V1",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "created_at": "2026-10-24T12:00:00.000Z",
+   "through_sequence": "4",
+   "group_count": "3",
+   "chain_head": "8af37be6b7835169129ae57b561d98c0fe36e231921c76029f5aff8c9540beea",
+   "merkle_root": "34ad17bffd657e7227adb7083eb1be5d0a7f9bcd5ba6b404313dce2242393192",
+   "merkle_size": "3"
+  },
+  "key": {
+   "key_id": "PUBLIC-RFC8032-TEST1",
+   "algorithm": "Ed25519",
+   "public_key_hex": "d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a"
+  },
+  "checks": {
+   "signature": {
+    "status": "pass",
+    "code": "SIGNATURE_VALID"
+   },
+   "authority": {
+    "status": "pass",
+    "code": "KEY_AUTHORIZED"
+   },
+   "binding": {
+    "status": "pass",
+    "code": "EXPECTED_CHECKPOINT_MATCH"
+   }
+  },
+  "framing": {
+   "checkpoint_hex": "4433302d494e544547524954592d434845434b504f494e542d5631000000001b6433302d696e746567726974792d636865636b706f696e742d76310000000c434845434b504f494e542d340000001443422d47454e4552414c2d4558504f52542d56310000000a43422d47454e4552414c0000000443422d4100000018323032362d31302d32345431323a30303a30302e3030305a00000001340000000133000000403861663337626536623738333531363931323961653537623536316439386330666533366532333139323163373630323966356166663863393534306265656100000040333461643137626666643635376537323237616462373038336562316265356430613766396263643562613662343034333133646365323234323339333139320000000133",
+   "envelope_hex": "4433302d5349474e45442d434845434b504f494e542d563100000000186433302d7369676e65642d636865636b706f696e742d7631000000145055424c49432d524643383033322d544553543100000007456432353531390000012c4433302d494e544547524954592d434845434b504f494e542d5631000000001b6433302d696e746567726974792d636865636b706f696e742d76310000000c434845434b504f494e542d340000001443422d47454e4552414c2d4558504f52542d56310000000a43422d47454e4552414c0000000443422d4100000018323032362d31302d32345431323a30303a30302e3030305a00000001340000000133000000403861663337626536623738333531363931323961653537623536316439386330666533366532333139323163373630323966356166663863393534306265656100000040333461643137626666643635376537323237616462373038336562316265356430613766396263643562613662343034333133646365323234323339333139320000000133000000803832373835346234666236386264303437343363356366396563313436353161616634393866303730353034313831653565323432393939373064346436383138383637363261396362623861303065643866306464336438616561623831636434336165323836353134323261613632636239336263626330343966613062",
+   "envelope_sha256": "8c3d6bb3a098a957a5b555064cda453528aff09995a63a944fd902076f523972"
+  }
+ },
+ "async": true
+}

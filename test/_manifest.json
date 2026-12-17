@@ -1,6 +1,6 @@
 {
   "generatedFrom": "scripts/sync.mjs",
-  "topicCount": 717,
+  "topicCount": 776,
   "topics": [
     {
       "id": "D00-F01-A01",
@@ -11619,6 +11619,456 @@
       "fixtureKeys": []
     },
     {
+      "id": "D17-F01-A01",
+      "path": "factor-investing-and-asset-pricing/asset-pricing-models/capm-beta",
+      "entry": "capmBeta",
+      "archetype": "record-transform",
+      "fixture": "D17-F01-A01.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F01-A02",
+      "path": "factor-investing-and-asset-pricing/asset-pricing-models/fama-french-three-factor-model",
+      "entry": "famaFrenchThreeFactorModel",
+      "archetype": "record-transform",
+      "fixture": "D17-F01-A02.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F01-A03",
+      "path": "factor-investing-and-asset-pricing/asset-pricing-models/carhart-four-factor-model",
+      "entry": "carhartFourFactorModel",
+      "archetype": "record-transform",
+      "fixture": "D17-F01-A03.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F01-A04",
+      "path": "factor-investing-and-asset-pricing/asset-pricing-models/fama-french-five-factor-model",
+      "entry": "famaFrenchFiveFactorModel",
+      "archetype": "record-transform",
+      "fixture": "D17-F01-A04.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F01-A05",
+      "path": "factor-investing-and-asset-pricing/asset-pricing-models/arbitrage-pricing-theory",
+      "entry": "arbitragePricingTheory",
+      "archetype": "record-transform",
+      "fixture": "D17-F01-A05.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F02-A01",
+      "path": "factor-investing-and-asset-pricing/cross-sectional-factors/value-factor-score",
+      "entry": "valueFactorScore",
+      "archetype": "record-transform",
+      "fixture": "D17-F02-A01.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F02-A02",
+      "path": "factor-investing-and-asset-pricing/cross-sectional-factors/size-factor-score",
+      "entry": "sizeFactorScore",
+      "archetype": "record-transform",
+      "fixture": "D17-F02-A02.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F02-A03",
+      "path": "factor-investing-and-asset-pricing/cross-sectional-factors/momentum-factor-score",
+      "entry": "momentumFactorScore",
+      "archetype": "record-transform",
+      "fixture": "D17-F02-A03.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F02-A04",
+      "path": "factor-investing-and-asset-pricing/cross-sectional-factors/quality-factor-score",
+      "entry": "qualityFactorScore",
+      "archetype": "record-transform",
+      "fixture": "D17-F02-A04.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F02-A05",
+      "path": "factor-investing-and-asset-pricing/cross-sectional-factors/low-volatility-factor-score",
+      "entry": "lowVolatilityFactorScore",
+      "archetype": "record-transform",
+      "fixture": "D17-F02-A05.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F02-A06",
+      "path": "factor-investing-and-asset-pricing/cross-sectional-factors/profitability-factor-score",
+      "entry": "profitabilityFactorScore",
+      "archetype": "record-transform",
+      "fixture": "D17-F02-A06.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F03-A01",
+      "path": "factor-investing-and-asset-pricing/factor-construction/quantile-portfolio-sort",
+      "entry": "quantilePortfolioSort",
+      "archetype": "record-transform",
+      "fixture": "D17-F03-A01.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F03-A02",
+      "path": "factor-investing-and-asset-pricing/factor-construction/z-score-composite-factor",
+      "entry": "zScoreCompositeFactor",
+      "archetype": "record-transform",
+      "fixture": "D17-F03-A02.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F03-A03",
+      "path": "factor-investing-and-asset-pricing/factor-construction/sector-neutral-factor",
+      "entry": "sectorNeutralFactor",
+      "archetype": "record-transform",
+      "fixture": "D17-F03-A03.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F03-A04",
+      "path": "factor-investing-and-asset-pricing/factor-construction/beta-neutral-factor",
+      "entry": "betaNeutralFactor",
+      "archetype": "record-transform",
+      "fixture": "D17-F03-A04.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F03-A05",
+      "path": "factor-investing-and-asset-pricing/factor-construction/residualized-factor",
+      "entry": "residualizedFactor",
+      "archetype": "record-transform",
+      "fixture": "D17-F03-A05.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F03-A06",
+      "path": "factor-investing-and-asset-pricing/factor-construction/winsorized-rank-factor",
+      "entry": "winsorizedRankFactor",
+      "archetype": "record-transform",
+      "fixture": "D17-F03-A06.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F04-A01",
+      "path": "factor-investing-and-asset-pricing/factor-evaluation/information-coefficient",
+      "entry": "informationCoefficient",
+      "archetype": "record-transform",
+      "fixture": "D17-F04-A01.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F04-A02",
+      "path": "factor-investing-and-asset-pricing/factor-evaluation/rank-information-coefficient",
+      "entry": "rankInformationCoefficient",
+      "archetype": "record-transform",
+      "fixture": "D17-F04-A02.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F04-A03",
+      "path": "factor-investing-and-asset-pricing/factor-evaluation/factor-turnover",
+      "entry": "factorTurnover",
+      "archetype": "record-transform",
+      "fixture": "D17-F04-A03.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F04-A04",
+      "path": "factor-investing-and-asset-pricing/factor-evaluation/quantile-spread-return",
+      "entry": "quantileSpreadReturn",
+      "archetype": "record-transform",
+      "fixture": "D17-F04-A04.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F04-A05",
+      "path": "factor-investing-and-asset-pricing/factor-evaluation/factor-decay-curve",
+      "entry": "factorDecayCurve",
+      "archetype": "record-transform",
+      "fixture": "D17-F04-A05.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F05-A01",
+      "path": "factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/variance-ratio-random-walk-test",
+      "entry": "varianceRatioRandomWalkTest",
+      "archetype": "record-transform",
+      "fixture": "D17-F05-A01.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F05-A02",
+      "path": "factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/runs-test-for-return-independence",
+      "entry": "runsTestForReturnIndependence",
+      "archetype": "record-transform",
+      "fixture": "D17-F05-A02.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F05-A03",
+      "path": "factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/martingale-difference-dependence-tests",
+      "entry": "martingaleDifferenceDependenceTests",
+      "archetype": "record-transform",
+      "fixture": "D17-F05-A03.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F05-A04",
+      "path": "factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/momentum-and-reversal-horizon-decomposition",
+      "entry": "momentumAndReversalHorizonDecomposition",
+      "archetype": "record-transform",
+      "fixture": "D17-F05-A04.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F05-A05",
+      "path": "factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/cross-sectional-herding-detection",
+      "entry": "crossSectionalHerdingDetection",
+      "archetype": "record-transform",
+      "fixture": "D17-F05-A05.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F05-A06",
+      "path": "factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/overreaction-and-underreaction-event-analysis",
+      "entry": "overreactionAndUnderreactionEventAnalysis",
+      "archetype": "record-transform",
+      "fixture": "D17-F05-A06.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F05-A07",
+      "path": "factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/extrapolative-expectations-proxy-construction",
+      "entry": "extrapolativeExpectationsProxyConstruction",
+      "archetype": "record-transform",
+      "fixture": "D17-F05-A07.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D17-F05-A08",
+      "path": "factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/adaptive-markets-predictability-stability-test",
+      "entry": "adaptiveMarketsPredictabilityStabilityTest",
+      "archetype": "record-transform",
+      "fixture": "D17-F05-A08.json",
+      "convention": "G",
+      "entryParams": [
+        "input"
+      ],
+      "fixtureKeys": [
+        "args",
+        "expected"
+      ]
+    },
+    {
       "id": "D18-F01-A01",
       "path": "fundamental-analysis-and-valuation/statement-ratios/dupont-decomposition",
       "entry": "dupontDecomposition",
@@ -12922,6 +13372,589 @@
         "config"
       ],
       "fixtureKeys": []
+    },
+    {
+      "id": "D28-F03-A05",
+      "path": "payments-and-money-movement/retry-and-recovery/idempotent-payment-deduplication",
+      "entry": "simulatePaymentDeduplication",
+      "archetype": "record-transform",
+      "fixture": "D28-F03-A05.json",
+      "convention": "G",
+      "entryParams": [
+        "events",
+        "retentionMs"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F01-A01",
+      "path": "banking-ledger-and-reconciliation/ledger-posting/double-entry-posting-engine",
+      "entry": "postJournal",
+      "archetype": "record-transform",
+      "fixture": "D30-F01-A01.json",
+      "convention": "G",
+      "entryParams": [
+        "state",
+        "command",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F01-A02",
+      "path": "banking-ledger-and-reconciliation/ledger-posting/idempotent-journal-posting",
+      "entry": "postIdempotent",
+      "archetype": "record-transform",
+      "fixture": "D30-F01-A02.json",
+      "convention": "G",
+      "entryParams": [
+        "state",
+        "command",
+        "context",
+        "authorized_scope"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F01-A03",
+      "path": "banking-ledger-and-reconciliation/ledger-posting/event-sourced-balance-fold",
+      "entry": "foldBalance",
+      "archetype": "record-transform",
+      "fixture": "D30-F01-A03.json",
+      "convention": "G",
+      "entryParams": [
+        "query",
+        "groups",
+        "accounts",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F01-A04",
+      "path": "banking-ledger-and-reconciliation/ledger-posting/available-ledger-balance-calculation",
+      "entry": "calculateAvailability",
+      "archetype": "record-transform",
+      "fixture": "D30-F01-A04.json",
+      "convention": "G",
+      "entryParams": [
+        "request"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F01-A05",
+      "path": "banking-ledger-and-reconciliation/ledger-posting/pending-transaction-reservation",
+      "entry": "transitionReservation",
+      "archetype": "record-transform",
+      "fixture": "D30-F01-A05.json",
+      "convention": "G",
+      "entryParams": [
+        "state",
+        "input",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F02-A01",
+      "path": "banking-ledger-and-reconciliation/interest-and-fees/daily-simple-interest-accrual",
+      "entry": "accrueDailySimple",
+      "archetype": "record-transform",
+      "fixture": "D30-F02-A01.json",
+      "convention": "G",
+      "entryParams": [
+        "request"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F02-A02",
+      "path": "banking-ledger-and-reconciliation/interest-and-fees/compound-interest-accrual",
+      "entry": "accrueCompound",
+      "archetype": "record-transform",
+      "fixture": "D30-F02-A02.json",
+      "convention": "G",
+      "entryParams": [
+        "request"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F02-A03",
+      "path": "banking-ledger-and-reconciliation/interest-and-fees/average-daily-balance-interest",
+      "entry": "calculateAverageDailyBalanceInterest",
+      "archetype": "record-transform",
+      "fixture": "D30-F02-A03.json",
+      "convention": "G",
+      "entryParams": [
+        "request"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F02-A04",
+      "path": "banking-ledger-and-reconciliation/interest-and-fees/tiered-fee-calculation",
+      "entry": "calculateTieredFee",
+      "archetype": "record-transform",
+      "fixture": "D30-F02-A04.json",
+      "convention": "G",
+      "entryParams": [
+        "request"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F02-A05",
+      "path": "banking-ledger-and-reconciliation/interest-and-fees/minimum-balance-fee",
+      "entry": "calculateMinimumBalanceFee",
+      "archetype": "record-transform",
+      "fixture": "D30-F02-A05.json",
+      "convention": "G",
+      "entryParams": [
+        "request"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F03-A01",
+      "path": "banking-ledger-and-reconciliation/reconciliation/exact-reference-match",
+      "entry": "exactReferenceMatch",
+      "archetype": "record-transform",
+      "fixture": "D30-F03-A01.json",
+      "convention": "G",
+      "entryParams": [
+        "query",
+        "internalGroups",
+        "externalGroups",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F03-A02",
+      "path": "banking-ledger-and-reconciliation/reconciliation/fuzzy-transaction-match",
+      "entry": "fuzzyTransactionMatch",
+      "archetype": "record-transform",
+      "fixture": "D30-F03-A02.json",
+      "convention": "G",
+      "entryParams": [
+        "query",
+        "internalGroups",
+        "externalGroups",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F03-A03",
+      "path": "banking-ledger-and-reconciliation/reconciliation/many-to-many-reconciliation",
+      "entry": "manyToManyReconcile",
+      "archetype": "record-transform",
+      "fixture": "D30-F03-A03.json",
+      "convention": "G",
+      "entryParams": [
+        "query",
+        "internalGroups",
+        "externalGroups",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F03-A04",
+      "path": "banking-ledger-and-reconciliation/reconciliation/suspense-account-resolution",
+      "entry": "resolveSuspense",
+      "archetype": "record-transform",
+      "fixture": "D30-F03-A04.json",
+      "convention": "G",
+      "entryParams": [
+        "state",
+        "command",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F03-A05",
+      "path": "banking-ledger-and-reconciliation/reconciliation/balance-proof-algorithm",
+      "entry": "balanceProof",
+      "archetype": "record-transform",
+      "fixture": "D30-F03-A05.json",
+      "convention": "G",
+      "entryParams": [
+        "query",
+        "internalGroups",
+        "externalGroups",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F04-A01",
+      "path": "banking-ledger-and-reconciliation/period-close/accrual-reversal-scheduler",
+      "entry": "processScheduledAccrual",
+      "archetype": "record-transform",
+      "fixture": "D30-F04-A01.json",
+      "convention": "G",
+      "entryParams": [
+        "state",
+        "command",
+        "request",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F04-A02",
+      "path": "banking-ledger-and-reconciliation/period-close/trial-balance-validation",
+      "entry": "validateTrialBalance",
+      "archetype": "record-transform",
+      "fixture": "D30-F04-A02.json",
+      "convention": "G",
+      "entryParams": [
+        "query",
+        "groups",
+        "accounts",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F04-A03",
+      "path": "banking-ledger-and-reconciliation/period-close/intercompany-elimination",
+      "entry": "buildEliminationWorksheet",
+      "archetype": "record-transform",
+      "fixture": "D30-F04-A03.json",
+      "convention": "G",
+      "entryParams": [
+        "request",
+        "memberSnapshots",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F04-A04",
+      "path": "banking-ledger-and-reconciliation/period-close/fx-revaluation-posting",
+      "entry": "proposeFxRevaluation",
+      "archetype": "record-transform",
+      "fixture": "D30-F04-A04.json",
+      "convention": "G",
+      "entryParams": [
+        "request",
+        "positionSnapshot",
+        "rateHistory",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F04-A05",
+      "path": "banking-ledger-and-reconciliation/period-close/period-lock-control",
+      "entry": "controlPeriod",
+      "archetype": "record-transform",
+      "fixture": "D30-F04-A05.json",
+      "convention": "G",
+      "entryParams": [
+        "state",
+        "command",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F05-A01",
+      "path": "banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/append-only-journal-enforcement",
+      "entry": "enforceAppendOnlyJournal",
+      "archetype": "record-transform",
+      "fixture": "D30-F05-A01.json",
+      "convention": "G",
+      "entryParams": [
+        "state",
+        "request",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F05-A02",
+      "path": "banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/correcting-and-reversing-entry-algorithm",
+      "entry": "correctJournal",
+      "archetype": "record-transform",
+      "fixture": "D30-F05-A02.json",
+      "convention": "G",
+      "entryParams": [
+        "s",
+        "c",
+        "ctx"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F05-A03",
+      "path": "banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/bitemporal-ledger-versioning",
+      "entry": "queryBitemporalBalance",
+      "archetype": "record-transform",
+      "fixture": "D30-F05-A03.json",
+      "convention": "G",
+      "entryParams": [
+        "query",
+        "groups",
+        "accounts",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected"
+      ]
+    },
+    {
+      "id": "D30-F05-A04",
+      "path": "banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/hash-chained-journal",
+      "entry": "verifyHashChain",
+      "archetype": "record-transform",
+      "fixture": "D30-F05-A04.json",
+      "convention": "G",
+      "entryParams": [
+        "request",
+        "groups",
+        "accounts",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected",
+        "async"
+      ]
+    },
+    {
+      "id": "D30-F05-A05",
+      "path": "banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/merkle-batched-journal-commitment",
+      "entry": "buildMerkleCommitment",
+      "archetype": "record-transform",
+      "fixture": "D30-F05-A05.json",
+      "convention": "G",
+      "entryParams": [
+        "request"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected",
+        "async"
+      ]
+    },
+    {
+      "id": "D30-F05-A06",
+      "path": "banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/signed-ledger-checkpoint",
+      "entry": "verifySignedCheckpoint",
+      "archetype": "record-transform",
+      "fixture": "D30-F05-A06.json",
+      "convention": "G",
+      "entryParams": [
+        "request",
+        "envelope",
+        "trustRegistry",
+        "cryptoProvider"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected",
+        "async"
+      ]
+    },
+    {
+      "id": "D30-F05-A07",
+      "path": "banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/external-worm-blockchain-anchor",
+      "entry": "verifyExternalAnchor",
+      "archetype": "record-transform",
+      "fixture": "D30-F05-A07.json",
+      "convention": "G",
+      "entryParams": [
+        "request",
+        "envelope",
+        "receipt",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected",
+        "async"
+      ]
+    },
+    {
+      "id": "D30-F05-A08",
+      "path": "banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/end-to-end-ledger-integrity-verification",
+      "entry": "verifyLedgerIntegrity",
+      "archetype": "record-transform",
+      "fixture": "D30-F05-A08.json",
+      "convention": "G",
+      "entryParams": [
+        "request",
+        "bundle",
+        "context"
+      ],
+      "fixtureKeys": [
+        "source",
+        "case",
+        "python",
+        "args",
+        "expected",
+        "async"
+      ]
     },
     {
       "id": "D40-F05-A01",

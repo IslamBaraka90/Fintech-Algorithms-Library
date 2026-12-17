@@ -1,0 +1,255 @@
+{
+ "source": "datasets/fixtures.json",
+ "case": "canonical",
+ "python": "simulate",
+ "args": [
+  [
+   {
+    "type": "request",
+    "at_ms": 0,
+    "merchant_id": "shop-a",
+    "operation": "capture",
+    "key": "K1",
+    "payment_id": "P1",
+    "amount_minor": 2500,
+    "currency": "USD"
+   },
+   {
+    "type": "request",
+    "at_ms": 1,
+    "merchant_id": "shop-a",
+    "operation": "capture",
+    "key": "K1",
+    "payment_id": "P1",
+    "amount_minor": 2500,
+    "currency": "USD"
+   },
+   {
+    "type": "resolve",
+    "at_ms": 2,
+    "merchant_id": "shop-a",
+    "operation": "capture",
+    "key": "K1",
+    "attempt_id": "attempt-1",
+    "resolution": "unknown"
+   },
+   {
+    "type": "request",
+    "at_ms": 3,
+    "merchant_id": "shop-a",
+    "operation": "capture",
+    "key": "K1",
+    "payment_id": "P1",
+    "amount_minor": 2500,
+    "currency": "USD"
+   },
+   {
+    "type": "resolve",
+    "at_ms": 4,
+    "merchant_id": "shop-a",
+    "operation": "capture",
+    "key": "K1",
+    "attempt_id": "attempt-1",
+    "resolution": "completed",
+    "response": {
+     "status_code": 201,
+     "result_code": "CAPTURED",
+     "provider_reference": "pay-01"
+    }
+   },
+   {
+    "type": "request",
+    "at_ms": 5,
+    "merchant_id": "shop-a",
+    "operation": "capture",
+    "key": "K1",
+    "payment_id": "P1",
+    "amount_minor": 2500,
+    "currency": "USD"
+   },
+   {
+    "type": "request",
+    "at_ms": 6,
+    "merchant_id": "shop-a",
+    "operation": "capture",
+    "key": "K1",
+    "payment_id": "P1",
+    "amount_minor": 2600,
+    "currency": "USD"
+   },
+   {
+    "type": "request",
+    "at_ms": 7,
+    "merchant_id": "shop-b",
+    "operation": "capture",
+    "key": "K1",
+    "payment_id": "P1",
+    "amount_minor": 2500,
+    "currency": "USD"
+   },
+   {
+    "type": "resolve",
+    "at_ms": 8,
+    "merchant_id": "shop-b",
+    "operation": "capture",
+    "key": "K1",
+    "attempt_id": "attempt-2",
+    "resolution": "completed",
+    "response": {
+     "status_code": 201,
+     "result_code": "CAPTURED",
+     "provider_reference": "pay-01"
+    }
+   },
+   {
+    "type": "request",
+    "at_ms": 9,
+    "merchant_id": "shop-a",
+    "operation": "capture",
+    "key": "K2",
+    "payment_id": "P1",
+    "amount_minor": 2500,
+    "currency": "USD"
+   },
+   {
+    "type": "resolve",
+    "at_ms": 10,
+    "merchant_id": "shop-a",
+    "operation": "capture",
+    "key": "K2",
+    "attempt_id": "attempt-3",
+    "resolution": "completed",
+    "response": {
+     "status_code": 201,
+     "result_code": "CAPTURED",
+     "provider_reference": "pay-03"
+    }
+   },
+   {
+    "type": "request",
+    "at_ms": 104,
+    "merchant_id": "shop-a",
+    "operation": "capture",
+    "key": "K1",
+    "payment_id": "P1",
+    "amount_minor": 2500,
+    "currency": "USD"
+   }
+  ],
+  100
+ ],
+ "expected": [
+  {
+   "decision": "EXECUTE",
+   "execute": true,
+   "attempt_id": "attempt-1",
+   "state": "pending",
+   "expires_at_ms": null,
+   "response": null
+  },
+  {
+   "decision": "IN_PROGRESS",
+   "execute": false,
+   "attempt_id": "attempt-1",
+   "state": "pending",
+   "expires_at_ms": null,
+   "response": null
+  },
+  {
+   "decision": "MARKED_UNKNOWN",
+   "execute": false,
+   "attempt_id": "attempt-1",
+   "state": "unknown",
+   "expires_at_ms": null,
+   "response": null
+  },
+  {
+   "decision": "RECONCILE",
+   "execute": false,
+   "attempt_id": "attempt-1",
+   "state": "unknown",
+   "expires_at_ms": null,
+   "response": null
+  },
+  {
+   "decision": "STORED",
+   "execute": false,
+   "attempt_id": "attempt-1",
+   "state": "completed",
+   "expires_at_ms": 104,
+   "response": {
+    "status_code": 201,
+    "result_code": "CAPTURED",
+    "provider_reference": "pay-01"
+   }
+  },
+  {
+   "decision": "REPLAY",
+   "execute": false,
+   "attempt_id": "attempt-1",
+   "state": "completed",
+   "expires_at_ms": 104,
+   "response": {
+    "status_code": 201,
+    "result_code": "CAPTURED",
+    "provider_reference": "pay-01"
+   }
+  },
+  {
+   "decision": "CONFLICT",
+   "execute": false,
+   "attempt_id": "attempt-1",
+   "state": "completed",
+   "expires_at_ms": 104,
+   "response": null
+  },
+  {
+   "decision": "EXECUTE",
+   "execute": true,
+   "attempt_id": "attempt-2",
+   "state": "pending",
+   "expires_at_ms": null,
+   "response": null
+  },
+  {
+   "decision": "STORED",
+   "execute": false,
+   "attempt_id": "attempt-2",
+   "state": "completed",
+   "expires_at_ms": 108,
+   "response": {
+    "status_code": 201,
+    "result_code": "CAPTURED",
+    "provider_reference": "pay-01"
+   }
+  },
+  {
+   "decision": "EXECUTE",
+   "execute": true,
+   "attempt_id": "attempt-3",
+   "state": "pending",
+   "expires_at_ms": null,
+   "response": null
+  },
+  {
+   "decision": "STORED",
+   "execute": false,
+   "attempt_id": "attempt-3",
+   "state": "completed",
+   "expires_at_ms": 110,
+   "response": {
+    "status_code": 201,
+    "result_code": "CAPTURED",
+    "provider_reference": "pay-03"
+   }
+  },
+  {
+   "decision": "EXPIRED_KEY_EXECUTE",
+   "execute": true,
+   "attempt_id": "attempt-4",
+   "state": "pending",
+   "expires_at_ms": null,
+   "response": null
+  }
+ ]
+}

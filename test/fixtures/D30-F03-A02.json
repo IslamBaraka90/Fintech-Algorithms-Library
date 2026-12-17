@@ -1,0 +1,356 @@
+{
+ "source": "datasets/fuzzy-cases.json",
+ "case": "F01-equivalent-token-case-order-punctuation",
+ "python": "fuzzy_transaction_match",
+ "args": [
+  {
+   "schema_version": "d30-fuzzy-transaction-match-v1",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "reconciliation_account_id": "CEDAR-SETTLEMENT",
+   "period_start": "2026-10-20",
+   "period_end": "2026-10-24",
+   "knowledge_cutoff": "2026-10-24T12:00:00.000Z",
+   "reference_policy": "BYTE_EXACT_ASCII_V1",
+   "policy": {
+    "algorithm": "token-jaccard-date-v1",
+    "max_day_gap": "2",
+    "threshold_points": "80",
+    "min_margin_points": "10"
+   }
+  },
+  [
+   {
+    "schema_version": "d30-reconciliation-group-v1",
+    "group_id": "INTERNAL-1",
+    "source_id": "CEDAR-INTERNAL",
+    "available_at": "2026-10-24T00:00:00.000Z",
+    "events": [
+     {
+      "sequence": "1",
+      "row_id": "A",
+      "revision": "1",
+      "supersedes_revision": null,
+      "source_version_ref": "DOC-internal-A",
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "description": "CEDAR!!! RENT rent / OCT",
+       "booking_date": "2026-10-20",
+       "value_date": "2026-10-20",
+       "currency": "USD",
+       "direction": "outflow",
+       "amount_minor": "2400",
+       "reference": null,
+       "is_reversal": false
+      }
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "schema_version": "d30-reconciliation-group-v1",
+    "group_id": "EXTERNAL-1",
+    "source_id": "CEDAR-EXTERNAL",
+    "available_at": "2026-10-24T00:00:00.000Z",
+    "events": [
+     {
+      "sequence": "1",
+      "row_id": "B",
+      "revision": "1",
+      "supersedes_revision": null,
+      "source_version_ref": "DOC-external-B",
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "description": "oct cedar rent",
+       "booking_date": "2026-10-20",
+       "value_date": "2026-10-20",
+       "currency": "USD",
+       "direction": "outflow",
+       "amount_minor": "2400",
+       "reference": null,
+       "is_reversal": false
+      }
+     }
+    ]
+   }
+  ],
+  {
+   "internal_head": {
+    "schema_version": "d30-reconciliation-head-v1",
+    "source_id": "CEDAR-INTERNAL",
+    "side": "internal",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "reconciliation_account_id": "CEDAR-SETTLEMENT",
+    "coverage_start": "2026-10-01",
+    "coverage_end": "2026-11-01",
+    "observed_at": "2026-10-25T00:00:00.000Z",
+    "head_sequence": "1",
+    "receipt_ref": "RECEIPT-internal"
+   },
+   "external_head": {
+    "schema_version": "d30-reconciliation-head-v1",
+    "source_id": "CEDAR-EXTERNAL",
+    "side": "external",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "reconciliation_account_id": "CEDAR-SETTLEMENT",
+    "coverage_start": "2026-10-01",
+    "coverage_end": "2026-11-01",
+    "observed_at": "2026-10-25T00:00:00.000Z",
+    "head_sequence": "1",
+    "receipt_ref": "RECEIPT-external"
+   }
+  }
+ ],
+ "expected": {
+  "status": "ok",
+  "code": "FUZZY_PROPOSALS_READY",
+  "coverage": {
+   "internal": {
+    "source_id": "CEDAR-INTERNAL",
+    "receipt_ref": "RECEIPT-internal",
+    "observed_at": "2026-10-25T00:00:00.000Z",
+    "coverage_start": "2026-10-01",
+    "coverage_end": "2026-11-01",
+    "head_sequence": "1",
+    "validated_through_sequence": "1",
+    "visible_through_sequence": "1"
+   },
+   "external": {
+    "source_id": "CEDAR-EXTERNAL",
+    "receipt_ref": "RECEIPT-external",
+    "observed_at": "2026-10-25T00:00:00.000Z",
+    "coverage_start": "2026-10-01",
+    "coverage_end": "2026-11-01",
+    "head_sequence": "1",
+    "validated_through_sequence": "1",
+    "visible_through_sequence": "1"
+   }
+  },
+  "selected": {
+   "internal": [
+    {
+     "row_ref": {
+      "source_id": "CEDAR-INTERNAL",
+      "row_id": "A",
+      "revision": "1",
+      "sequence": "1",
+      "source_version_ref": "DOC-internal-A"
+     },
+     "group_id": "INTERNAL-1",
+     "available_at": "2026-10-24T00:00:00.000Z",
+     "movement": {
+      "booking_status": "booked",
+      "description": "CEDAR!!! RENT rent / OCT",
+      "booking_date": "2026-10-20",
+      "value_date": "2026-10-20",
+      "currency": "USD",
+      "direction": "outflow",
+      "amount_minor": "2400",
+      "reference": null,
+      "is_reversal": false
+     }
+    }
+   ],
+   "external": [
+    {
+     "row_ref": {
+      "source_id": "CEDAR-EXTERNAL",
+      "row_id": "B",
+      "revision": "1",
+      "sequence": "1",
+      "source_version_ref": "DOC-external-B"
+     },
+     "group_id": "EXTERNAL-1",
+     "available_at": "2026-10-24T00:00:00.000Z",
+     "movement": {
+      "booking_status": "booked",
+      "description": "oct cedar rent",
+      "booking_date": "2026-10-20",
+      "value_date": "2026-10-20",
+      "currency": "USD",
+      "direction": "outflow",
+      "amount_minor": "2400",
+      "reference": null,
+      "is_reversal": false
+     }
+    }
+   ],
+   "withdrawn": {
+    "internal": [],
+    "external": []
+   },
+   "out_of_window_counts": {
+    "internal": "0",
+    "external": "0"
+   }
+  },
+  "proposals": [
+   {
+    "internal_row_ref": {
+     "source_id": "CEDAR-INTERNAL",
+     "row_id": "A",
+     "revision": "1",
+     "sequence": "1",
+     "source_version_ref": "DOC-internal-A"
+    },
+    "external_row_ref": {
+     "source_id": "CEDAR-EXTERNAL",
+     "row_id": "B",
+     "revision": "1",
+     "sequence": "1",
+     "source_version_ref": "DOC-external-B"
+    },
+    "score_points": {
+     "numerator": "100",
+     "denominator": "1"
+    },
+    "token_intersection_count": 3,
+    "token_union_count": 3,
+    "booking_date_gap_days": 0,
+    "internal_margin_points": null,
+    "external_margin_points": null,
+    "reason": "MUTUAL_UNIQUE_BEST_WITH_MARGIN",
+    "status": "review-proposal"
+   }
+  ],
+  "comparisons": [
+   {
+    "internal_row_ref": {
+     "source_id": "CEDAR-INTERNAL",
+     "row_id": "A",
+     "revision": "1",
+     "sequence": "1",
+     "source_version_ref": "DOC-internal-A"
+    },
+    "external_row_ref": {
+     "source_id": "CEDAR-EXTERNAL",
+     "row_id": "B",
+     "revision": "1",
+     "sequence": "1",
+     "source_version_ref": "DOC-external-B"
+    },
+    "booking_date_gap_days": 0,
+    "gate_reasons": [],
+    "text_status": "comparable",
+    "internal_tokens": [
+     "cedar",
+     "oct",
+     "rent"
+    ],
+    "external_tokens": [
+     "cedar",
+     "oct",
+     "rent"
+    ],
+    "token_intersection_count": 3,
+    "token_union_count": 3,
+    "token_jaccard": {
+     "numerator": "1",
+     "denominator": "1"
+    },
+    "date_component": {
+     "numerator": "1",
+     "denominator": "1"
+    },
+    "score_points": {
+     "numerator": "100",
+     "denominator": "1"
+    },
+    "threshold_pass": true,
+    "internal_rank": {
+     "best_score_points": {
+      "numerator": "100",
+      "denominator": "1"
+     },
+     "is_best": true,
+     "unique_best": true,
+     "runner_up_score_points": null,
+     "margin_points": null,
+     "margin_pass": true
+    },
+    "external_rank": {
+     "best_score_points": {
+      "numerator": "100",
+      "denominator": "1"
+     },
+     "is_best": true,
+     "unique_best": true,
+     "runner_up_score_points": null,
+     "margin_points": null,
+     "margin_pass": true
+    },
+    "proposed": true,
+    "reason": "MUTUAL_UNIQUE_BEST_WITH_MARGIN"
+   }
+  ],
+  "row_decisions": [
+   {
+    "side": "internal",
+    "row_ref": {
+     "source_id": "CEDAR-INTERNAL",
+     "row_id": "A",
+     "revision": "1",
+     "sequence": "1",
+     "source_version_ref": "DOC-internal-A"
+    },
+    "text_profile_status": "comparable",
+    "tokens": [
+     "cedar",
+     "oct",
+     "rent"
+    ],
+    "best_score_points": {
+     "numerator": "100",
+     "denominator": "1"
+    },
+    "runner_up_score_points": null,
+    "margin_points": null,
+    "decision": "proposed",
+    "reason": "MUTUAL_UNIQUE_BEST_WITH_MARGIN",
+    "proposed_counterpart_ref": {
+     "source_id": "CEDAR-EXTERNAL",
+     "row_id": "B",
+     "revision": "1",
+     "sequence": "1",
+     "source_version_ref": "DOC-external-B"
+    }
+   },
+   {
+    "side": "external",
+    "row_ref": {
+     "source_id": "CEDAR-EXTERNAL",
+     "row_id": "B",
+     "revision": "1",
+     "sequence": "1",
+     "source_version_ref": "DOC-external-B"
+    },
+    "text_profile_status": "comparable",
+    "tokens": [
+     "cedar",
+     "oct",
+     "rent"
+    ],
+    "best_score_points": {
+     "numerator": "100",
+     "denominator": "1"
+    },
+    "runner_up_score_points": null,
+    "margin_points": null,
+    "decision": "proposed",
+    "reason": "MUTUAL_UNIQUE_BEST_WITH_MARGIN",
+    "proposed_counterpart_ref": {
+     "source_id": "CEDAR-INTERNAL",
+     "row_id": "A",
+     "revision": "1",
+     "sequence": "1",
+     "source_version_ref": "DOC-internal-A"
+    }
+   }
+  ]
+ }
+}

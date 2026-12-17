@@ -1,0 +1,544 @@
+{
+ "source": "datasets/cases.json",
+ "case": "E01-canonical-Ada-97600-internal-declared-policy-pass",
+ "python": "verify_ledger_integrity",
+ "args": [
+  {
+   "schema_version": "d30-ledger-integrity-verification-v1",
+   "stream_id": "CB-GENERAL-EXPORT-V1",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "verification_at": "2026-10-24T12:01:00.000Z",
+   "knowledge_cutoff": "2026-10-24T12:00:00.000Z",
+   "effective_cutoff": "2026-10-24T12:00:00.000Z",
+   "account_id": "deposits_ada_usd",
+   "currency": "USD",
+   "max_checkpoint_age_seconds": "300",
+   "proof_group_indices": [
+    "3",
+    "1"
+   ],
+   "external_anchor_policy": "not-required"
+  },
+  {
+   "groups": [
+    {
+     "schema_version": "d30-committed-group-v1",
+     "group_id": "G-FUNDING",
+     "kind": "posting",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "available_at": "2026-10-20T09:02:00.000Z",
+     "journals": [
+      {
+       "command": {
+        "schema_version": "d30-journal-v1",
+        "ledger_id": "CB-GENERAL",
+        "entity_id": "CB-A",
+        "journal_id": "J-FUNDING",
+        "business_operation_id": "OP-FUNDING",
+        "currency": "USD",
+        "effective_at": "2026-10-20T09:00:00.000Z",
+        "source_available_at": "2026-10-20T09:00:00.000Z",
+        "booking_period": "2026-10",
+        "legs": [
+         {
+          "account_id": "cash_usd",
+          "side": "debit",
+          "amount_minor": "100000"
+         },
+         {
+          "account_id": "deposits_ada_usd",
+          "side": "credit",
+          "amount_minor": "100000"
+         }
+        ]
+       },
+       "sequence": "1",
+       "recorded_at": "2026-10-20T09:01:00.000Z",
+       "adjustment_reason": ""
+      }
+     ],
+     "correction": null
+    },
+    {
+     "schema_version": "d30-committed-group-v1",
+     "group_id": "G-WRONG",
+     "kind": "posting",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "available_at": "2026-10-20T10:02:00.000Z",
+     "journals": [
+      {
+       "command": {
+        "schema_version": "d30-journal-v1",
+        "ledger_id": "CB-GENERAL",
+        "entity_id": "CB-A",
+        "journal_id": "J-WRONG-TRANSFER",
+        "business_operation_id": "OP-WRONG-TRANSFER",
+        "currency": "USD",
+        "effective_at": "2026-10-20T10:00:00.000Z",
+        "source_available_at": "2026-10-20T10:00:00.000Z",
+        "booking_period": "2026-10",
+        "legs": [
+         {
+          "account_id": "deposits_ada_usd",
+          "side": "debit",
+          "amount_minor": "2500"
+         },
+         {
+          "account_id": "deposits_ben_usd",
+          "side": "credit",
+          "amount_minor": "2500"
+         }
+        ]
+       },
+       "sequence": "2",
+       "recorded_at": "2026-10-20T10:01:00.000Z",
+       "adjustment_reason": ""
+      }
+     ],
+     "correction": null
+    },
+    {
+     "schema_version": "d30-committed-group-v1",
+     "group_id": "G-CORRECTION",
+     "kind": "correction",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "available_at": "2026-10-22T08:02:00.000Z",
+     "journals": [
+      {
+       "command": {
+        "schema_version": "d30-journal-v1",
+        "ledger_id": "CB-GENERAL",
+        "entity_id": "CB-A",
+        "journal_id": "J-REVERSE-TRANSFER",
+        "business_operation_id": "OP-REVERSE-TRANSFER",
+        "currency": "USD",
+        "effective_at": "2026-10-20T10:00:00.000Z",
+        "source_available_at": "2026-10-22T08:00:00.000Z",
+        "booking_period": "2026-10",
+        "legs": [
+         {
+          "account_id": "deposits_ada_usd",
+          "side": "credit",
+          "amount_minor": "2500"
+         },
+         {
+          "account_id": "deposits_ben_usd",
+          "side": "debit",
+          "amount_minor": "2500"
+         }
+        ]
+       },
+       "sequence": "3",
+       "recorded_at": "2026-10-22T08:01:00.100Z",
+       "adjustment_reason": ""
+      },
+      {
+       "command": {
+        "schema_version": "d30-journal-v1",
+        "ledger_id": "CB-GENERAL",
+        "entity_id": "CB-A",
+        "journal_id": "J-CORRECT-TRANSFER",
+        "business_operation_id": "OP-CORRECT-TRANSFER",
+        "currency": "USD",
+        "effective_at": "2026-10-20T10:00:00.000Z",
+        "source_available_at": "2026-10-22T08:00:00.000Z",
+        "booking_period": "2026-10",
+        "legs": [
+         {
+          "account_id": "deposits_ada_usd",
+          "side": "debit",
+          "amount_minor": "2400"
+         },
+         {
+          "account_id": "deposits_cora_usd",
+          "side": "credit",
+          "amount_minor": "2400"
+         }
+        ]
+       },
+       "sequence": "4",
+       "recorded_at": "2026-10-22T08:01:00.300Z",
+       "adjustment_reason": ""
+      }
+     ],
+     "correction": {
+      "correction_id": "CORR-TRANSFER-1",
+      "original_journal_id": "J-WRONG-TRANSFER",
+      "reversal_journal_id": "J-REVERSE-TRANSFER",
+      "replacement_journal_id": "J-CORRECT-TRANSFER",
+      "reason": "Correct beneficiary and amount"
+     }
+    }
+   ],
+   "accounts": [
+    {
+     "account_id": "cash_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "status": "active"
+    },
+    {
+     "account_id": "deposits_ada_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "deposits_ben_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "deposits_cora_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "fee_income_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "income",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "interest_expense_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "expense",
+     "normal_side": "debit",
+     "status": "active"
+    },
+    {
+     "account_id": "opening_equity_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "equity",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "unallocated_receipts_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "cash_eur",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "EUR",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "status": "active"
+    },
+    {
+     "account_id": "deposits_ada_eur",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "EUR",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    },
+    {
+     "account_id": "closed_deposits_usd",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "closed"
+    },
+    {
+     "account_id": "other_entity_cash_usd",
+     "ledger_id": "CB-OTHER",
+     "entity_id": "CB-B",
+     "currency": "USD",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "status": "active"
+    }
+   ],
+   "envelope": {
+    "schema_version": "d30-signed-checkpoint-v1",
+    "key_id": "PUBLIC-RFC8032-TEST1",
+    "algorithm": "Ed25519",
+    "checkpoint": {
+     "schema_version": "d30-integrity-checkpoint-v1",
+     "checkpoint_id": "CHECKPOINT-4",
+     "stream_id": "CB-GENERAL-EXPORT-V1",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "created_at": "2026-10-24T12:00:00.000Z",
+     "through_sequence": "4",
+     "group_count": "3",
+     "chain_head": "8af37be6b7835169129ae57b561d98c0fe36e231921c76029f5aff8c9540beea",
+     "merkle_root": "34ad17bffd657e7227adb7083eb1be5d0a7f9bcd5ba6b404313dce2242393192",
+     "merkle_size": "3"
+    },
+    "signature_hex": "827854b4fb68bd04743c5cf9ec14651aaf498f070504181e5e24299970d4d681886762a9cbb8a00ed8f0dd3d8aeab81cd43ae28651422aa62cb93bcbc049fa0b"
+   },
+   "proofs": [
+    {
+     "schema_version": "d30-merkle-inclusion-v1",
+     "batch_id": "CHECKPOINT-4",
+     "stream_id": "CB-GENERAL-EXPORT-V1",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "start_group_index": "1",
+     "tree_size": "3",
+     "leaf_index": "2",
+     "entry_hex": "4433302d434f4d4d49545445442d47524f55502d5631000000001443422d47454e4552414c2d4558504f52542d5631000000166433302d636f6d6d69747465642d67726f75702d76310000000c472d434f5252454354494f4e0000000a636f7272656374696f6e0000000a43422d47454e4552414c0000000443422d4100000018323032362d31302d32325430383a30323a30302e3030305a000000020000000e6433302d6a6f75726e616c2d76310000000a43422d47454e4552414c0000000443422d41000000124a2d524556455253452d5452414e53464552000000134f502d524556455253452d5452414e534645520000000355534400000018323032362d31302d32305431303a30303a30302e3030305a00000018323032362d31302d32325430383a30303a30302e3030305a00000007323032362d313000000002000000106465706f736974735f6164615f757364000000066372656469740000000432353030000000106465706f736974735f62656e5f7573640000000564656269740000000432353030000000013300000018323032362d31302d32325430383a30313a30302e3130305a000000000000000e6433302d6a6f75726e616c2d76310000000a43422d47454e4552414c0000000443422d41000000124a2d434f52524543542d5452414e53464552000000134f502d434f52524543542d5452414e534645520000000355534400000018323032362d31302d32305431303a30303a30302e3030305a00000018323032362d31302d32325430383a30303a30302e3030305a00000007323032362d313000000002000000106465706f736974735f6164615f7573640000000564656269740000000432343030000000116465706f736974735f636f72615f757364000000066372656469740000000432343030000000013400000018323032362d31302d32325430383a30313a30302e3330305a00000000000000010000000f434f52522d5452414e534645522d31000000104a2d57524f4e472d5452414e53464552000000124a2d524556455253452d5452414e53464552000000124a2d434f52524543542d5452414e534645520000001e436f72726563742062656e656669636961727920616e6420616d6f756e74",
+     "path": [
+      "f7166ff638fdfea0e5b73405e6f4bf58b7d76a0c7199aa84a453d18eeb7d3cd6"
+     ]
+    },
+    {
+     "schema_version": "d30-merkle-inclusion-v1",
+     "batch_id": "CHECKPOINT-4",
+     "stream_id": "CB-GENERAL-EXPORT-V1",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "start_group_index": "1",
+     "tree_size": "3",
+     "leaf_index": "0",
+     "entry_hex": "4433302d434f4d4d49545445442d47524f55502d5631000000001443422d47454e4552414c2d4558504f52542d5631000000166433302d636f6d6d69747465642d67726f75702d763100000009472d46554e44494e4700000007706f7374696e670000000a43422d47454e4552414c0000000443422d4100000018323032362d31302d32305430393a30323a30302e3030305a000000010000000e6433302d6a6f75726e616c2d76310000000a43422d47454e4552414c0000000443422d41000000094a2d46554e44494e470000000a4f502d46554e44494e470000000355534400000018323032362d31302d32305430393a30303a30302e3030305a00000018323032362d31302d32305430393a30303a30302e3030305a00000007323032362d31300000000200000008636173685f75736400000005646562697400000006313030303030000000106465706f736974735f6164615f7573640000000663726564697400000006313030303030000000013100000018323032362d31302d32305430393a30313a30302e3030305a0000000000000000",
+     "path": [
+      "f2dee29375164fa8422e9aa841ac38b8b780ec16b5258e5bab85464ff7b54c76",
+      "2ee5c24ba50e3f0ca2cbe09d88fa16ca7b99529d0dad627233ea216b7237ee6c"
+     ]
+    }
+   ],
+   "anchor_configuration": null,
+   "anchor_receipt": null
+  },
+  {
+   "head": {
+    "stream_id": "CB-GENERAL-EXPORT-V1",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "observed_at": "2026-10-24T12:01:00.000Z",
+    "head_sequence": "4",
+    "receipt_ref": "END-INDEPENDENT-HEAD-4"
+   },
+   "retained_checkpoint": {
+    "checkpoint": {
+     "schema_version": "d30-integrity-checkpoint-v1",
+     "checkpoint_id": "CHECKPOINT-4",
+     "stream_id": "CB-GENERAL-EXPORT-V1",
+     "ledger_id": "CB-GENERAL",
+     "entity_id": "CB-A",
+     "created_at": "2026-10-24T12:00:00.000Z",
+     "through_sequence": "4",
+     "group_count": "3",
+     "chain_head": "8af37be6b7835169129ae57b561d98c0fe36e231921c76029f5aff8c9540beea",
+     "merkle_root": "34ad17bffd657e7227adb7083eb1be5d0a7f9bcd5ba6b404313dce2242393192",
+     "merkle_size": "3"
+    },
+    "available_at": "2026-10-24T12:00:10.000Z",
+    "receipt_ref": "END-INDEPENDENT-RETAINED-C"
+   },
+   "trust_registry": {
+    "schema_version": "d30-checkpoint-trust-registry-v1",
+    "stream_id": "CB-GENERAL-EXPORT-V1",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "observed_at": "2026-10-25T13:00:00.000Z",
+    "receipt_ref": "INDEPENDENT-TRUST-RECEIPT",
+    "keys": [
+     {
+      "key_id": "PUBLIC-RFC8032-TEST1",
+      "algorithm": "Ed25519",
+      "public_key_hex": "d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a",
+      "valid_from": "2026-01-01T00:00:00.000Z",
+      "valid_until": "2027-01-01T00:00:00.000Z",
+      "revoked_at": null
+     }
+    ]
+   },
+   "expected_replay": {
+    "schema_version": "d30-expected-replay-v1",
+    "stream_id": "CB-GENERAL-EXPORT-V1",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "account_id": "deposits_ada_usd",
+    "currency": "USD",
+    "effective_cutoff": "2026-10-24T12:00:00.000Z",
+    "knowledge_cutoff": "2026-10-24T12:00:00.000Z",
+    "through_sequence": "4",
+    "raw_balance_minor": "-97600",
+    "normal_balance_minor": "97600",
+    "available_at": "2026-10-24T12:00:30.000Z",
+    "receipt_ref": "END-INDEPENDENT-REPLAY-97600"
+   },
+   "expected_anchor_commitment": null
+  }
+ ],
+ "expected": {
+  "status": "pass",
+  "code": "DECLARED_POLICY_VERIFIED",
+  "scope": {
+   "stream_id": "CB-GENERAL-EXPORT-V1",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "verification_at": "2026-10-24T12:01:00.000Z",
+   "knowledge_cutoff": "2026-10-24T12:00:00.000Z",
+   "effective_cutoff": "2026-10-24T12:00:00.000Z",
+   "account_id": "deposits_ada_usd",
+   "currency": "USD",
+   "max_checkpoint_age_seconds": "300",
+   "proof_group_indices": [
+    "1",
+    "3"
+   ],
+   "external_anchor_policy": "not-required"
+  },
+  "layers": [
+   {
+    "name": "accounting_history",
+    "status": "pass",
+    "code": "HISTORICAL_ACCOUNTING_VALIDATED"
+   },
+   {
+    "name": "replay",
+    "status": "pass",
+    "code": "REPLAY_EXPECTATION_MATCH"
+   },
+   {
+    "name": "chain_commitment",
+    "status": "pass",
+    "code": "CHAIN_MATCHES_INDEPENDENT_COMMITMENT"
+   },
+   {
+    "name": "checkpoint_source",
+    "status": "pass",
+    "code": "CHECKPOINT_MATCHES_SOURCE"
+   },
+   {
+    "name": "merkle_inclusion",
+    "status": "pass",
+    "code": "ALL_REQUESTED_INCLUSIONS_VERIFIED"
+   },
+   {
+    "name": "signature",
+    "status": "pass",
+    "code": "SIGNATURE_VALID"
+   },
+   {
+    "name": "key_authority",
+    "status": "pass",
+    "code": "KEY_AUTHORIZED"
+   },
+   {
+    "name": "retained_checkpoint",
+    "status": "pass",
+    "code": "EXPECTED_CHECKPOINT_MATCH"
+   },
+   {
+    "name": "freshness",
+    "status": "pass",
+    "code": "CHECKPOINT_CURRENT"
+   },
+   {
+    "name": "anchor_model",
+    "status": "not_applicable",
+    "code": "EXCLUDED_BY_DECLARED_POLICY"
+   },
+   {
+    "name": "external_anchor",
+    "status": "not_applicable",
+    "code": "EXCLUDED_BY_DECLARED_POLICY"
+   }
+  ],
+  "summary": {
+   "source_head_sequence": "4",
+   "visible_through_sequence": "4",
+   "group_count": "3",
+   "raw_balance_minor": "-97600",
+   "normal_balance_minor": "97600",
+   "chain_head": "8af37be6b7835169129ae57b561d98c0fe36e231921c76029f5aff8c9540beea",
+   "merkle_root": "34ad17bffd657e7227adb7083eb1be5d0a7f9bcd5ba6b404313dce2242393192",
+   "envelope_sha256": "8c3d6bb3a098a957a5b555064cda453528aff09995a63a944fd902076f523972",
+   "checkpoint_age_ms": "60000"
+  },
+  "mismatches": {
+   "replay_fields": [],
+   "checkpoint_source_fields": []
+  },
+  "proof_results": [
+   {
+    "group_index": "1",
+    "status": "pass",
+    "code": "MERKLE_INCLUSION_VERIFIED"
+   },
+   {
+    "group_index": "3",
+    "status": "pass",
+    "code": "MERKLE_INCLUSION_VERIFIED"
+   }
+  ],
+  "control_coverage": {
+   "direct": [
+    "D30-F01-A03",
+    "D30-F05-A04",
+    "D30-F05-A05",
+    "D30-F05-A06"
+   ],
+   "historical_invariants_only": [
+    "D30-F01-A01",
+    "D30-F05-A02"
+   ],
+   "not_evaluated": [
+    "D30-F01-A02",
+    "D30-F01-A04",
+    "D30-F01-A05",
+    "D30-F02-A01",
+    "D30-F02-A02",
+    "D30-F02-A03",
+    "D30-F02-A04",
+    "D30-F02-A05",
+    "D30-F03-A01",
+    "D30-F03-A02",
+    "D30-F03-A03",
+    "D30-F03-A04",
+    "D30-F03-A05",
+    "D30-F04-A01",
+    "D30-F04-A02",
+    "D30-F04-A03",
+    "D30-F04-A04",
+    "D30-F04-A05",
+    "D30-F05-A01",
+    "D30-F05-A03"
+   ],
+   "not_applicable": [
+    "D30-F05-A07"
+   ]
+  }
+ },
+ "async": true
+}

@@ -1,6 +1,6 @@
 {
   "name": "fintech-algorithms",
-  "version": "0.13.2",
+  "version": "0.13.3",
   "description": "The Fintech Builder algorithm library — canonical, cross-language reference implementations of market-data, corporate-action, index, breadth, candlestick and technical-indicator algorithms, exposed as provider-agnostic subpath modules.",
   "keywords": [
     "fintech",
@@ -37,6 +37,7 @@
   "files": [
     "dist",
     "src",
+    "vendor",
     "docs.json",
     "skills",
     "CHANGELOG.md",
@@ -44,20 +45,23 @@
     "LICENSE"
   ],
   "scripts": {
+    "vendor": "node scripts/vendor-ed25519.mjs",
     "sync": "node scripts/sync.mjs && node scripts/update-readme.mjs && node scripts/gen-docs.mjs",
     "docs": "node scripts/gen-docs.mjs",
     "examples": "node scripts/capture-examples.mjs",
     "build": "node scripts/clean.mjs && tsc -p tsconfig.json",
     "test": "node --experimental-strip-types --test test/*.test.ts",
     "test:conformance": "node --experimental-strip-types --test test/conformance.test.ts",
-    "verify": "npm run build && npm test",
+    "verify": "node scripts/vendor-ed25519.mjs --check && npm run build && npm test",
     "version": "node scripts/gen-docs.mjs && git add docs.json",
     "prepack": "npm run build",
     "bench": "node bench/run.mjs",
     "coverage": "node --experimental-strip-types --experimental-test-coverage --test test/*.test.ts"
   },
   "devDependencies": {
+    "@noble/curves": "2.4.0",
     "@types/node": "^22.10.2",
+    "esbuild": "0.25.12",
     "typescript": "^5.9.3"
   },
   "exports": {
@@ -3216,6 +3220,156 @@
       "import": "./dist/portfolio-construction/practical-constraints/tax-aware-portfolio-optimization/index.js",
       "require": "./dist/portfolio-construction/practical-constraints/tax-aware-portfolio-optimization/index.js"
     },
+    "./factor-investing-and-asset-pricing/asset-pricing-models/capm-beta": {
+      "types": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/capm-beta/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/capm-beta/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/capm-beta/index.js"
+    },
+    "./factor-investing-and-asset-pricing/asset-pricing-models/fama-french-three-factor-model": {
+      "types": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/fama-french-three-factor-model/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/fama-french-three-factor-model/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/fama-french-three-factor-model/index.js"
+    },
+    "./factor-investing-and-asset-pricing/asset-pricing-models/carhart-four-factor-model": {
+      "types": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/carhart-four-factor-model/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/carhart-four-factor-model/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/carhart-four-factor-model/index.js"
+    },
+    "./factor-investing-and-asset-pricing/asset-pricing-models/fama-french-five-factor-model": {
+      "types": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/fama-french-five-factor-model/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/fama-french-five-factor-model/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/fama-french-five-factor-model/index.js"
+    },
+    "./factor-investing-and-asset-pricing/asset-pricing-models/arbitrage-pricing-theory": {
+      "types": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/arbitrage-pricing-theory/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/arbitrage-pricing-theory/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/asset-pricing-models/arbitrage-pricing-theory/index.js"
+    },
+    "./factor-investing-and-asset-pricing/cross-sectional-factors/value-factor-score": {
+      "types": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/value-factor-score/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/value-factor-score/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/value-factor-score/index.js"
+    },
+    "./factor-investing-and-asset-pricing/cross-sectional-factors/size-factor-score": {
+      "types": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/size-factor-score/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/size-factor-score/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/size-factor-score/index.js"
+    },
+    "./factor-investing-and-asset-pricing/cross-sectional-factors/momentum-factor-score": {
+      "types": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/momentum-factor-score/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/momentum-factor-score/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/momentum-factor-score/index.js"
+    },
+    "./factor-investing-and-asset-pricing/cross-sectional-factors/quality-factor-score": {
+      "types": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/quality-factor-score/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/quality-factor-score/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/quality-factor-score/index.js"
+    },
+    "./factor-investing-and-asset-pricing/cross-sectional-factors/low-volatility-factor-score": {
+      "types": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/low-volatility-factor-score/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/low-volatility-factor-score/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/low-volatility-factor-score/index.js"
+    },
+    "./factor-investing-and-asset-pricing/cross-sectional-factors/profitability-factor-score": {
+      "types": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/profitability-factor-score/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/profitability-factor-score/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/cross-sectional-factors/profitability-factor-score/index.js"
+    },
+    "./factor-investing-and-asset-pricing/factor-construction/quantile-portfolio-sort": {
+      "types": "./dist/factor-investing-and-asset-pricing/factor-construction/quantile-portfolio-sort/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/factor-construction/quantile-portfolio-sort/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/factor-construction/quantile-portfolio-sort/index.js"
+    },
+    "./factor-investing-and-asset-pricing/factor-construction/z-score-composite-factor": {
+      "types": "./dist/factor-investing-and-asset-pricing/factor-construction/z-score-composite-factor/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/factor-construction/z-score-composite-factor/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/factor-construction/z-score-composite-factor/index.js"
+    },
+    "./factor-investing-and-asset-pricing/factor-construction/sector-neutral-factor": {
+      "types": "./dist/factor-investing-and-asset-pricing/factor-construction/sector-neutral-factor/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/factor-construction/sector-neutral-factor/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/factor-construction/sector-neutral-factor/index.js"
+    },
+    "./factor-investing-and-asset-pricing/factor-construction/beta-neutral-factor": {
+      "types": "./dist/factor-investing-and-asset-pricing/factor-construction/beta-neutral-factor/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/factor-construction/beta-neutral-factor/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/factor-construction/beta-neutral-factor/index.js"
+    },
+    "./factor-investing-and-asset-pricing/factor-construction/residualized-factor": {
+      "types": "./dist/factor-investing-and-asset-pricing/factor-construction/residualized-factor/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/factor-construction/residualized-factor/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/factor-construction/residualized-factor/index.js"
+    },
+    "./factor-investing-and-asset-pricing/factor-construction/winsorized-rank-factor": {
+      "types": "./dist/factor-investing-and-asset-pricing/factor-construction/winsorized-rank-factor/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/factor-construction/winsorized-rank-factor/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/factor-construction/winsorized-rank-factor/index.js"
+    },
+    "./factor-investing-and-asset-pricing/factor-evaluation/information-coefficient": {
+      "types": "./dist/factor-investing-and-asset-pricing/factor-evaluation/information-coefficient/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/factor-evaluation/information-coefficient/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/factor-evaluation/information-coefficient/index.js"
+    },
+    "./factor-investing-and-asset-pricing/factor-evaluation/rank-information-coefficient": {
+      "types": "./dist/factor-investing-and-asset-pricing/factor-evaluation/rank-information-coefficient/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/factor-evaluation/rank-information-coefficient/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/factor-evaluation/rank-information-coefficient/index.js"
+    },
+    "./factor-investing-and-asset-pricing/factor-evaluation/factor-turnover": {
+      "types": "./dist/factor-investing-and-asset-pricing/factor-evaluation/factor-turnover/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/factor-evaluation/factor-turnover/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/factor-evaluation/factor-turnover/index.js"
+    },
+    "./factor-investing-and-asset-pricing/factor-evaluation/quantile-spread-return": {
+      "types": "./dist/factor-investing-and-asset-pricing/factor-evaluation/quantile-spread-return/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/factor-evaluation/quantile-spread-return/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/factor-evaluation/quantile-spread-return/index.js"
+    },
+    "./factor-investing-and-asset-pricing/factor-evaluation/factor-decay-curve": {
+      "types": "./dist/factor-investing-and-asset-pricing/factor-evaluation/factor-decay-curve/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/factor-evaluation/factor-decay-curve/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/factor-evaluation/factor-decay-curve/index.js"
+    },
+    "./factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/variance-ratio-random-walk-test": {
+      "types": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/variance-ratio-random-walk-test/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/variance-ratio-random-walk-test/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/variance-ratio-random-walk-test/index.js"
+    },
+    "./factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/runs-test-for-return-independence": {
+      "types": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/runs-test-for-return-independence/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/runs-test-for-return-independence/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/runs-test-for-return-independence/index.js"
+    },
+    "./factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/martingale-difference-dependence-tests": {
+      "types": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/martingale-difference-dependence-tests/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/martingale-difference-dependence-tests/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/martingale-difference-dependence-tests/index.js"
+    },
+    "./factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/momentum-and-reversal-horizon-decomposition": {
+      "types": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/momentum-and-reversal-horizon-decomposition/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/momentum-and-reversal-horizon-decomposition/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/momentum-and-reversal-horizon-decomposition/index.js"
+    },
+    "./factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/cross-sectional-herding-detection": {
+      "types": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/cross-sectional-herding-detection/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/cross-sectional-herding-detection/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/cross-sectional-herding-detection/index.js"
+    },
+    "./factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/overreaction-and-underreaction-event-analysis": {
+      "types": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/overreaction-and-underreaction-event-analysis/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/overreaction-and-underreaction-event-analysis/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/overreaction-and-underreaction-event-analysis/index.js"
+    },
+    "./factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/extrapolative-expectations-proxy-construction": {
+      "types": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/extrapolative-expectations-proxy-construction/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/extrapolative-expectations-proxy-construction/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/extrapolative-expectations-proxy-construction/index.js"
+    },
+    "./factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/adaptive-markets-predictability-stability-test": {
+      "types": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/adaptive-markets-predictability-stability-test/index.d.ts",
+      "import": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/adaptive-markets-predictability-stability-test/index.js",
+      "require": "./dist/factor-investing-and-asset-pricing/market-efficiency-and-behavioral-dynamics/adaptive-markets-predictability-stability-test/index.js"
+    },
     "./fundamental-analysis-and-valuation/statement-ratios/dupont-decomposition": {
       "types": "./dist/fundamental-analysis-and-valuation/statement-ratios/dupont-decomposition/index.d.ts",
       "import": "./dist/fundamental-analysis-and-valuation/statement-ratios/dupont-decomposition/index.js",
@@ -3560,6 +3714,151 @@
       "types": "./dist/digital-assets-and-on-chain-finance/liquidity-and-liquidation/liquidation-waterfall/index.d.ts",
       "import": "./dist/digital-assets-and-on-chain-finance/liquidity-and-liquidation/liquidation-waterfall/index.js",
       "require": "./dist/digital-assets-and-on-chain-finance/liquidity-and-liquidation/liquidation-waterfall/index.js"
+    },
+    "./payments-and-money-movement/retry-and-recovery/idempotent-payment-deduplication": {
+      "types": "./dist/payments-and-money-movement/retry-and-recovery/idempotent-payment-deduplication/index.d.ts",
+      "import": "./dist/payments-and-money-movement/retry-and-recovery/idempotent-payment-deduplication/index.js",
+      "require": "./dist/payments-and-money-movement/retry-and-recovery/idempotent-payment-deduplication/index.js"
+    },
+    "./banking-ledger-and-reconciliation/ledger-posting/double-entry-posting-engine": {
+      "types": "./dist/banking-ledger-and-reconciliation/ledger-posting/double-entry-posting-engine/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/ledger-posting/double-entry-posting-engine/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/ledger-posting/double-entry-posting-engine/index.js"
+    },
+    "./banking-ledger-and-reconciliation/ledger-posting/idempotent-journal-posting": {
+      "types": "./dist/banking-ledger-and-reconciliation/ledger-posting/idempotent-journal-posting/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/ledger-posting/idempotent-journal-posting/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/ledger-posting/idempotent-journal-posting/index.js"
+    },
+    "./banking-ledger-and-reconciliation/ledger-posting/event-sourced-balance-fold": {
+      "types": "./dist/banking-ledger-and-reconciliation/ledger-posting/event-sourced-balance-fold/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/ledger-posting/event-sourced-balance-fold/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/ledger-posting/event-sourced-balance-fold/index.js"
+    },
+    "./banking-ledger-and-reconciliation/ledger-posting/available-ledger-balance-calculation": {
+      "types": "./dist/banking-ledger-and-reconciliation/ledger-posting/available-ledger-balance-calculation/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/ledger-posting/available-ledger-balance-calculation/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/ledger-posting/available-ledger-balance-calculation/index.js"
+    },
+    "./banking-ledger-and-reconciliation/ledger-posting/pending-transaction-reservation": {
+      "types": "./dist/banking-ledger-and-reconciliation/ledger-posting/pending-transaction-reservation/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/ledger-posting/pending-transaction-reservation/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/ledger-posting/pending-transaction-reservation/index.js"
+    },
+    "./banking-ledger-and-reconciliation/interest-and-fees/daily-simple-interest-accrual": {
+      "types": "./dist/banking-ledger-and-reconciliation/interest-and-fees/daily-simple-interest-accrual/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/interest-and-fees/daily-simple-interest-accrual/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/interest-and-fees/daily-simple-interest-accrual/index.js"
+    },
+    "./banking-ledger-and-reconciliation/interest-and-fees/compound-interest-accrual": {
+      "types": "./dist/banking-ledger-and-reconciliation/interest-and-fees/compound-interest-accrual/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/interest-and-fees/compound-interest-accrual/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/interest-and-fees/compound-interest-accrual/index.js"
+    },
+    "./banking-ledger-and-reconciliation/interest-and-fees/average-daily-balance-interest": {
+      "types": "./dist/banking-ledger-and-reconciliation/interest-and-fees/average-daily-balance-interest/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/interest-and-fees/average-daily-balance-interest/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/interest-and-fees/average-daily-balance-interest/index.js"
+    },
+    "./banking-ledger-and-reconciliation/interest-and-fees/tiered-fee-calculation": {
+      "types": "./dist/banking-ledger-and-reconciliation/interest-and-fees/tiered-fee-calculation/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/interest-and-fees/tiered-fee-calculation/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/interest-and-fees/tiered-fee-calculation/index.js"
+    },
+    "./banking-ledger-and-reconciliation/interest-and-fees/minimum-balance-fee": {
+      "types": "./dist/banking-ledger-and-reconciliation/interest-and-fees/minimum-balance-fee/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/interest-and-fees/minimum-balance-fee/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/interest-and-fees/minimum-balance-fee/index.js"
+    },
+    "./banking-ledger-and-reconciliation/reconciliation/exact-reference-match": {
+      "types": "./dist/banking-ledger-and-reconciliation/reconciliation/exact-reference-match/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/reconciliation/exact-reference-match/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/reconciliation/exact-reference-match/index.js"
+    },
+    "./banking-ledger-and-reconciliation/reconciliation/fuzzy-transaction-match": {
+      "types": "./dist/banking-ledger-and-reconciliation/reconciliation/fuzzy-transaction-match/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/reconciliation/fuzzy-transaction-match/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/reconciliation/fuzzy-transaction-match/index.js"
+    },
+    "./banking-ledger-and-reconciliation/reconciliation/many-to-many-reconciliation": {
+      "types": "./dist/banking-ledger-and-reconciliation/reconciliation/many-to-many-reconciliation/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/reconciliation/many-to-many-reconciliation/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/reconciliation/many-to-many-reconciliation/index.js"
+    },
+    "./banking-ledger-and-reconciliation/reconciliation/suspense-account-resolution": {
+      "types": "./dist/banking-ledger-and-reconciliation/reconciliation/suspense-account-resolution/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/reconciliation/suspense-account-resolution/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/reconciliation/suspense-account-resolution/index.js"
+    },
+    "./banking-ledger-and-reconciliation/reconciliation/balance-proof-algorithm": {
+      "types": "./dist/banking-ledger-and-reconciliation/reconciliation/balance-proof-algorithm/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/reconciliation/balance-proof-algorithm/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/reconciliation/balance-proof-algorithm/index.js"
+    },
+    "./banking-ledger-and-reconciliation/period-close/accrual-reversal-scheduler": {
+      "types": "./dist/banking-ledger-and-reconciliation/period-close/accrual-reversal-scheduler/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/period-close/accrual-reversal-scheduler/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/period-close/accrual-reversal-scheduler/index.js"
+    },
+    "./banking-ledger-and-reconciliation/period-close/trial-balance-validation": {
+      "types": "./dist/banking-ledger-and-reconciliation/period-close/trial-balance-validation/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/period-close/trial-balance-validation/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/period-close/trial-balance-validation/index.js"
+    },
+    "./banking-ledger-and-reconciliation/period-close/intercompany-elimination": {
+      "types": "./dist/banking-ledger-and-reconciliation/period-close/intercompany-elimination/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/period-close/intercompany-elimination/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/period-close/intercompany-elimination/index.js"
+    },
+    "./banking-ledger-and-reconciliation/period-close/fx-revaluation-posting": {
+      "types": "./dist/banking-ledger-and-reconciliation/period-close/fx-revaluation-posting/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/period-close/fx-revaluation-posting/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/period-close/fx-revaluation-posting/index.js"
+    },
+    "./banking-ledger-and-reconciliation/period-close/period-lock-control": {
+      "types": "./dist/banking-ledger-and-reconciliation/period-close/period-lock-control/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/period-close/period-lock-control/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/period-close/period-lock-control/index.js"
+    },
+    "./banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/append-only-journal-enforcement": {
+      "types": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/append-only-journal-enforcement/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/append-only-journal-enforcement/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/append-only-journal-enforcement/index.js"
+    },
+    "./banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/correcting-and-reversing-entry-algorithm": {
+      "types": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/correcting-and-reversing-entry-algorithm/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/correcting-and-reversing-entry-algorithm/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/correcting-and-reversing-entry-algorithm/index.js"
+    },
+    "./banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/bitemporal-ledger-versioning": {
+      "types": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/bitemporal-ledger-versioning/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/bitemporal-ledger-versioning/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/bitemporal-ledger-versioning/index.js"
+    },
+    "./banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/hash-chained-journal": {
+      "types": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/hash-chained-journal/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/hash-chained-journal/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/hash-chained-journal/index.js"
+    },
+    "./banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/merkle-batched-journal-commitment": {
+      "types": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/merkle-batched-journal-commitment/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/merkle-batched-journal-commitment/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/merkle-batched-journal-commitment/index.js"
+    },
+    "./banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/signed-ledger-checkpoint": {
+      "types": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/signed-ledger-checkpoint/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/signed-ledger-checkpoint/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/signed-ledger-checkpoint/index.js"
+    },
+    "./banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/external-worm-blockchain-anchor": {
+      "types": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/external-worm-blockchain-anchor/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/external-worm-blockchain-anchor/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/external-worm-blockchain-anchor/index.js"
+    },
+    "./banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/end-to-end-ledger-integrity-verification": {
+      "types": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/end-to-end-ledger-integrity-verification/index.d.ts",
+      "import": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/end-to-end-ledger-integrity-verification/index.js",
+      "require": "./dist/banking-ledger-and-reconciliation/tamper-evident-ledger-integrity/end-to-end-ledger-integrity-verification/index.js"
     },
     "./model-validation-and-backtesting/classification-and-score-validation/roc-curve-and-roc-auc": {
       "types": "./dist/model-validation-and-backtesting/classification-and-score-validation/roc-curve-and-roc-auc/index.d.ts",

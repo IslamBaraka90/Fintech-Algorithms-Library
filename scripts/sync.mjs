@@ -180,12 +180,18 @@ function discoverTopics() {
  * are the only files in the catalog that touch `node:fs` or use extensionless
  * imports. Keeping them out is what makes the package runtime-agnostic.
  */
-function implementationFile(topicDir) {
+function implementationFile(topicDir, declared) {
   const tsDir = join(topicDir, "implementations", "typescript");
   if (!existsSync(tsDir)) return null;
   const candidates = readdirSync(tsDir)
     .filter((name) => name.endsWith(".ts") && name !== "example.ts")
     .sort();
+  // The author can disambiguate a topic from its sibling helpers. Do not
+  // silently substitute another file when the declared source disappears.
+  if (declared) {
+    if (!candidates.includes(declared)) throw new Error(`${topicDir}: missing declared source ${declared}`);
+    return join(tsDir, declared);
+  }
   if (candidates.length === 0) return null;
   if (candidates.length === 1) return join(tsDir, candidates[0]);
 
@@ -547,6 +553,7 @@ function chooseEntry(functions, topicSlug, topicDir, topicId) {
 
 /** Coarse shape label — informational metadata, not load-bearing. */
 function archetypeFor(meta, entry) {
+  if (meta.domain_id === "D30") return "record-transform";
   if (meta.family_id === "D01-F01") return "tape-aggregate";
   if (meta.domain_id === "D07") return "series-transform";
   if (entry && /^(validate|detect|classify|diagnose|guard|resolve)/.test(entry)) return "row-classify";
@@ -644,11 +651,12 @@ function vendor(absPath) {
   const record = { name, path: absPath, source: "" };
   vendoredModules.set(absPath, record);
   const source = readFileSync(absPath, "utf8");
-  record.source = source.replace(RELATIVE_SPECIFIER_RE, (whole, keyword, quote, spec) => {
+  const rewritten = source.replace(RELATIVE_SPECIFIER_RE, (whole, keyword, quote, spec) => {
     const dependency = resolveSpecifier(dirname(absPath), spec);
-    if (!dependency) return whole;
+    if (!dependency) throw new Error(`${absPath}: cannot resolve ${spec}`);
     return `${keyword}${quote}./${vendor(dependency).name}.ts${quote}`;
   });
+  record.source = rewriteCrypto(rewritten, "../../");
   return record;
 }
 
@@ -659,7 +667,7 @@ function vendor(absPath) {
  * — reaches for a `node:` builtin. `topicId` is only used to make the refusal
  * message name the topic.
  */
-function resolveSharedImports(source, implFile, topicDir, topicId) {
+function resolveSharedImports(source, implFile) {
   const own = nodeBuiltinsIn(source);
   if (own.length) {
     return { impure: `imports ${own.join(", ")} — the package is runtime-agnostic` };
@@ -671,11 +679,9 @@ function resolveSharedImports(source, implFile, topicDir, topicId) {
 
   const rewritten = source.replace(RELATIVE_SPECIFIER_RE, (whole, keyword, quote, spec) => {
     const abs = resolveSpecifier(implDir, spec);
-    // Unresolvable, or resolves inside the topic's own directory: leave it be.
-    // The former is the catalog's problem and shows up as a compile error; the
-    // latter is a sibling file that travels with the topic.
-    if (!abs) return whole;
-    if (!relativeEscapes(topicDir, abs)) return whole;
+    // Only the entry file is emitted as impl.ts. Its local siblings must
+    // travel through the same recursive copier as family-level imports.
+    if (!abs) throw new Error(`${implFile}: cannot resolve ${spec}`);
 
     const violation = dependencyImpurity(abs);
     if (violation) {
@@ -697,11 +703,11 @@ function resolveSharedImports(source, implFile, topicDir, topicId) {
   return { source: out };
 }
 
-/** True when `abs` lies outside `topicDir`. */
-function relativeEscapes(topicDir, abs) {
-  const root = resolve(topicDir);
-  const target = resolve(abs);
-  return !target.startsWith(root + "\\") && !target.startsWith(root + "/");
+/** Use the pinned, browser-compatible build for both the direct checkpoint
+ * module and the copy imported by end-to-end verification. */
+function rewriteCrypto(source, root) {
+  return source.replace(/(from\s*["'])@noble\/curves\/ed25519\.js(["'])/g,
+    (_, before, after) => before + root + "vendor/ed25519.js" + after);
 }
 
 // ---------------------------------------------------------------------------
@@ -726,7 +732,7 @@ for (const found of discoverTopics()) {
   }
 
   const meta = readMetadata(metaFile);
-  const implFile = implementationFile(found.dir);
+  const implFile = implementationFile(found.dir, meta.implementation_entrypoints?.typescript);
   if (!implFile) {
     skipped.push({ topic: found.topicDir, reason: "no TypeScript implementation" });
     continue;
@@ -755,15 +761,24 @@ for (const found of discoverTopics()) {
   // copied, so a relative import that climbs out of the topic directory points
   // at a family- or catalog-level module that would not exist in the package.
   // Those modules are vendored into src/_shared/ and the specifier rewritten.
-  const resolved = resolveSharedImports(source, implFile, found.dir, meta.id);
+  const resolved = resolveSharedImports(source, implFile);
   if (resolved.impure) {
     skipped.push({ topic: found.topicDir, reason: resolved.impure });
     continue;
   }
-  source = resolved.source;
+  source = rewriteCrypto(resolved.source, "../../../../");
 
   const { functions, allNames } = analyse(source);
-  const entry = chooseEntry(functions, topicSlug, found.dir, meta.id);
+  // A declared binding is reviewed in the catalog. The public alias gives
+  // generic compute()/transition() exports a stable, topic-specific name.
+  const declared = meta.api?.source_entry;
+  const original = declared || chooseEntry(functions, topicSlug, found.dir, meta.id);
+  const entry = declared ? meta.api.entry : original;
+  const alias = entry !== original;
+  if (declared && (!functions.includes(original) || !/^[a-z][a-zA-Z0-9]*$/.test(entry ?? "") ||
+      (alias && allNames.includes(entry)) || ["meta", "run"].includes(entry))) {
+    throw new Error(`${meta.id}: invalid catalog binding ${original} -> ${entry}`);
+  }
   if (!entry) {
     unresolved.push({
       id: meta.id,
@@ -844,7 +859,8 @@ for (const found of discoverTopics()) {
     BANNER(`algorithms/domains/.../${found.topicDir}`).trimEnd(),
     ``,
     `export * from "./impl.ts";`,
-    canAliasRun ? `export { ${entry} as run } from "./impl.ts";` : null,
+    alias ? `export { ${original} as ${entry} } from "./impl.ts";` : null,
+    canAliasRun ? `export { ${original} as run } from "./impl.ts";` : null,
     ``,
     canEmitMeta ? `export const meta = {` : null,
     canEmitMeta ? `  id: ${JSON.stringify(meta.id)},` : null,
@@ -893,7 +909,21 @@ for (const found of discoverTopics()) {
   let fixture = null;
   const worked = readJson(join(found.dir, "examples", "worked-example.json"));
 
-  if (worked && Object.hasOwn(worked.parsed, "input") && Object.hasOwn(worked.parsed, "expected")) {
+  // G preserves argument order, exact integer strings and full Python output.
+  // Factor models already have the equivalent input/output file pair.
+  if (declared) {
+    const dir = join(found.dir, "datasets");
+    const sample = readJson(join(found.dir, "examples", "npm-case.json"))?.parsed ?? {
+      args: [readJson(join(dir, "canonical-input.json"))?.parsed],
+      expected: readJson(join(dir, "canonical-output.json"))?.parsed,
+    };
+    if (!Array.isArray(sample.args) || sample.args[0] === undefined || sample.expected == null) {
+      throw new Error(`${meta.id}: missing Python reference case`);
+    }
+    if (new RegExp(`export\\s+async\\s+function\\s+${original}\\s*\\(`).test(source)) sample.async = true;
+    fixture = { file: `${meta.id}.json`, convention: "G", keys: Object.keys(sample) };
+    emit(`test/fixtures/${meta.id}.json`, JSON.stringify(sample, null, 1) + "\n");
+  } else if (worked && Object.hasOwn(worked.parsed, "input") && Object.hasOwn(worked.parsed, "expected")) {
     fixture = { file: `${meta.id}.json`, convention: "A", keys: Object.keys(worked.parsed) };
     emit(`test/fixtures/${meta.id}.json`, worked.raw);
   } else {
@@ -1002,7 +1032,7 @@ for (const found of discoverTopics()) {
 
   // Parameter names of the entry function, so a Convention C run can bind
   // bars.close / bars.high / … to the right positional arguments.
-  const entryParams = entry ? signatureParams(source, entry) : [];
+  const entryParams = original ? signatureParams(source, original) : [];
 
   topics.push({
     id: meta.id,
@@ -1016,7 +1046,7 @@ for (const found of discoverTopics()) {
     status: meta.status ?? "",
     archetype,
     entry: entry ?? "",
-    exports: functions,
+    exports: alias ? [entry, ...functions] : functions,
     path: modulePath,
     articleUrl,
     repoUrl,
@@ -1028,6 +1058,7 @@ for (const found of discoverTopics()) {
     // rather than the filename, because identical bodies also appear under
     // different names (sector- and factor-diffusion-index).
     sourceKey: hashBody(source),
+    original,
   });
 }
 
@@ -1077,7 +1108,7 @@ if (snakeCasePublicEntries.length > 0) {
 // the catalog's normal convention and collide only in name, never in behaviour.
 const collisions = new Map();
 for (const topic of topics) {
-  const key = `${topic.sourceKey}::${topic.entry}`;
+  const key = `${topic.sourceKey}::${topic.original}`;
   collisions.set(key, [...(collisions.get(key) ?? []), topic.id]);
 }
 const isExempt = (ids) =>
@@ -1424,7 +1455,9 @@ function currentContents(relPath) {
 }
 
 if (CHECK_ONLY) {
-  const drift = [...outputs.entries()].filter(([rel, next]) => currentContents(rel) !== next);
+  // A clean Windows clone may expand text files to CRLF.
+  const drift = [...outputs.entries()].filter(([rel, next]) =>
+    currentContents(rel)?.replaceAll("\r\n", "\n") !== next.replaceAll("\r\n", "\n"));
   if (drift.length > 0) {
     console.error(`\n  Package is out of sync with the catalog. ${drift.length} file(s) would change:\n`);
     for (const [rel] of drift.slice(0, 20)) console.error(`    ${rel}`);
@@ -1474,7 +1507,7 @@ console.log(`  files written: ${outputs.size}`);
 if (overridden) {
   console.log(`  overridden   : ${overridden} topic(s) ship an implementation from optimised/`);
 }
-console.log(`  fixtures     : ${withFixture}/${topics.length} runnable  (A ${byConvention.A ?? 0} · B ${byConvention.B ?? 0} · C ${byConvention.C ?? 0} · D ${byConvention.D ?? 0} · E ${byConvention.E ?? 0} · F ${byConvention.F ?? 0} · none ${byConvention.none ?? 0})`);
+console.log(`  fixtures     : ${withFixture}/${topics.length} runnable  (${Object.keys(byConvention).sort().map(k => k + " " + byConvention[k]).join(" · ")})`);
 console.log(`\n  by shape:`);
 for (const [shape, count] of Object.entries(byArchetype).sort((a, b) => b[1] - a[1])) {
   console.log(`    ${shape.padEnd(20)} ${count}`);

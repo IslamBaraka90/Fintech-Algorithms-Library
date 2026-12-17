@@ -1,0 +1,663 @@
+{
+ "source": "datasets/trial-cases.json",
+ "case": "T01-September-after-October-reversal",
+ "python": "validate_trial_balance",
+ "args": [
+  {
+   "schema_version": "d30-trial-balance-v1",
+   "ledger_id": "CB-CLOSE-2026",
+   "entity_id": "CB-A",
+   "period": "2026-09",
+   "currency": "USD",
+   "basis": "functional-usd",
+   "knowledge_cutoff": "2026-10-02T09:01:00.000Z"
+  },
+  [
+   {
+    "schema_version": "d30-committed-group-v1",
+    "group_id": "G-OPEN-USD",
+    "kind": "posting",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "available_at": "2026-09-01T00:00:00.001Z",
+    "journals": [
+     {
+      "command": {
+       "schema_version": "d30-journal-v1",
+       "ledger_id": "CB-CLOSE-2026",
+       "entity_id": "CB-A",
+       "journal_id": "OPEN-USD",
+       "business_operation_id": "B-OPEN-USD",
+       "currency": "USD",
+       "effective_at": "2026-09-01T00:00:00.000Z",
+       "source_available_at": "2026-09-01T00:00:00.000Z",
+       "booking_period": "2026-09",
+       "legs": [
+        {
+         "account_id": "cash_usd",
+         "side": "debit",
+         "amount_minor": "100000"
+        },
+        {
+         "account_id": "opening_equity_usd",
+         "side": "credit",
+         "amount_minor": "100000"
+        }
+       ]
+      },
+      "sequence": "1",
+      "recorded_at": "2026-09-01T00:00:00.000Z",
+      "adjustment_reason": ""
+     }
+    ],
+    "correction": null
+   },
+   {
+    "schema_version": "d30-committed-group-v1",
+    "group_id": "G-OPEN-EUR",
+    "kind": "posting",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "available_at": "2026-09-01T00:00:00.003Z",
+    "journals": [
+     {
+      "command": {
+       "schema_version": "d30-journal-v1",
+       "ledger_id": "CB-CLOSE-2026",
+       "entity_id": "CB-A",
+       "journal_id": "OPEN-EUR",
+       "business_operation_id": "B-OPEN-EUR",
+       "currency": "EUR",
+       "effective_at": "2026-09-01T00:00:00.002Z",
+       "source_available_at": "2026-09-01T00:00:00.002Z",
+       "booking_period": "2026-09",
+       "legs": [
+        {
+         "account_id": "cash_eur",
+         "side": "debit",
+         "amount_minor": "10000"
+        },
+        {
+         "account_id": "opening_equity_eur",
+         "side": "credit",
+         "amount_minor": "10000"
+        }
+       ]
+      },
+      "sequence": "2",
+      "recorded_at": "2026-09-01T00:00:00.002Z",
+      "adjustment_reason": ""
+     }
+    ],
+    "correction": null
+   },
+   {
+    "schema_version": "d30-committed-group-v1",
+    "group_id": "G-SEPT-ACCRUAL",
+    "kind": "posting",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "available_at": "2026-10-02T09:00:00.001Z",
+    "journals": [
+     {
+      "command": {
+       "schema_version": "d30-journal-v1",
+       "ledger_id": "CB-CLOSE-2026",
+       "entity_id": "CB-A",
+       "journal_id": "SEPT-ACCRUAL",
+       "business_operation_id": "B-SEPT-ACCRUAL",
+       "currency": "USD",
+       "effective_at": "2026-09-30T23:59:59.999Z",
+       "source_available_at": "2026-10-02T09:00:00.000Z",
+       "booking_period": "2026-09",
+       "legs": [
+        {
+         "account_id": "operating_accrual_expense_usd",
+         "side": "debit",
+         "amount_minor": "25000"
+        },
+        {
+         "account_id": "operating_accrual_payable_usd",
+         "side": "credit",
+         "amount_minor": "25000"
+        }
+       ]
+      },
+      "sequence": "3",
+      "recorded_at": "2026-10-02T09:00:00.000Z",
+      "adjustment_reason": ""
+     }
+    ],
+    "correction": null
+   },
+   {
+    "schema_version": "d30-committed-group-v1",
+    "group_id": "G-OCT-REVERSAL",
+    "kind": "posting",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "available_at": "2026-10-02T09:00:00.011Z",
+    "journals": [
+     {
+      "command": {
+       "schema_version": "d30-journal-v1",
+       "ledger_id": "CB-CLOSE-2026",
+       "entity_id": "CB-A",
+       "journal_id": "OCT-REVERSAL",
+       "business_operation_id": "B-OCT-REVERSAL",
+       "currency": "USD",
+       "effective_at": "2026-10-01T00:00:00.000Z",
+       "source_available_at": "2026-10-02T09:00:00.010Z",
+       "booking_period": "2026-10",
+       "legs": [
+        {
+         "account_id": "operating_accrual_payable_usd",
+         "side": "debit",
+         "amount_minor": "25000"
+        },
+        {
+         "account_id": "operating_accrual_expense_usd",
+         "side": "credit",
+         "amount_minor": "25000"
+        }
+       ]
+      },
+      "sequence": "4",
+      "recorded_at": "2026-10-02T09:00:00.010Z",
+      "adjustment_reason": ""
+     }
+    ],
+    "correction": null
+   }
+  ],
+  [
+   {
+    "account_id": "cash_usd",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "asset",
+    "normal_side": "debit",
+    "status": "active"
+   },
+   {
+    "account_id": "opening_equity_usd",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "equity",
+    "normal_side": "credit",
+    "status": "active"
+   },
+   {
+    "account_id": "operating_accrual_expense_usd",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "expense",
+    "normal_side": "debit",
+    "status": "active"
+   },
+   {
+    "account_id": "operating_accrual_payable_usd",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "liability",
+    "normal_side": "credit",
+    "status": "active"
+   },
+   {
+    "account_id": "fee_income_usd",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "income",
+    "normal_side": "credit",
+    "status": "active"
+   },
+   {
+    "account_id": "interest_payable_usd",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "liability",
+    "normal_side": "credit",
+    "status": "active"
+   },
+   {
+    "account_id": "other_operating_expense_usd",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "currency": "USD",
+    "account_type": "expense",
+    "normal_side": "debit",
+    "status": "active"
+   },
+   {
+    "account_id": "cash_eur",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "currency": "EUR",
+    "account_type": "asset",
+    "normal_side": "debit",
+    "status": "active"
+   },
+   {
+    "account_id": "opening_equity_eur",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "currency": "EUR",
+    "account_type": "equity",
+    "normal_side": "credit",
+    "status": "active"
+   }
+  ],
+  {
+   "head": {
+    "stream_id": "CLOSE-BOOKS-2026",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "observed_at": "2026-10-02T09:02:00.000Z",
+    "head_sequence": "4",
+    "receipt_ref": "SOURCE-HEAD-4"
+   },
+   "genesis": {
+    "schema_version": "d30-ledger-genesis-v1",
+    "stream_id": "CLOSE-BOOKS-2026",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "opening_sequence": "0",
+    "opening_basis": "all-chart-balances-zero",
+    "available_at": "2026-08-31T00:00:00.000Z",
+    "receipt_ref": "ZERO-ORIGIN"
+   },
+   "chart_evidence": {
+    "schema_version": "d30-chart-evidence-v1",
+    "chart_id": "CLOSE-COA",
+    "chart_version_ref": "COA-V1",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "available_at": "2026-08-31T00:00:00.000Z",
+    "observed_at": "2026-10-02T09:02:00.000Z",
+    "account_count": "9",
+    "account_ids": [
+     "cash_usd",
+     "opening_equity_usd",
+     "operating_accrual_expense_usd",
+     "operating_accrual_payable_usd",
+     "fee_income_usd",
+     "interest_payable_usd",
+     "other_operating_expense_usd",
+     "cash_eur",
+     "opening_equity_eur"
+    ],
+    "receipt_ref": "COA-COMPLETE-9"
+   },
+   "reported_trial_balance": {
+    "schema_version": "d30-close-source-v1",
+    "evidence_id": "REPORTED-SEPT-V1",
+    "ledger_id": "CB-CLOSE-2026",
+    "entity_id": "CB-A",
+    "period": "2026-09",
+    "currency": "USD",
+    "basis": "functional-usd",
+    "knowledge_cutoff": "2026-10-02T09:01:00.000Z",
+    "observed_at": "2026-10-02T09:02:00.000Z",
+    "head_sequence": "4",
+    "receipt_ref": "REPORTED-SOURCE",
+    "stream_id": "CLOSE-BOOKS-2026",
+    "balance_basis": "cumulative-booking-period-v1",
+    "chart_id": "CLOSE-COA",
+    "chart_version_ref": "COA-V1",
+    "available_at": "2026-10-02T09:01:00.000Z",
+    "balances": [
+     {
+      "account_id": "cash_usd",
+      "raw_balance_minor": "100000"
+     },
+     {
+      "account_id": "opening_equity_usd",
+      "raw_balance_minor": "-100000"
+     },
+     {
+      "account_id": "operating_accrual_expense_usd",
+      "raw_balance_minor": "25000"
+     },
+     {
+      "account_id": "operating_accrual_payable_usd",
+      "raw_balance_minor": "-25000"
+     },
+     {
+      "account_id": "fee_income_usd",
+      "raw_balance_minor": "0"
+     },
+     {
+      "account_id": "interest_payable_usd",
+      "raw_balance_minor": "0"
+     },
+     {
+      "account_id": "other_operating_expense_usd",
+      "raw_balance_minor": "0"
+     }
+    ]
+   }
+  }
+ ],
+ "expected": {
+  "status": "pass",
+  "code": "TRIAL_BALANCE_VALIDATED",
+  "scope": {
+   "ledger_id": "CB-CLOSE-2026",
+   "entity_id": "CB-A",
+   "period": "2026-09",
+   "currency": "USD",
+   "basis": "functional-usd",
+   "knowledge_cutoff": "2026-10-02T09:01:00.000Z",
+   "balance_basis": "cumulative-booking-period-v1",
+   "measurement_at": "2026-09-30T23:59:59.999Z"
+  },
+  "source_evidence": {
+   "stream_id": "CLOSE-BOOKS-2026",
+   "receipt_ref": "SOURCE-HEAD-4",
+   "observed_at": "2026-10-02T09:02:00.000Z",
+   "head_sequence": "4",
+   "validated_through_sequence": "4",
+   "visible_through_sequence": "4",
+   "last_visible_group_id": "G-OCT-REVERSAL",
+   "last_visible_available_at": "2026-10-02T09:00:00.011Z",
+   "genesis_receipt_ref": "ZERO-ORIGIN",
+   "excluded_currency_account_count": "2",
+   "excluded_currency_journal_count": "1",
+   "excluded_later_booking_journal_count": "1",
+   "selected_journal_count": "2"
+  },
+  "chart_evidence": {
+   "schema_version": "d30-chart-evidence-v1",
+   "chart_id": "CLOSE-COA",
+   "chart_version_ref": "COA-V1",
+   "ledger_id": "CB-CLOSE-2026",
+   "entity_id": "CB-A",
+   "available_at": "2026-08-31T00:00:00.000Z",
+   "observed_at": "2026-10-02T09:02:00.000Z",
+   "account_count": "9",
+   "account_ids": [
+    "cash_eur",
+    "cash_usd",
+    "fee_income_usd",
+    "interest_payable_usd",
+    "opening_equity_eur",
+    "opening_equity_usd",
+    "operating_accrual_expense_usd",
+    "operating_accrual_payable_usd",
+    "other_operating_expense_usd"
+   ],
+   "receipt_ref": "COA-COMPLETE-9"
+  },
+  "reported_receipt": {
+   "schema_version": "d30-close-source-v1",
+   "evidence_id": "REPORTED-SEPT-V1",
+   "ledger_id": "CB-CLOSE-2026",
+   "entity_id": "CB-A",
+   "period": "2026-09",
+   "currency": "USD",
+   "basis": "functional-usd",
+   "knowledge_cutoff": "2026-10-02T09:01:00.000Z",
+   "observed_at": "2026-10-02T09:02:00.000Z",
+   "head_sequence": "4",
+   "receipt_ref": "REPORTED-SOURCE",
+   "stream_id": "CLOSE-BOOKS-2026",
+   "balance_basis": "cumulative-booking-period-v1",
+   "chart_id": "CLOSE-COA",
+   "chart_version_ref": "COA-V1",
+   "available_at": "2026-10-02T09:01:00.000Z",
+   "balances": [
+    {
+     "account_id": "cash_usd",
+     "raw_balance_minor": "100000"
+    },
+    {
+     "account_id": "fee_income_usd",
+     "raw_balance_minor": "0"
+    },
+    {
+     "account_id": "interest_payable_usd",
+     "raw_balance_minor": "0"
+    },
+    {
+     "account_id": "opening_equity_usd",
+     "raw_balance_minor": "-100000"
+    },
+    {
+     "account_id": "operating_accrual_expense_usd",
+     "raw_balance_minor": "25000"
+    },
+    {
+     "account_id": "operating_accrual_payable_usd",
+     "raw_balance_minor": "-25000"
+    },
+    {
+     "account_id": "other_operating_expense_usd",
+     "raw_balance_minor": "0"
+    }
+   ]
+  },
+  "lines": [
+   {
+    "account_id": "cash_usd",
+    "currency": "USD",
+    "account_type": "asset",
+    "normal_side": "debit",
+    "status": "active",
+    "debit_movement_minor": "100000",
+    "credit_movement_minor": "0",
+    "raw_balance_minor": "100000",
+    "normal_balance_minor": "100000",
+    "debit_balance_minor": "100000",
+    "credit_balance_minor": "0",
+    "reported_raw_balance_minor": "100000",
+    "reported_normal_balance_minor": "100000",
+    "reported_debit_balance_minor": "100000",
+    "reported_credit_balance_minor": "0",
+    "difference_minor": "0",
+    "abnormal_balance": false,
+    "matches_reported": true
+   },
+   {
+    "account_id": "fee_income_usd",
+    "currency": "USD",
+    "account_type": "income",
+    "normal_side": "credit",
+    "status": "active",
+    "debit_movement_minor": "0",
+    "credit_movement_minor": "0",
+    "raw_balance_minor": "0",
+    "normal_balance_minor": "0",
+    "debit_balance_minor": "0",
+    "credit_balance_minor": "0",
+    "reported_raw_balance_minor": "0",
+    "reported_normal_balance_minor": "0",
+    "reported_debit_balance_minor": "0",
+    "reported_credit_balance_minor": "0",
+    "difference_minor": "0",
+    "abnormal_balance": false,
+    "matches_reported": true
+   },
+   {
+    "account_id": "interest_payable_usd",
+    "currency": "USD",
+    "account_type": "liability",
+    "normal_side": "credit",
+    "status": "active",
+    "debit_movement_minor": "0",
+    "credit_movement_minor": "0",
+    "raw_balance_minor": "0",
+    "normal_balance_minor": "0",
+    "debit_balance_minor": "0",
+    "credit_balance_minor": "0",
+    "reported_raw_balance_minor": "0",
+    "reported_normal_balance_minor": "0",
+    "reported_debit_balance_minor": "0",
+    "reported_credit_balance_minor": "0",
+    "difference_minor": "0",
+    "abnormal_balance": false,
+    "matches_reported": true
+   },
+   {
+    "account_id": "opening_equity_usd",
+    "currency": "USD",
+    "account_type": "equity",
+    "normal_side": "credit",
+    "status": "active",
+    "debit_movement_minor": "0",
+    "credit_movement_minor": "100000",
+    "raw_balance_minor": "-100000",
+    "normal_balance_minor": "100000",
+    "debit_balance_minor": "0",
+    "credit_balance_minor": "100000",
+    "reported_raw_balance_minor": "-100000",
+    "reported_normal_balance_minor": "100000",
+    "reported_debit_balance_minor": "0",
+    "reported_credit_balance_minor": "100000",
+    "difference_minor": "0",
+    "abnormal_balance": false,
+    "matches_reported": true
+   },
+   {
+    "account_id": "operating_accrual_expense_usd",
+    "currency": "USD",
+    "account_type": "expense",
+    "normal_side": "debit",
+    "status": "active",
+    "debit_movement_minor": "25000",
+    "credit_movement_minor": "0",
+    "raw_balance_minor": "25000",
+    "normal_balance_minor": "25000",
+    "debit_balance_minor": "25000",
+    "credit_balance_minor": "0",
+    "reported_raw_balance_minor": "25000",
+    "reported_normal_balance_minor": "25000",
+    "reported_debit_balance_minor": "25000",
+    "reported_credit_balance_minor": "0",
+    "difference_minor": "0",
+    "abnormal_balance": false,
+    "matches_reported": true
+   },
+   {
+    "account_id": "operating_accrual_payable_usd",
+    "currency": "USD",
+    "account_type": "liability",
+    "normal_side": "credit",
+    "status": "active",
+    "debit_movement_minor": "0",
+    "credit_movement_minor": "25000",
+    "raw_balance_minor": "-25000",
+    "normal_balance_minor": "25000",
+    "debit_balance_minor": "0",
+    "credit_balance_minor": "25000",
+    "reported_raw_balance_minor": "-25000",
+    "reported_normal_balance_minor": "25000",
+    "reported_debit_balance_minor": "0",
+    "reported_credit_balance_minor": "25000",
+    "difference_minor": "0",
+    "abnormal_balance": false,
+    "matches_reported": true
+   },
+   {
+    "account_id": "other_operating_expense_usd",
+    "currency": "USD",
+    "account_type": "expense",
+    "normal_side": "debit",
+    "status": "active",
+    "debit_movement_minor": "0",
+    "credit_movement_minor": "0",
+    "raw_balance_minor": "0",
+    "normal_balance_minor": "0",
+    "debit_balance_minor": "0",
+    "credit_balance_minor": "0",
+    "reported_raw_balance_minor": "0",
+    "reported_normal_balance_minor": "0",
+    "reported_debit_balance_minor": "0",
+    "reported_credit_balance_minor": "0",
+    "difference_minor": "0",
+    "abnormal_balance": false,
+    "matches_reported": true
+   }
+  ],
+  "totals": {
+   "debit_movement_minor": "125000",
+   "credit_movement_minor": "125000",
+   "raw_movement_residual_minor": "0",
+   "debit_balance_minor": "125000",
+   "credit_balance_minor": "125000",
+   "residual_minor": "0",
+   "reported_debit_balance_minor": "125000",
+   "reported_credit_balance_minor": "125000",
+   "reported_residual_minor": "0",
+   "mismatched_account_count": "0",
+   "account_count": "7",
+   "zero_account_count": "3",
+   "abnormal_account_count": "0"
+  },
+  "trace": [
+   {
+    "group_id": "G-OPEN-USD",
+    "available_at": "2026-09-01T00:00:00.001Z",
+    "journal_id": "OPEN-USD",
+    "business_operation_id": "B-OPEN-USD",
+    "sequence": "1",
+    "recorded_at": "2026-09-01T00:00:00.000Z",
+    "effective_at": "2026-09-01T00:00:00.000Z",
+    "booking_period": "2026-09",
+    "currency": "USD",
+    "debit_minor": "100000",
+    "credit_minor": "100000",
+    "legs": [
+     {
+      "account_id": "cash_usd",
+      "side": "debit",
+      "amount_minor": "100000",
+      "raw_delta_minor": "100000",
+      "raw_balance_after_minor": "100000"
+     },
+     {
+      "account_id": "opening_equity_usd",
+      "side": "credit",
+      "amount_minor": "100000",
+      "raw_delta_minor": "-100000",
+      "raw_balance_after_minor": "-100000"
+     }
+    ]
+   },
+   {
+    "group_id": "G-SEPT-ACCRUAL",
+    "available_at": "2026-10-02T09:00:00.001Z",
+    "journal_id": "SEPT-ACCRUAL",
+    "business_operation_id": "B-SEPT-ACCRUAL",
+    "sequence": "3",
+    "recorded_at": "2026-10-02T09:00:00.000Z",
+    "effective_at": "2026-09-30T23:59:59.999Z",
+    "booking_period": "2026-09",
+    "currency": "USD",
+    "debit_minor": "25000",
+    "credit_minor": "25000",
+    "legs": [
+     {
+      "account_id": "operating_accrual_expense_usd",
+      "side": "debit",
+      "amount_minor": "25000",
+      "raw_delta_minor": "25000",
+      "raw_balance_after_minor": "25000"
+     },
+     {
+      "account_id": "operating_accrual_payable_usd",
+      "side": "credit",
+      "amount_minor": "25000",
+      "raw_delta_minor": "-25000",
+      "raw_balance_after_minor": "-25000"
+     }
+    ]
+   }
+  ]
+ }
+}

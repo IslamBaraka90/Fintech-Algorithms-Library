@@ -1,0 +1,414 @@
+{
+ "source": "datasets/cases.json",
+ "case": "unique-2x2",
+ "python": "many_to_many_reconcile",
+ "args": [
+  {
+   "schema_version": "d30-many-reconciliation-v1",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "reconciliation_account_id": "CEDAR-SETTLEMENT",
+   "period_start": "2026-10-01",
+   "period_end": "2026-10-08",
+   "knowledge_cutoff": "2026-10-09T12:00:00.000Z",
+   "reference_policy": "BYTE_EXACT_ASCII_V1",
+   "policy": {
+    "algorithm": "bounded-subset-pool-v1",
+    "max_day_span": "2",
+    "comparison_budget": "100000"
+   },
+   "components": [
+    {
+     "component_id": "POOL-01",
+     "currency": "USD",
+     "direction": "inflow",
+     "is_reversal": false,
+     "internal_row_refs": [
+      {
+       "source_id": "SOURCE-I",
+       "row_id": "I-00",
+       "revision": "1",
+       "sequence": "1",
+       "source_version_ref": "VERSION-01"
+      },
+      {
+       "source_id": "SOURCE-I",
+       "row_id": "I-01",
+       "revision": "1",
+       "sequence": "2",
+       "source_version_ref": "VERSION-01"
+      }
+     ],
+     "external_row_refs": [
+      {
+       "source_id": "SOURCE-E",
+       "row_id": "E-00",
+       "revision": "1",
+       "sequence": "1",
+       "source_version_ref": "VERSION-01"
+      },
+      {
+       "source_id": "SOURCE-E",
+       "row_id": "E-01",
+       "revision": "1",
+       "sequence": "2",
+       "source_version_ref": "VERSION-01"
+      }
+     ],
+     "fee": null
+    }
+   ]
+  },
+  [
+   {
+    "schema_version": "d30-reconciliation-group-v1",
+    "group_id": "GROUP-I",
+    "source_id": "SOURCE-I",
+    "available_at": "2026-10-09T08:00:00.000Z",
+    "events": [
+     {
+      "sequence": "1",
+      "row_id": "I-00",
+      "revision": "1",
+      "source_version_ref": "VERSION-01",
+      "supersedes_revision": null,
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "booking_date": "2026-10-01",
+       "value_date": "2026-10-01",
+       "currency": "USD",
+       "direction": "inflow",
+       "amount_minor": "120",
+       "reference": null,
+       "description": "Synthetic settlement item",
+       "is_reversal": false
+      }
+     },
+     {
+      "sequence": "2",
+      "row_id": "I-01",
+      "revision": "1",
+      "source_version_ref": "VERSION-01",
+      "supersedes_revision": null,
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "booking_date": "2026-10-01",
+       "value_date": "2026-10-01",
+       "currency": "USD",
+       "direction": "inflow",
+       "amount_minor": "180",
+       "reference": null,
+       "description": "Synthetic settlement item",
+       "is_reversal": false
+      }
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "schema_version": "d30-reconciliation-group-v1",
+    "group_id": "GROUP-E",
+    "source_id": "SOURCE-E",
+    "available_at": "2026-10-09T08:00:00.000Z",
+    "events": [
+     {
+      "sequence": "1",
+      "row_id": "E-00",
+      "revision": "1",
+      "source_version_ref": "VERSION-01",
+      "supersedes_revision": null,
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "booking_date": "2026-10-01",
+       "value_date": "2026-10-01",
+       "currency": "USD",
+       "direction": "inflow",
+       "amount_minor": "140",
+       "reference": null,
+       "description": "Synthetic settlement item",
+       "is_reversal": false
+      }
+     },
+     {
+      "sequence": "2",
+      "row_id": "E-01",
+      "revision": "1",
+      "source_version_ref": "VERSION-01",
+      "supersedes_revision": null,
+      "action": "upsert",
+      "movement": {
+       "booking_status": "booked",
+       "booking_date": "2026-10-01",
+       "value_date": "2026-10-01",
+       "currency": "USD",
+       "direction": "inflow",
+       "amount_minor": "160",
+       "reference": null,
+       "description": "Synthetic settlement item",
+       "is_reversal": false
+      }
+     }
+    ]
+   }
+  ],
+  {
+   "internal_head": {
+    "schema_version": "d30-reconciliation-head-v1",
+    "source_id": "SOURCE-I",
+    "side": "internal",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "reconciliation_account_id": "CEDAR-SETTLEMENT",
+    "coverage_start": "2026-10-01",
+    "coverage_end": "2026-10-08",
+    "observed_at": "2026-10-10T00:00:00.000Z",
+    "head_sequence": "2",
+    "receipt_ref": "HEAD-I"
+   },
+   "external_head": {
+    "schema_version": "d30-reconciliation-head-v1",
+    "source_id": "SOURCE-E",
+    "side": "external",
+    "ledger_id": "CB-GENERAL",
+    "entity_id": "CB-A",
+    "reconciliation_account_id": "CEDAR-SETTLEMENT",
+    "coverage_start": "2026-10-01",
+    "coverage_end": "2026-10-08",
+    "observed_at": "2026-10-10T00:00:00.000Z",
+    "head_sequence": "2",
+    "receipt_ref": "HEAD-E"
+   }
+  }
+ ],
+ "expected": {
+  "status": "ok",
+  "code": "GROUP_SEARCH_COMPLETE",
+  "coverage": {
+   "internal": {
+    "source_id": "SOURCE-I",
+    "receipt_ref": "HEAD-I",
+    "observed_at": "2026-10-10T00:00:00.000Z",
+    "coverage_start": "2026-10-01",
+    "coverage_end": "2026-10-08",
+    "head_sequence": "2",
+    "validated_through_sequence": "2",
+    "visible_through_sequence": "2"
+   },
+   "external": {
+    "source_id": "SOURCE-E",
+    "receipt_ref": "HEAD-E",
+    "observed_at": "2026-10-10T00:00:00.000Z",
+    "coverage_start": "2026-10-01",
+    "coverage_end": "2026-10-08",
+    "head_sequence": "2",
+    "validated_through_sequence": "2",
+    "visible_through_sequence": "2"
+   }
+  },
+  "selected": {
+   "internal": [
+    {
+     "row_ref": {
+      "source_id": "SOURCE-I",
+      "row_id": "I-00",
+      "revision": "1",
+      "sequence": "1",
+      "source_version_ref": "VERSION-01"
+     },
+     "group_id": "GROUP-I",
+     "available_at": "2026-10-09T08:00:00.000Z",
+     "movement": {
+      "booking_status": "booked",
+      "booking_date": "2026-10-01",
+      "value_date": "2026-10-01",
+      "currency": "USD",
+      "direction": "inflow",
+      "amount_minor": "120",
+      "reference": null,
+      "description": "Synthetic settlement item",
+      "is_reversal": false
+     }
+    },
+    {
+     "row_ref": {
+      "source_id": "SOURCE-I",
+      "row_id": "I-01",
+      "revision": "1",
+      "sequence": "2",
+      "source_version_ref": "VERSION-01"
+     },
+     "group_id": "GROUP-I",
+     "available_at": "2026-10-09T08:00:00.000Z",
+     "movement": {
+      "booking_status": "booked",
+      "booking_date": "2026-10-01",
+      "value_date": "2026-10-01",
+      "currency": "USD",
+      "direction": "inflow",
+      "amount_minor": "180",
+      "reference": null,
+      "description": "Synthetic settlement item",
+      "is_reversal": false
+     }
+    }
+   ],
+   "external": [
+    {
+     "row_ref": {
+      "source_id": "SOURCE-E",
+      "row_id": "E-00",
+      "revision": "1",
+      "sequence": "1",
+      "source_version_ref": "VERSION-01"
+     },
+     "group_id": "GROUP-E",
+     "available_at": "2026-10-09T08:00:00.000Z",
+     "movement": {
+      "booking_status": "booked",
+      "booking_date": "2026-10-01",
+      "value_date": "2026-10-01",
+      "currency": "USD",
+      "direction": "inflow",
+      "amount_minor": "140",
+      "reference": null,
+      "description": "Synthetic settlement item",
+      "is_reversal": false
+     }
+    },
+    {
+     "row_ref": {
+      "source_id": "SOURCE-E",
+      "row_id": "E-01",
+      "revision": "1",
+      "sequence": "2",
+      "source_version_ref": "VERSION-01"
+     },
+     "group_id": "GROUP-E",
+     "available_at": "2026-10-09T08:00:00.000Z",
+     "movement": {
+      "booking_status": "booked",
+      "booking_date": "2026-10-01",
+      "value_date": "2026-10-01",
+      "currency": "USD",
+      "direction": "inflow",
+      "amount_minor": "160",
+      "reference": null,
+      "description": "Synthetic settlement item",
+      "is_reversal": false
+     }
+    }
+   ],
+   "withdrawn": {
+    "internal": [],
+    "external": []
+   },
+   "out_of_window_counts": {
+    "internal": "0",
+    "external": "0"
+   }
+  },
+  "components": [
+   {
+    "component_id": "POOL-01",
+    "status": "unique",
+    "code": "UNIQUE_GROUP",
+    "comparisons": "9",
+    "exhaustive": true,
+    "candidate_count_lower_bound": "1",
+    "witnesses": [
+     {
+      "internal_row_refs": [
+       {
+        "source_id": "SOURCE-I",
+        "row_id": "I-00",
+        "revision": "1",
+        "sequence": "1",
+        "source_version_ref": "VERSION-01"
+       },
+       {
+        "source_id": "SOURCE-I",
+        "row_id": "I-01",
+        "revision": "1",
+        "sequence": "2",
+        "source_version_ref": "VERSION-01"
+       }
+      ],
+      "external_row_refs": [
+       {
+        "source_id": "SOURCE-E",
+        "row_id": "E-00",
+        "revision": "1",
+        "sequence": "1",
+        "source_version_ref": "VERSION-01"
+       },
+       {
+        "source_id": "SOURCE-E",
+        "row_id": "E-01",
+        "revision": "1",
+        "sequence": "2",
+        "source_version_ref": "VERSION-01"
+       }
+      ],
+      "internal_sum_minor": "300",
+      "external_sum_minor": "300",
+      "fee_minor": "0",
+      "booking_date_span_days": 0,
+      "cardinality": "many-to-many"
+     }
+    ],
+    "unused_internal_row_refs": [],
+    "unused_external_row_refs": []
+   }
+  ],
+  "proposals": [
+   {
+    "component_id": "POOL-01",
+    "status": "review-proposal",
+    "witness": {
+     "internal_row_refs": [
+      {
+       "source_id": "SOURCE-I",
+       "row_id": "I-00",
+       "revision": "1",
+       "sequence": "1",
+       "source_version_ref": "VERSION-01"
+      },
+      {
+       "source_id": "SOURCE-I",
+       "row_id": "I-01",
+       "revision": "1",
+       "sequence": "2",
+       "source_version_ref": "VERSION-01"
+      }
+     ],
+     "external_row_refs": [
+      {
+       "source_id": "SOURCE-E",
+       "row_id": "E-00",
+       "revision": "1",
+       "sequence": "1",
+       "source_version_ref": "VERSION-01"
+      },
+      {
+       "source_id": "SOURCE-E",
+       "row_id": "E-01",
+       "revision": "1",
+       "sequence": "2",
+       "source_version_ref": "VERSION-01"
+      }
+     ],
+     "internal_sum_minor": "300",
+     "external_sum_minor": "300",
+     "fee_minor": "0",
+     "booking_date_span_days": 0,
+     "cardinality": "many-to-many"
+    }
+   }
+  ],
+  "unassigned": []
+ }
+}

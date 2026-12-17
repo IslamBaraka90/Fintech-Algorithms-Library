@@ -1,0 +1,956 @@
+{
+ "source": "datasets/cases.json",
+ "case": "S01-full35-product-calendar",
+ "python": "calculate_average_daily_balance_interest",
+ "args": [
+  {
+   "schema_version": "d30-average-daily-balance-interest-v1",
+   "calculation_id": "CALC-PRODUCT-EXAMPLE",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_product_usd",
+   "currency": "USD",
+   "period_start": "2026-10-01",
+   "period_end": "2026-11-05",
+   "knowledge_cutoff": "2026-11-05T12:00:00.000Z",
+   "day_count": "ACT_365_FIXED",
+   "opening_carry": {
+    "numerator": "0",
+    "denominator": "1"
+   },
+   "rate_versions": [
+    {
+     "rate_version_id": "RATE-5PCT",
+     "rate_ppm": "50000",
+     "effective_from": "2026-10-01",
+     "available_at": "2026-10-01T00:00:00.000Z"
+    }
+   ],
+   "days": [
+    {
+     "date": "2026-10-01",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-02",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-03",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-04",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-05",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-06",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-07",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-08",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-09",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-10",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-11",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-12",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-13",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-14",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-15",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-16",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-17",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-18",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-19",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-20",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-21",
+     "balance_minor": "100000",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-22",
+     "balance_minor": "97600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-23",
+     "balance_minor": "97600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-24",
+     "balance_minor": "85600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-25",
+     "balance_minor": "85600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-26",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-27",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-28",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-29",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-30",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-10-31",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-11-01",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-11-02",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-11-03",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    },
+    {
+     "date": "2026-11-04",
+     "balance_minor": "75600",
+     "balance_available_at": "2026-11-05T00:00:00.000Z",
+     "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+     "rate_version_id": "RATE-5PCT"
+    }
+   ]
+  }
+ ],
+ "expected": {
+  "status": "ok",
+  "code": "AVERAGE_BALANCE_INTEREST_CALCULATED",
+  "accrual": {
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_product_usd",
+   "currency": "USD",
+   "period_start": "2026-10-01",
+   "period_end": "2026-11-05",
+   "day_count": "ACT_365_FIXED",
+   "day_count_value": "35",
+   "balance_sum_minor": "3222400",
+   "average_balance_exact": {
+    "numerator": "644480",
+    "denominator": "7"
+   },
+   "opening_carry": {
+    "numerator": "0",
+    "denominator": "1"
+   },
+   "earned_exact": {
+    "numerator": "32224",
+    "denominator": "73"
+   },
+   "settlement_exact": {
+    "numerator": "32224",
+    "denominator": "73"
+   },
+   "rounded_amount_minor": "441",
+   "closing_carry": {
+    "numerator": "31",
+    "denominator": "73"
+   },
+   "knowledge_cutoff": "2026-11-05T12:00:00.000Z"
+  },
+  "trace": [
+   {
+    "date": "2026-10-01",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-02",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "2000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-03",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "3000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-04",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "4000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-05",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "5000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-06",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "6000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-07",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "7000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-08",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "8000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-09",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "9000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-10",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "10000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-11",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "11000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-12",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "12000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-13",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "13000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-14",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "14000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-15",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "15000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-16",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "16000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-17",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "17000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-18",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "18000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-19",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "19000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-20",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "20000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-21",
+    "balance_minor": "100000",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "1000",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "21000",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-22",
+    "balance_minor": "97600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "976",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "21976",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-23",
+    "balance_minor": "97600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "976",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "22952",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-24",
+    "balance_minor": "85600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "856",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "23808",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-25",
+    "balance_minor": "85600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "856",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "24664",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-26",
+    "balance_minor": "75600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "756",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "25420",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-27",
+    "balance_minor": "75600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "756",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "26176",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-28",
+    "balance_minor": "75600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "756",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "26932",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-29",
+    "balance_minor": "75600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "756",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "27688",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-30",
+    "balance_minor": "75600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "756",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "28444",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-10-31",
+    "balance_minor": "75600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "756",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "400",
+     "denominator": "1"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-11-01",
+    "balance_minor": "75600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "756",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "29956",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-11-02",
+    "balance_minor": "75600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "756",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "30712",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-11-03",
+    "balance_minor": "75600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "756",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "31468",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   },
+   {
+    "date": "2026-11-04",
+    "balance_minor": "75600",
+    "balance_receipt_ref": "PRODUCT-BALANCE-EXPORT",
+    "balance_available_at": "2026-11-05T00:00:00.000Z",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "exact_daily_interest": {
+     "numerator": "756",
+     "denominator": "73"
+    },
+    "cumulative_earned_exact": {
+     "numerator": "32224",
+     "denominator": "73"
+    },
+    "segment_index": 0
+   }
+  ],
+  "segments": [
+   {
+    "segment_index": 0,
+    "period_start": "2026-10-01",
+    "period_end": "2026-11-05",
+    "day_count_value": "35",
+    "rate_version_id": "RATE-5PCT",
+    "rate_ppm": "50000",
+    "balance_sum_minor": "3222400",
+    "average_balance_exact": {
+     "numerator": "644480",
+     "denominator": "7"
+    },
+    "earned_exact": {
+     "numerator": "32224",
+     "denominator": "73"
+    }
+   }
+  ],
+  "posting_proposal": {
+   "schema_version": "d30-interest-accrual-proposal-v1",
+   "calculation_id": "CALC-PRODUCT-EXAMPLE",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_product_usd",
+   "currency": "USD",
+   "period_start": "2026-10-01",
+   "period_end": "2026-11-05",
+   "knowledge_cutoff": "2026-11-05T12:00:00.000Z",
+   "status": "ready",
+   "amount_minor": "441",
+   "legs": [
+    {
+     "account_id": "interest_expense_usd",
+     "side": "debit",
+     "amount_minor": "441"
+    },
+    {
+     "account_id": "interest_payable_usd",
+     "side": "credit",
+     "amount_minor": "441"
+    }
+   ]
+  }
+ }
+}

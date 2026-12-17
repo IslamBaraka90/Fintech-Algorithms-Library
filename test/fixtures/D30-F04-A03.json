@@ -1,0 +1,384 @@
+{
+ "source": "datasets/intercompany-cases.json",
+ "case": "IC01-literal-loan",
+ "python": "build_elimination_worksheet",
+ "args": [
+  {
+   "schema_version": "d30-intercompany-elimination-v1",
+   "worksheet_id": "CONSOLIDATION-SEP-001",
+   "group_id": "CEDAR-GROUP",
+   "period": "2026-09",
+   "knowledge_cutoff": "2026-10-02T12:00:00.000Z",
+   "basis_id": "USD-CONSOLIDATION",
+   "policy_id": "UNIFORM-USD-POLICY",
+   "profile": "ifrs10-reciprocal-usd-v1",
+   "pair_specs": [
+    {
+     "pair_id": "LOAN-001",
+     "kind": "receivable_payable",
+     "left_position_ref": {
+      "ledger_id": "LEDGER-CB-A",
+      "entity_id": "CB-A",
+      "evidence_id": "SNAPSHOT-CB-A",
+      "position_id": "LOAN-POS"
+     },
+     "right_position_ref": {
+      "ledger_id": "LEDGER-CB-B",
+      "entity_id": "CB-B",
+      "evidence_id": "SNAPSHOT-CB-B",
+      "position_id": "LOAN-POS"
+     }
+    }
+   ]
+  },
+  [
+   {
+    "schema_version": "d30-close-source-v1",
+    "evidence_id": "SNAPSHOT-CB-A",
+    "ledger_id": "LEDGER-CB-A",
+    "entity_id": "CB-A",
+    "period": "2026-09",
+    "currency": "USD",
+    "basis": "functional-usd",
+    "knowledge_cutoff": "2026-10-02T12:00:00.000Z",
+    "observed_at": "2026-10-03T00:00:00.000Z",
+    "head_sequence": "20",
+    "receipt_ref": "RECEIPT-CB-A",
+    "policy_id": "UNIFORM-USD-POLICY",
+    "available_at": "2026-10-01T08:00:00.000Z",
+    "position_count": "1",
+    "positions": [
+     {
+      "position_id": "LOAN-POS",
+      "account_id": "loan_control_usd",
+      "counterparty_entity_id": "CB-B",
+      "pair_id": "LOAN-001",
+      "role": "receivable",
+      "raw_balance_minor": "100000",
+      "position_basis_ref": "UNIFORM-USD-POLICY"
+     }
+    ]
+   },
+   {
+    "schema_version": "d30-close-source-v1",
+    "evidence_id": "SNAPSHOT-CB-B",
+    "ledger_id": "LEDGER-CB-B",
+    "entity_id": "CB-B",
+    "period": "2026-09",
+    "currency": "USD",
+    "basis": "functional-usd",
+    "knowledge_cutoff": "2026-10-02T12:00:00.000Z",
+    "observed_at": "2026-10-03T00:00:00.000Z",
+    "head_sequence": "20",
+    "receipt_ref": "RECEIPT-CB-B",
+    "policy_id": "UNIFORM-USD-POLICY",
+    "available_at": "2026-10-01T08:00:00.000Z",
+    "position_count": "1",
+    "positions": [
+     {
+      "position_id": "LOAN-POS",
+      "account_id": "loan_control_usd",
+      "counterparty_entity_id": "CB-A",
+      "pair_id": "LOAN-001",
+      "role": "payable",
+      "raw_balance_minor": "-100000",
+      "position_basis_ref": "UNIFORM-USD-POLICY"
+     }
+    ]
+   }
+  ],
+  {
+   "group": {
+    "schema_version": "d30-consolidation-group-v1",
+    "group_id": "CEDAR-GROUP",
+    "basis_id": "USD-CONSOLIDATION",
+    "policy_id": "UNIFORM-USD-POLICY",
+    "period": "2026-09",
+    "knowledge_cutoff": "2026-10-02T12:00:00.000Z",
+    "profile": "supplied-controlled-full-period-usd-v1",
+    "members": [
+     {
+      "ledger_id": "LEDGER-CB-A",
+      "entity_id": "CB-A"
+     },
+     {
+      "ledger_id": "LEDGER-CB-B",
+      "entity_id": "CB-B"
+     }
+    ],
+    "available_at": "2026-09-01T00:00:00.000Z",
+    "receipt_ref": "GROUP-MEMBERSHIP-001"
+   },
+   "member_receipts": [
+    {
+     "schema_version": "d30-close-source-v1",
+     "evidence_id": "SNAPSHOT-CB-A",
+     "ledger_id": "LEDGER-CB-A",
+     "entity_id": "CB-A",
+     "period": "2026-09",
+     "currency": "USD",
+     "basis": "functional-usd",
+     "knowledge_cutoff": "2026-10-02T12:00:00.000Z",
+     "observed_at": "2026-10-03T00:00:00.000Z",
+     "head_sequence": "20",
+     "receipt_ref": "RECEIPT-CB-A"
+    },
+    {
+     "schema_version": "d30-close-source-v1",
+     "evidence_id": "SNAPSHOT-CB-B",
+     "ledger_id": "LEDGER-CB-B",
+     "entity_id": "CB-B",
+     "period": "2026-09",
+     "currency": "USD",
+     "basis": "functional-usd",
+     "knowledge_cutoff": "2026-10-02T12:00:00.000Z",
+     "observed_at": "2026-10-03T00:00:00.000Z",
+     "head_sequence": "20",
+     "receipt_ref": "RECEIPT-CB-B"
+    }
+   ],
+   "accounts": [
+    {
+     "account_id": "loan_control_usd",
+     "ledger_id": "LEDGER-CB-A",
+     "entity_id": "CB-A",
+     "currency": "USD",
+     "account_type": "asset",
+     "normal_side": "debit",
+     "status": "active"
+    },
+    {
+     "account_id": "loan_control_usd",
+     "ledger_id": "LEDGER-CB-B",
+     "entity_id": "CB-B",
+     "currency": "USD",
+     "account_type": "liability",
+     "normal_side": "credit",
+     "status": "active"
+    }
+   ]
+  }
+ ],
+ "expected": {
+  "status": "ok",
+  "code": "ELIMINATION_WORKSHEET_READY",
+  "scope": {
+   "worksheet_id": "CONSOLIDATION-SEP-001",
+   "group_id": "CEDAR-GROUP",
+   "period": "2026-09",
+   "knowledge_cutoff": "2026-10-02T12:00:00.000Z",
+   "currency": "USD",
+   "basis": "functional-usd",
+   "basis_id": "USD-CONSOLIDATION",
+   "policy_id": "UNIFORM-USD-POLICY"
+  },
+  "member_sources": [
+   {
+    "schema_version": "d30-close-source-v1",
+    "evidence_id": "SNAPSHOT-CB-A",
+    "ledger_id": "LEDGER-CB-A",
+    "entity_id": "CB-A",
+    "period": "2026-09",
+    "currency": "USD",
+    "basis": "functional-usd",
+    "knowledge_cutoff": "2026-10-02T12:00:00.000Z",
+    "observed_at": "2026-10-03T00:00:00.000Z",
+    "head_sequence": "20",
+    "receipt_ref": "RECEIPT-CB-A",
+    "policy_id": "UNIFORM-USD-POLICY",
+    "available_at": "2026-10-01T08:00:00.000Z",
+    "position_count": "1",
+    "positions": [
+     {
+      "position_id": "LOAN-POS",
+      "account_id": "loan_control_usd",
+      "counterparty_entity_id": "CB-B",
+      "pair_id": "LOAN-001",
+      "role": "receivable",
+      "raw_balance_minor": "100000",
+      "position_basis_ref": "UNIFORM-USD-POLICY"
+     }
+    ]
+   },
+   {
+    "schema_version": "d30-close-source-v1",
+    "evidence_id": "SNAPSHOT-CB-B",
+    "ledger_id": "LEDGER-CB-B",
+    "entity_id": "CB-B",
+    "period": "2026-09",
+    "currency": "USD",
+    "basis": "functional-usd",
+    "knowledge_cutoff": "2026-10-02T12:00:00.000Z",
+    "observed_at": "2026-10-03T00:00:00.000Z",
+    "head_sequence": "20",
+    "receipt_ref": "RECEIPT-CB-B",
+    "policy_id": "UNIFORM-USD-POLICY",
+    "available_at": "2026-10-01T08:00:00.000Z",
+    "position_count": "1",
+    "positions": [
+     {
+      "position_id": "LOAN-POS",
+      "account_id": "loan_control_usd",
+      "counterparty_entity_id": "CB-A",
+      "pair_id": "LOAN-001",
+      "role": "payable",
+      "raw_balance_minor": "-100000",
+      "position_basis_ref": "UNIFORM-USD-POLICY"
+     }
+    ]
+   }
+  ],
+  "pair_results": [
+   {
+    "pair_spec": {
+     "pair_id": "LOAN-001",
+     "kind": "receivable_payable",
+     "left_position_ref": {
+      "ledger_id": "LEDGER-CB-A",
+      "entity_id": "CB-A",
+      "evidence_id": "SNAPSHOT-CB-A",
+      "position_id": "LOAN-POS"
+     },
+     "right_position_ref": {
+      "ledger_id": "LEDGER-CB-B",
+      "entity_id": "CB-B",
+      "evidence_id": "SNAPSHOT-CB-B",
+      "position_id": "LOAN-POS"
+     }
+    },
+    "status": "matched",
+    "code": "MATCHED_RECIPROCAL",
+    "left_position": {
+     "position_ref": {
+      "ledger_id": "LEDGER-CB-A",
+      "entity_id": "CB-A",
+      "evidence_id": "SNAPSHOT-CB-A",
+      "position_id": "LOAN-POS"
+     },
+     "position": {
+      "position_id": "LOAN-POS",
+      "account_id": "loan_control_usd",
+      "counterparty_entity_id": "CB-B",
+      "pair_id": "LOAN-001",
+      "role": "receivable",
+      "raw_balance_minor": "100000",
+      "position_basis_ref": "UNIFORM-USD-POLICY"
+     }
+    },
+    "right_position": {
+     "position_ref": {
+      "ledger_id": "LEDGER-CB-B",
+      "entity_id": "CB-B",
+      "evidence_id": "SNAPSHOT-CB-B",
+      "position_id": "LOAN-POS"
+     },
+     "position": {
+      "position_id": "LOAN-POS",
+      "account_id": "loan_control_usd",
+      "counterparty_entity_id": "CB-A",
+      "pair_id": "LOAN-001",
+      "role": "payable",
+      "raw_balance_minor": "-100000",
+      "position_basis_ref": "UNIFORM-USD-POLICY"
+     }
+    },
+    "residual_minor": "0",
+    "proposed_legs": [
+     {
+      "ledger_id": "LEDGER-CB-B",
+      "entity_id": "CB-B",
+      "account_id": "loan_control_usd",
+      "side": "debit",
+      "amount_minor": "100000",
+      "position_ref": {
+       "ledger_id": "LEDGER-CB-B",
+       "entity_id": "CB-B",
+       "evidence_id": "SNAPSHOT-CB-B",
+       "position_id": "LOAN-POS"
+      },
+      "pair_id": "LOAN-001"
+     },
+     {
+      "ledger_id": "LEDGER-CB-A",
+      "entity_id": "CB-A",
+      "account_id": "loan_control_usd",
+      "side": "credit",
+      "amount_minor": "100000",
+      "position_ref": {
+       "ledger_id": "LEDGER-CB-A",
+       "entity_id": "CB-A",
+       "evidence_id": "SNAPSHOT-CB-A",
+       "position_id": "LOAN-POS"
+      },
+      "pair_id": "LOAN-001"
+     }
+    ]
+   }
+  ],
+  "unassigned": [],
+  "worksheet": {
+   "worksheet_id": "CONSOLIDATION-SEP-001",
+   "currency": "USD",
+   "basis": "functional-usd",
+   "legs": [
+    {
+     "ledger_id": "LEDGER-CB-B",
+     "entity_id": "CB-B",
+     "account_id": "loan_control_usd",
+     "side": "debit",
+     "amount_minor": "100000",
+     "position_ref": {
+      "ledger_id": "LEDGER-CB-B",
+      "entity_id": "CB-B",
+      "evidence_id": "SNAPSHOT-CB-B",
+      "position_id": "LOAN-POS"
+     },
+     "pair_id": "LOAN-001"
+    },
+    {
+     "ledger_id": "LEDGER-CB-A",
+     "entity_id": "CB-A",
+     "account_id": "loan_control_usd",
+     "side": "credit",
+     "amount_minor": "100000",
+     "position_ref": {
+      "ledger_id": "LEDGER-CB-A",
+      "entity_id": "CB-A",
+      "evidence_id": "SNAPSHOT-CB-A",
+      "position_id": "LOAN-POS"
+     },
+     "pair_id": "LOAN-001"
+    }
+   ],
+   "debit_minor": "100000",
+   "credit_minor": "100000",
+   "residual_minor": "0"
+  },
+  "rollup": [
+   {
+    "role": "receivable",
+    "combined_before_raw_minor": "100000",
+    "worksheet_raw_delta_minor": "-100000",
+    "combined_after_raw_minor": "0"
+   },
+   {
+    "role": "payable",
+    "combined_before_raw_minor": "-100000",
+    "worksheet_raw_delta_minor": "100000",
+    "combined_after_raw_minor": "0"
+   },
+   {
+    "role": "income",
+    "combined_before_raw_minor": "0",
+    "worksheet_raw_delta_minor": "0",
+    "combined_after_raw_minor": "0"
+   },
+   {
+    "role": "expense",
+    "combined_before_raw_minor": "0",
+    "worksheet_raw_delta_minor": "0",
+    "combined_after_raw_minor": "0"
+   }
+  ]
+ }
+}

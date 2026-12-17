@@ -358,6 +358,20 @@ function workedExample(topic, entryParams) {
   const m = manifestById.get(topic.id);
   const fixtureFile = m?.fixture ? join(REPO, "test", "fixtures", m.fixture) : null;
 
+  if (m?.convention === "G") {
+    const {args, expected, async: isAsync} = JSON.parse(readFileSync(fixtureFile, "utf8"));
+    if (args.length > entryParams.length || !args.length) throw new Error(`${topic.id}: invalid arguments`);
+    // Keep the entire call executable. Truncating a ledger scope or an
+    // observation series produces a different result, often a rejection.
+    const prefix = isAsync ? "await " : "";
+    return {
+      origin: "fixture", verified: true, source: `fixture:${m.fixture}`,
+      call: `${prefix}${topic.entry}(${args.map(literal).join(", ")})`,
+      args: args.map(value => ({value, elided: null})),
+      output: expected, outputElided: null, outputShape: describeShape(expected),
+    };
+  }
+
   if (m?.convention === "A" && fixtureFile && existsSync(fixtureFile)) {
     const fixture = JSON.parse(readFileSync(fixtureFile, "utf8"));
     if (fixture.input !== undefined && fixture.expected !== undefined) {
@@ -399,7 +413,7 @@ function workedExample(topic, entryParams) {
   };
 }
 
-const TIER = { A: "input-expected", B: "row-fixture", C: "scenario-fixture" };
+const TIER = { A: "input-expected", B: "row-fixture", C: "scenario-fixture", G: "python-reference" };
 
 // ------------------------------------------------------------ api contract
 
@@ -828,7 +842,7 @@ const json = JSON.stringify(payload, null, 2) + "\n";
 
 if (CHECK) {
   const current = existsSync(OUT) ? readFileSync(OUT, "utf8") : "";
-  if (current !== json) {
+  if (current.replaceAll("\r\n", "\n") !== json) {
     console.error("  docs.json is stale — run `npm run sync`.");
     process.exit(1);
   }

@@ -1,0 +1,145 @@
+{
+ "source": "datasets/cases.json",
+ "case": "canonical-1250-capped",
+ "python": "calculate_tiered_fee",
+ "args": [
+  {
+   "schema_version": "d30-tiered-fee-v1",
+   "calculation_id": "CALC-FEE-OCT",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_product_usd",
+   "account_type": "liability",
+   "normal_side": "credit",
+   "currency": "USD",
+   "period_start": "2026-10-01",
+   "period_end": "2026-11-01",
+   "knowledge_cutoff": "2026-11-01T00:01:00.000Z",
+   "mode": "marginal",
+   "tariff": {
+    "tariff_id": "TARIFF-COUNT",
+    "version_id": "V1",
+    "currency": "USD",
+    "measure_unit": "transaction_count",
+    "effective_from": "2026-10-01",
+    "effective_until": null,
+    "available_at": "2026-09-30T12:00:00.000Z",
+    "tiers": [
+     {
+      "upper_bound_units": "100",
+      "rate_microminor_per_unit": "0"
+     },
+     {
+      "upper_bound_units": "1000",
+      "rate_microminor_per_unit": "2000000"
+     },
+     {
+      "upper_bound_units": null,
+      "rate_microminor_per_unit": "1000000"
+     }
+    ],
+    "minimum_minor": "0",
+    "cap_minor": "2000"
+   },
+   "usage": {
+    "quantity_units": "1250",
+    "measure_unit": "transaction_count",
+    "period_start": "2026-10-01",
+    "period_end": "2026-11-01",
+    "available_at": "2026-11-01T00:00:01.000Z",
+    "receipt_ref": "COUNT-OCT-COMPLETE"
+   }
+  }
+ ],
+ "expected": {
+  "status": "ok",
+  "code": "FEE_CALCULATED",
+  "fee": {
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_product_usd",
+   "currency": "USD",
+   "period_start": "2026-10-01",
+   "period_end": "2026-11-01",
+   "knowledge_cutoff": "2026-11-01T00:01:00.000Z",
+   "mode": "marginal",
+   "tariff_id": "TARIFF-COUNT",
+   "version_id": "V1",
+   "measure_unit": "transaction_count",
+   "quantity_units": "1250",
+   "raw_fee_exact": {
+    "numerator": "2050",
+    "denominator": "1"
+   },
+   "rounded_before_bounds_minor": "2050",
+   "rounding_residual": {
+    "numerator": "0",
+    "denominator": "1"
+   },
+   "minimum_applied": false,
+   "cap_applied": true,
+   "zero_usage_exemption": false,
+   "fee_minor": "2000"
+  },
+  "trace": [
+   {
+    "index": 0,
+    "lower_bound_units": "0",
+    "upper_bound_units": "100",
+    "rate_microminor_per_unit": "0",
+    "allocated_quantity_units": "100",
+    "exact_segment_fee": {
+     "numerator": "0",
+     "denominator": "1"
+    }
+   },
+   {
+    "index": 1,
+    "lower_bound_units": "100",
+    "upper_bound_units": "1000",
+    "rate_microminor_per_unit": "2000000",
+    "allocated_quantity_units": "900",
+    "exact_segment_fee": {
+     "numerator": "1800",
+     "denominator": "1"
+    }
+   },
+   {
+    "index": 2,
+    "lower_bound_units": "1000",
+    "upper_bound_units": null,
+    "rate_microminor_per_unit": "1000000",
+    "allocated_quantity_units": "250",
+    "exact_segment_fee": {
+     "numerator": "250",
+     "denominator": "1"
+    }
+   }
+  ],
+  "posting_proposal": {
+   "calculation_id": "CALC-FEE-OCT",
+   "ledger_id": "CB-GENERAL",
+   "entity_id": "CB-A",
+   "account_id": "deposits_product_usd",
+   "currency": "USD",
+   "period_start": "2026-10-01",
+   "period_end": "2026-11-01",
+   "knowledge_cutoff": "2026-11-01T00:01:00.000Z",
+   "schema_version": "d30-fee-proposal-v1",
+   "status": "ready",
+   "amount_minor": "2000",
+   "legs": [
+    {
+     "account_id": "deposits_product_usd",
+     "side": "debit",
+     "amount_minor": "2000"
+    },
+    {
+     "account_id": "fee_income_usd",
+     "side": "credit",
+     "amount_minor": "2000"
+    }
+   ]
+  }
+ }
+}
