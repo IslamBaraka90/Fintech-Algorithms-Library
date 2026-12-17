@@ -1,0 +1,300 @@
+{
+ "cases": [
+  {
+   "name": "canonical_thousands",
+   "source": "datasets/basic-eps-fixtures.json",
+   "args": [
+    {
+     "entity_id": "EXAMPLE-PLC",
+     "period_start": "2025-01-01",
+     "period_end": "2025-12-31",
+     "as_of": "2026-02-20T16:30:00Z",
+     "accounting_framework": "IFRS",
+     "statement_scope": "consolidated",
+     "currency": "USD",
+     "profit_loss_attributable_to_owners": "12500",
+     "preference_dividend_adjustment": "500",
+     "participating_security_allocation": "0",
+     "other_numerator_adjustment": "0",
+     "earnings_scale": "1000",
+     "weighted_average_ordinary_shares": "6000",
+     "share_scale": "1000",
+     "numerator_policy": "Profit attributable to owners less after-tax preference dividends.",
+     "denominator_policy": "IAS 33 weighted-average ordinary shares, retrospectively restated.",
+     "numerator_is_attribution_complete": true,
+     "denominator_is_restatement_complete": true,
+     "is_final": true,
+     "decimal_places": 4,
+     "rounding_mode": "half_even"
+    }
+   ],
+   "expected": {
+    "earnings_available_to_ordinary_shareholders": "12000000",
+    "weighted_average_ordinary_shares_base": "6000000",
+    "basic_eps": "2.0000",
+    "direction": "profit",
+    "rounding_adjusted": false,
+    "status": "final"
+   }
+  },
+  {
+   "name": "weighted_share_timeline_integration",
+   "source": "datasets/basic-eps-fixtures.json",
+   "args": [
+    {
+     "entity_id": "TIMELINE-SYNTHETIC",
+     "period_start": "2025-01-01",
+     "period_end": "2025-12-31",
+     "as_of": "2026-02-20T16:30:00Z",
+     "accounting_framework": "IFRS",
+     "statement_scope": "consolidated",
+     "currency": "USD",
+     "profit_loss_attributable_to_owners": "28",
+     "preference_dividend_adjustment": "0",
+     "participating_security_allocation": "0",
+     "other_numerator_adjustment": "0",
+     "earnings_scale": "1000000",
+     "weighted_average_ordinary_shares": "14",
+     "share_scale": "1000000",
+     "numerator_policy": "Synthetic earnings available to ordinary shareholders.",
+     "denominator_policy": "Synthetic upstream timeline: 12m for 3/12, 15m for 6/12, and 14m for 3/12.",
+     "numerator_is_attribution_complete": true,
+     "denominator_is_restatement_complete": true,
+     "is_final": true,
+     "decimal_places": 2,
+     "rounding_mode": "half_even"
+    }
+   ],
+   "expected": {
+    "earnings_available_to_ordinary_shareholders": "28000000",
+    "weighted_average_ordinary_shares_base": "14000000",
+    "basic_eps": "2.00",
+    "direction": "profit",
+    "rounding_adjusted": false,
+    "status": "final"
+   }
+  },
+  {
+   "name": "historical_fmao_2025_q2_filing",
+   "source": "datasets/basic-eps-fixtures.json",
+   "args": [
+    {
+     "entity_id": "SEC-CIK-0000792966",
+     "period_start": "2025-04-01",
+     "period_end": "2025-06-30",
+     "as_of": "2025-08-04T16:27:36Z",
+     "accounting_framework": "US_GAAP",
+     "statement_scope": "consolidated",
+     "currency": "USD",
+     "profit_loss_attributable_to_owners": "7710",
+     "preference_dividend_adjustment": "0",
+     "participating_security_allocation": "97",
+     "other_numerator_adjustment": "0",
+     "earnings_scale": "1000",
+     "weighted_average_ordinary_shares": "13547445",
+     "share_scale": "1",
+     "numerator_policy": "Filed two-class allocation: USD 38k distributed plus USD 59k undistributed earnings allocated to participating securities.",
+     "denominator_policy": "Filed weighted-average common shares after deducting average unvested restricted shares.",
+     "numerator_is_attribution_complete": true,
+     "denominator_is_restatement_complete": true,
+     "is_final": true,
+     "decimal_places": 2,
+     "rounding_mode": "half_even"
+    }
+   ],
+   "expected": {
+    "earnings_available_to_ordinary_shareholders": "7613000",
+    "weighted_average_ordinary_shares_base": "13547445",
+    "basic_eps": "0.56",
+    "direction": "profit",
+    "rounding_adjusted": true,
+    "status": "final"
+   }
+  },
+  {
+   "name": "loss_per_share",
+   "source": "datasets/basic-eps-fixtures.json",
+   "args": [
+    {
+     "entity_id": "LOSS-CO",
+     "period_start": "2025-01-01",
+     "period_end": "2025-12-31",
+     "as_of": "2026-02-20T16:30:00+00:00",
+     "accounting_framework": "IFRS",
+     "statement_scope": "consolidated",
+     "currency": "EUR",
+     "profit_loss_attributable_to_owners": "-3000",
+     "preference_dividend_adjustment": "0",
+     "participating_security_allocation": "0",
+     "other_numerator_adjustment": "0",
+     "earnings_scale": "1000",
+     "weighted_average_ordinary_shares": "2000",
+     "share_scale": "1000",
+     "numerator_policy": "Loss attributable to ordinary equity holders.",
+     "denominator_policy": "Restated weighted-average ordinary shares.",
+     "numerator_is_attribution_complete": true,
+     "denominator_is_restatement_complete": true,
+     "is_final": false,
+     "decimal_places": 2,
+     "rounding_mode": "half_even"
+    }
+   ],
+   "expected": {
+    "earnings_available_to_ordinary_shareholders": "-3000000",
+    "weighted_average_ordinary_shares_base": "2000000",
+    "basic_eps": "-1.50",
+    "direction": "loss",
+    "rounding_adjusted": false,
+    "status": "provisional"
+   }
+  },
+  {
+   "name": "us_gaap_participating_allocation",
+   "source": "datasets/basic-eps-fixtures.json",
+   "args": [
+    {
+     "entity_id": "TWO-CLASS-INC",
+     "period_start": "2025-01-01",
+     "period_end": "2025-12-31",
+     "as_of": "2026-02-20T16:30:00-05:00",
+     "accounting_framework": "US_GAAP",
+     "statement_scope": "consolidated",
+     "currency": "USD",
+     "profit_loss_attributable_to_owners": "1000",
+     "preference_dividend_adjustment": "100",
+     "participating_security_allocation": "100",
+     "other_numerator_adjustment": "0",
+     "earnings_scale": "1000",
+     "weighted_average_ordinary_shares": "400",
+     "share_scale": "1000",
+     "numerator_policy": "ASC 260 two-class allocation prepared upstream.",
+     "denominator_policy": "Weighted-average common shares excluding participating securities.",
+     "numerator_is_attribution_complete": true,
+     "denominator_is_restatement_complete": true,
+     "is_final": true,
+     "decimal_places": 2,
+     "rounding_mode": "half_even"
+    }
+   ],
+   "expected": {
+    "earnings_available_to_ordinary_shareholders": "800000",
+    "weighted_average_ordinary_shares_base": "400000",
+    "basic_eps": "2.00",
+    "direction": "profit",
+    "rounding_adjusted": false,
+    "status": "final"
+   }
+  },
+  {
+   "name": "half_even_tie",
+   "source": "datasets/basic-eps-fixtures.json",
+   "args": [
+    {
+     "entity_id": "ROUND-EVEN",
+     "period_start": "2025-01-01",
+     "period_end": "2025-12-31",
+     "as_of": "2026-02-20T16:30:00Z",
+     "accounting_framework": "OTHER_DECLARED",
+     "statement_scope": "separate",
+     "currency": "GBP",
+     "profit_loss_attributable_to_owners": "1.005",
+     "preference_dividend_adjustment": "0",
+     "participating_security_allocation": "0",
+     "other_numerator_adjustment": "0",
+     "earnings_scale": "1",
+     "weighted_average_ordinary_shares": "1",
+     "share_scale": "1",
+     "numerator_policy": "Declared local policy.",
+     "denominator_policy": "One ordinary share.",
+     "numerator_is_attribution_complete": true,
+     "denominator_is_restatement_complete": true,
+     "is_final": true,
+     "decimal_places": 2,
+     "rounding_mode": "half_even"
+    }
+   ],
+   "expected": {
+    "earnings_available_to_ordinary_shareholders": "1.005",
+    "weighted_average_ordinary_shares_base": "1",
+    "basic_eps": "1.00",
+    "direction": "profit",
+    "rounding_adjusted": true,
+    "status": "final"
+   }
+  },
+  {
+   "name": "negative_half_up_tie",
+   "source": "datasets/basic-eps-fixtures.json",
+   "args": [
+    {
+     "entity_id": "ROUND-AWAY",
+     "period_start": "2025-01-01",
+     "period_end": "2025-12-31",
+     "as_of": "2026-02-20T16:30:00Z",
+     "accounting_framework": "IFRS",
+     "statement_scope": "separate",
+     "currency": "GBP",
+     "profit_loss_attributable_to_owners": "-1.005",
+     "preference_dividend_adjustment": "0",
+     "participating_security_allocation": "0",
+     "other_numerator_adjustment": "0",
+     "earnings_scale": "1",
+     "weighted_average_ordinary_shares": "1",
+     "share_scale": "1",
+     "numerator_policy": "Loss attributable to ordinary holders.",
+     "denominator_policy": "One restated ordinary share.",
+     "numerator_is_attribution_complete": true,
+     "denominator_is_restatement_complete": true,
+     "is_final": true,
+     "decimal_places": 2,
+     "rounding_mode": "half_up"
+    }
+   ],
+   "expected": {
+    "earnings_available_to_ordinary_shareholders": "-1.005",
+    "weighted_average_ordinary_shares_base": "1",
+    "basic_eps": "-1.01",
+    "direction": "loss",
+    "rounding_adjusted": true,
+    "status": "final"
+   }
+  },
+  {
+   "name": "zero_earnings",
+   "source": "datasets/basic-eps-fixtures.json",
+   "args": [
+    {
+     "entity_id": "BREAK-EVEN",
+     "period_start": "2025-01-01",
+     "period_end": "2025-06-30",
+     "as_of": "2025-08-01T09:00:00Z",
+     "accounting_framework": "IFRS",
+     "statement_scope": "consolidated",
+     "currency": "JPY",
+     "profit_loss_attributable_to_owners": "12",
+     "preference_dividend_adjustment": "10",
+     "participating_security_allocation": "0",
+     "other_numerator_adjustment": "-2",
+     "earnings_scale": "1000000",
+     "weighted_average_ordinary_shares": "5",
+     "share_scale": "1000000",
+     "numerator_policy": "All ordinary-holder adjustments included.",
+     "denominator_policy": "Restated weighted-average shares.",
+     "numerator_is_attribution_complete": true,
+     "denominator_is_restatement_complete": true,
+     "is_final": true,
+     "decimal_places": 0,
+     "rounding_mode": "half_even"
+    }
+   ],
+   "expected": {
+    "earnings_available_to_ordinary_shareholders": "0",
+    "weighted_average_ordinary_shares_base": "5000000",
+    "basic_eps": "0",
+    "direction": "break_even",
+    "rounding_adjusted": false,
+    "status": "final"
+   }
+  }
+ ]
+}

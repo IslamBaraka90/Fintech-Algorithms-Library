@@ -1,0 +1,931 @@
+{
+ "cases": [
+  {
+   "name": "mixed-information-days::multistart",
+   "source": "datasets/canonical-output.json",
+   "args": [
+    [
+     {
+      "id": "D001",
+      "day": 1,
+      "buys": 12,
+      "sells": 29
+     },
+     {
+      "id": "D002",
+      "day": 2,
+      "buys": 14,
+      "sells": 12
+     },
+     {
+      "id": "D003",
+      "day": 3,
+      "buys": 16,
+      "sells": 13
+     },
+     {
+      "id": "D004",
+      "day": 4,
+      "buys": 34,
+      "sells": 14
+     },
+     {
+      "id": "D005",
+      "day": 5,
+      "buys": 15,
+      "sells": 15
+     },
+     {
+      "id": "D006",
+      "day": 6,
+      "buys": 12,
+      "sells": 11
+     },
+     {
+      "id": "D007",
+      "day": 7,
+      "buys": 34,
+      "sells": 12
+     },
+     {
+      "id": "D008",
+      "day": 8,
+      "buys": 16,
+      "sells": 13
+     },
+     {
+      "id": "D009",
+      "day": 9,
+      "buys": 13,
+      "sells": 14
+     },
+     {
+      "id": "D010",
+      "day": 10,
+      "buys": 34,
+      "sells": 15
+     },
+     {
+      "id": "D011",
+      "day": 11,
+      "buys": 12,
+      "sells": 11
+     },
+     {
+      "id": "D012",
+      "day": 12,
+      "buys": 14,
+      "sells": 12
+     },
+     {
+      "id": "D013",
+      "day": 13,
+      "buys": 34,
+      "sells": 13
+     },
+     {
+      "id": "D014",
+      "day": 14,
+      "buys": 13,
+      "sells": 14
+     },
+     {
+      "id": "D015",
+      "day": 15,
+      "buys": 15,
+      "sells": 15
+     },
+     {
+      "id": "D016",
+      "day": 16,
+      "buys": 33,
+      "sells": 11
+     },
+     {
+      "id": "D017",
+      "day": 17,
+      "buys": 14,
+      "sells": 12
+     },
+     {
+      "id": "D018",
+      "day": 18,
+      "buys": 16,
+      "sells": 13
+     },
+     {
+      "id": "D019",
+      "day": 19,
+      "buys": 33,
+      "sells": 14
+     },
+     {
+      "id": "D020",
+      "day": 20,
+      "buys": 15,
+      "sells": 15
+     },
+     {
+      "id": "D021",
+      "day": 21,
+      "buys": 12,
+      "sells": 11
+     },
+     {
+      "id": "D022",
+      "day": 22,
+      "buys": 14,
+      "sells": 31
+     },
+     {
+      "id": "D023",
+      "day": 23,
+      "buys": 16,
+      "sells": 13
+     },
+     {
+      "id": "D024",
+      "day": 24,
+      "buys": 13,
+      "sells": 14
+     },
+     {
+      "id": "D025",
+      "day": 25,
+      "buys": 15,
+      "sells": 33
+     },
+     {
+      "id": "D026",
+      "day": 26,
+      "buys": 12,
+      "sells": 11
+     },
+     {
+      "id": "D027",
+      "day": 27,
+      "buys": 14,
+      "sells": 12
+     },
+     {
+      "id": "D028",
+      "day": 28,
+      "buys": 16,
+      "sells": 34
+     },
+     {
+      "id": "D029",
+      "day": 29,
+      "buys": 13,
+      "sells": 14
+     },
+     {
+      "id": "D030",
+      "day": 30,
+      "buys": 15,
+      "sells": 15
+     },
+     {
+      "id": "D031",
+      "day": 31,
+      "buys": 12,
+      "sells": 31
+     },
+     {
+      "id": "D032",
+      "day": 32,
+      "buys": 14,
+      "sells": 12
+     },
+     {
+      "id": "D033",
+      "day": 33,
+      "buys": 16,
+      "sells": 13
+     },
+     {
+      "id": "D034",
+      "day": 34,
+      "buys": 32,
+      "sells": 14
+     },
+     {
+      "id": "D035",
+      "day": 35,
+      "buys": 15,
+      "sells": 15
+     },
+     {
+      "id": "D036",
+      "day": 36,
+      "buys": 12,
+      "sells": 11
+     },
+     {
+      "id": "D037",
+      "day": 37,
+      "buys": 32,
+      "sells": 12
+     },
+     {
+      "id": "D038",
+      "day": 38,
+      "buys": 16,
+      "sells": 13
+     },
+     {
+      "id": "D039",
+      "day": 39,
+      "buys": 13,
+      "sells": 14
+     },
+     {
+      "id": "D040",
+      "day": 40,
+      "buys": 36,
+      "sells": 15
+     },
+     {
+      "id": "D041",
+      "day": 41,
+      "buys": 12,
+      "sells": 11
+     },
+     {
+      "id": "D042",
+      "day": 42,
+      "buys": 14,
+      "sells": 12
+     },
+     {
+      "id": "D043",
+      "day": 43,
+      "buys": 36,
+      "sells": 13
+     },
+     {
+      "id": "D044",
+      "day": 44,
+      "buys": 13,
+      "sells": 14
+     },
+     {
+      "id": "D045",
+      "day": 45,
+      "buys": 15,
+      "sells": 15
+     },
+     {
+      "id": "D046",
+      "day": 46,
+      "buys": 31,
+      "sells": 11
+     },
+     {
+      "id": "D047",
+      "day": 47,
+      "buys": 14,
+      "sells": 12
+     },
+     {
+      "id": "D048",
+      "day": 48,
+      "buys": 16,
+      "sells": 13
+     },
+     {
+      "id": "D049",
+      "day": 49,
+      "buys": 31,
+      "sells": 14
+     },
+     {
+      "id": "D050",
+      "day": 50,
+      "buys": 15,
+      "sells": 15
+     },
+     {
+      "id": "D051",
+      "day": 51,
+      "buys": 12,
+      "sells": 11
+     },
+     {
+      "id": "D052",
+      "day": 52,
+      "buys": 14,
+      "sells": 33
+     },
+     {
+      "id": "D053",
+      "day": 53,
+      "buys": 16,
+      "sells": 13
+     },
+     {
+      "id": "D054",
+      "day": 54,
+      "buys": 13,
+      "sells": 14
+     },
+     {
+      "id": "D055",
+      "day": 55,
+      "buys": 15,
+      "sells": 35
+     },
+     {
+      "id": "D056",
+      "day": 56,
+      "buys": 12,
+      "sells": 11
+     },
+     {
+      "id": "D057",
+      "day": 57,
+      "buys": 14,
+      "sells": 12
+     },
+     {
+      "id": "D058",
+      "day": 58,
+      "buys": 16,
+      "sells": 32
+     },
+     {
+      "id": "D059",
+      "day": 59,
+      "buys": 13,
+      "sells": 14
+     },
+     {
+      "id": "D060",
+      "day": 60,
+      "buys": 15,
+      "sells": 15
+     }
+    ],
+    3,
+    false,
+    120
+   ],
+   "expected": {
+    "model": "ekop-pin",
+    "state": "estimated",
+    "observation_count": 60,
+    "starts": 3,
+    "balanced_noise": false,
+    "alpha": 0.3335769653,
+    "delta": 0.3998646736,
+    "mu": 19.2332579136,
+    "epsilon_buy": 14.0464750051,
+    "epsilon_sell": 13.0377527714,
+    "log_likelihood": -335.6690937078,
+    "pin": 0.1915155787,
+    "trace": [
+     {
+      "id": "D001",
+      "index": 0,
+      "buys": 12,
+      "sells": 29,
+      "imbalance": -17,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D002",
+      "index": 1,
+      "buys": 14,
+      "sells": 12,
+      "imbalance": 2,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D003",
+      "index": 2,
+      "buys": 16,
+      "sells": 13,
+      "imbalance": 3,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D004",
+      "index": 3,
+      "buys": 34,
+      "sells": 14,
+      "imbalance": 20,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D005",
+      "index": 4,
+      "buys": 15,
+      "sells": 15,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D006",
+      "index": 5,
+      "buys": 12,
+      "sells": 11,
+      "imbalance": 1,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D007",
+      "index": 6,
+      "buys": 34,
+      "sells": 12,
+      "imbalance": 22,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D008",
+      "index": 7,
+      "buys": 16,
+      "sells": 13,
+      "imbalance": 3,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D009",
+      "index": 8,
+      "buys": 13,
+      "sells": 14,
+      "imbalance": -1,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D010",
+      "index": 9,
+      "buys": 34,
+      "sells": 15,
+      "imbalance": 19,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D011",
+      "index": 10,
+      "buys": 12,
+      "sells": 11,
+      "imbalance": 1,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D012",
+      "index": 11,
+      "buys": 14,
+      "sells": 12,
+      "imbalance": 2,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D013",
+      "index": 12,
+      "buys": 34,
+      "sells": 13,
+      "imbalance": 21,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D014",
+      "index": 13,
+      "buys": 13,
+      "sells": 14,
+      "imbalance": -1,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D015",
+      "index": 14,
+      "buys": 15,
+      "sells": 15,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D016",
+      "index": 15,
+      "buys": 33,
+      "sells": 11,
+      "imbalance": 22,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D017",
+      "index": 16,
+      "buys": 14,
+      "sells": 12,
+      "imbalance": 2,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D018",
+      "index": 17,
+      "buys": 16,
+      "sells": 13,
+      "imbalance": 3,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D019",
+      "index": 18,
+      "buys": 33,
+      "sells": 14,
+      "imbalance": 19,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D020",
+      "index": 19,
+      "buys": 15,
+      "sells": 15,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D021",
+      "index": 20,
+      "buys": 12,
+      "sells": 11,
+      "imbalance": 1,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D022",
+      "index": 21,
+      "buys": 14,
+      "sells": 31,
+      "imbalance": -17,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D023",
+      "index": 22,
+      "buys": 16,
+      "sells": 13,
+      "imbalance": 3,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D024",
+      "index": 23,
+      "buys": 13,
+      "sells": 14,
+      "imbalance": -1,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D025",
+      "index": 24,
+      "buys": 15,
+      "sells": 33,
+      "imbalance": -18,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D026",
+      "index": 25,
+      "buys": 12,
+      "sells": 11,
+      "imbalance": 1,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D027",
+      "index": 26,
+      "buys": 14,
+      "sells": 12,
+      "imbalance": 2,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D028",
+      "index": 27,
+      "buys": 16,
+      "sells": 34,
+      "imbalance": -18,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D029",
+      "index": 28,
+      "buys": 13,
+      "sells": 14,
+      "imbalance": -1,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D030",
+      "index": 29,
+      "buys": 15,
+      "sells": 15,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D031",
+      "index": 30,
+      "buys": 12,
+      "sells": 31,
+      "imbalance": -19,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D032",
+      "index": 31,
+      "buys": 14,
+      "sells": 12,
+      "imbalance": 2,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D033",
+      "index": 32,
+      "buys": 16,
+      "sells": 13,
+      "imbalance": 3,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D034",
+      "index": 33,
+      "buys": 32,
+      "sells": 14,
+      "imbalance": 18,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D035",
+      "index": 34,
+      "buys": 15,
+      "sells": 15,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D036",
+      "index": 35,
+      "buys": 12,
+      "sells": 11,
+      "imbalance": 1,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D037",
+      "index": 36,
+      "buys": 32,
+      "sells": 12,
+      "imbalance": 20,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D038",
+      "index": 37,
+      "buys": 16,
+      "sells": 13,
+      "imbalance": 3,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D039",
+      "index": 38,
+      "buys": 13,
+      "sells": 14,
+      "imbalance": -1,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D040",
+      "index": 39,
+      "buys": 36,
+      "sells": 15,
+      "imbalance": 21,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D041",
+      "index": 40,
+      "buys": 12,
+      "sells": 11,
+      "imbalance": 1,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D042",
+      "index": 41,
+      "buys": 14,
+      "sells": 12,
+      "imbalance": 2,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D043",
+      "index": 42,
+      "buys": 36,
+      "sells": 13,
+      "imbalance": 23,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D044",
+      "index": 43,
+      "buys": 13,
+      "sells": 14,
+      "imbalance": -1,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D045",
+      "index": 44,
+      "buys": 15,
+      "sells": 15,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D046",
+      "index": 45,
+      "buys": 31,
+      "sells": 11,
+      "imbalance": 20,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D047",
+      "index": 46,
+      "buys": 14,
+      "sells": 12,
+      "imbalance": 2,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D048",
+      "index": 47,
+      "buys": 16,
+      "sells": 13,
+      "imbalance": 3,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D049",
+      "index": 48,
+      "buys": 31,
+      "sells": 14,
+      "imbalance": 17,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D050",
+      "index": 49,
+      "buys": 15,
+      "sells": 15,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D051",
+      "index": 50,
+      "buys": 12,
+      "sells": 11,
+      "imbalance": 1,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D052",
+      "index": 51,
+      "buys": 14,
+      "sells": 33,
+      "imbalance": -19,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D053",
+      "index": 52,
+      "buys": 16,
+      "sells": 13,
+      "imbalance": 3,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D054",
+      "index": 53,
+      "buys": 13,
+      "sells": 14,
+      "imbalance": -1,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D055",
+      "index": 54,
+      "buys": 15,
+      "sells": 35,
+      "imbalance": -20,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D056",
+      "index": 55,
+      "buys": 12,
+      "sells": 11,
+      "imbalance": 1,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D057",
+      "index": 56,
+      "buys": 14,
+      "sells": 12,
+      "imbalance": 2,
+      "side": "buy-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D058",
+      "index": 57,
+      "buys": 16,
+      "sells": 32,
+      "imbalance": -16,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D059",
+      "index": 58,
+      "buys": 13,
+      "sells": 14,
+      "imbalance": -1,
+      "side": "sell-heavy",
+      "reason": "daily-count-input"
+     },
+     {
+      "id": "D060",
+      "index": 59,
+      "buys": 15,
+      "sells": 15,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "daily-count-input"
+     }
+    ]
+   }
+  }
+ ]
+}

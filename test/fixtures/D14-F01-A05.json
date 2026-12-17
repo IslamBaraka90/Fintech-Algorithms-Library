@@ -1,0 +1,339 @@
+{
+ "cases": [
+  {
+   "name": "canonical",
+   "source": "tests/fixtures/a05-core-fixtures.json",
+   "args": [
+    [
+     "DISPERSED",
+     "STABLE"
+    ],
+    [
+     [
+      0.2,
+      0.03
+     ],
+     [
+      0.1,
+      0.03
+     ],
+     [
+      0.05,
+      0.03
+     ],
+     [
+      -0.03,
+      0.03
+     ]
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    0.055
+   ],
+   "expected": {
+    "meanReturns": [
+     0.08,
+     0.03
+    ],
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "expectedReturn": 0.055,
+    "mad": 0.035
+   }
+  },
+  {
+   "name": "slackTarget",
+   "source": "tests/fixtures/a05-core-fixtures.json",
+   "args": [
+    [
+     "DISPERSED",
+     "STABLE"
+    ],
+    [
+     [
+      0.2,
+      0.03
+     ],
+     [
+      0.1,
+      0.03
+     ],
+     [
+      0.05,
+      0.03
+     ],
+     [
+      -0.03,
+      0.03
+     ]
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    0.02
+   ],
+   "expected": {
+    "weights": [
+     0,
+     1
+    ],
+    "mad": 0
+   }
+  },
+  {
+   "name": "scale-1",
+   "source": "tests/fixtures/scale-regressions.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      0.2,
+      0.03
+     ],
+     [
+      0.1,
+      0.03
+     ],
+     [
+      0.05,
+      0.03
+     ],
+     [
+      -0.03,
+      0.03
+     ]
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    0.055
+   ],
+   "expected": {
+    "status": "optimal",
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "mad": 0.035
+   }
+  },
+  {
+   "name": "scale-1e-15",
+   "source": "tests/fixtures/scale-regressions.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      2.0000000000000002e-16,
+      3e-17
+     ],
+     [
+      1.0000000000000001e-16,
+      3e-17
+     ],
+     [
+      5.0000000000000005e-17,
+      3e-17
+     ],
+     [
+      -3e-17,
+      3e-17
+     ]
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    5.5000000000000006e-17
+   ],
+   "expected": {
+    "status": "optimal",
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "mad": 3.500000000000001e-17
+   }
+  },
+  {
+   "name": "scale-1e-12",
+   "source": "tests/fixtures/scale-regressions.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      2e-13,
+      3e-14
+     ],
+     [
+      1e-13,
+      3e-14
+     ],
+     [
+      5e-14,
+      3e-14
+     ],
+     [
+      -3e-14,
+      3e-14
+     ]
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    5.5e-14
+   ],
+   "expected": {
+    "status": "optimal",
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "mad": 3.5e-14
+   }
+  },
+  {
+   "name": "scale-1e-08",
+   "source": "tests/fixtures/scale-regressions.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      2e-9,
+      3e-10
+     ],
+     [
+      1e-9,
+      3e-10
+     ],
+     [
+      5e-10,
+      3e-10
+     ],
+     [
+      -3e-10,
+      3e-10
+     ]
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    5.500000000000001e-10
+   ],
+   "expected": {
+    "status": "optimal",
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "mad": 3.5000000000000003e-10
+   }
+  },
+  {
+   "name": "scale-100000000.0",
+   "source": "tests/fixtures/scale-regressions.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      20000000,
+      3000000
+     ],
+     [
+      10000000,
+      3000000
+     ],
+     [
+      5000000,
+      3000000
+     ],
+     [
+      -3000000,
+      3000000
+     ]
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    5500000
+   ],
+   "expected": {
+    "status": "optimal",
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "mad": 3500000.0000000005
+   }
+  },
+  {
+   "name": "duplicate-asset-tie",
+   "source": "tests/fixtures/scale-regressions.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      0.1,
+      0.1
+     ],
+     [
+      -0.1,
+      -0.1
+     ]
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    0
+   ],
+   "expected": {
+    "status": "optimal",
+    "solutionClass": "non_unique",
+    "expectedReturn": 0,
+    "mad": 0.1
+   }
+  }
+ ]
+}

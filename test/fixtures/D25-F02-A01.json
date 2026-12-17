@@ -1,0 +1,1717 @@
+{
+ "cases": [
+  {
+   "name": "price-doubles/no-fees",
+   "source": "datasets/canonical-output.json",
+   "args": [
+    {
+     "initial_pool_value": 10000,
+     "price_ratio": 2
+    },
+    {
+     "fee_return_fraction": 0
+    }
+   ],
+   "expected": {
+    "initial_pool_value": 10000,
+    "price_ratio": 2,
+    "hold_value": 15000,
+    "pool_value_excluding_fees": 14142.135623731,
+    "impermanent_loss_fraction": -0.0571909584,
+    "impermanent_loss_amount": -857.864376269,
+    "fee_income": 0,
+    "net_pool_value": 14142.135623731,
+    "net_vs_hold_fraction": -0.0571909584,
+    "trace": [
+     {
+      "price_ratio": 0.2,
+      "impermanent_loss": -0.2546440075,
+      "hold_value": 6000,
+      "pool_value": 4472.1359549996,
+      "net_pool_value": 4472.1359549996
+     },
+     {
+      "price_ratio": 0.2027004653,
+      "impermanent_loss": -0.2513136942,
+      "hold_value": 6013.5023266882,
+      "pool_value": 4502.2268416601,
+      "net_pool_value": 4502.2268416601
+     },
+     {
+      "price_ratio": 0.2054373932,
+      "impermanent_loss": -0.2479874573,
+      "hold_value": 6027.1869662025,
+      "pool_value": 4532.5201956582,
+      "net_pool_value": 4532.5201956582
+     },
+     {
+      "price_ratio": 0.208211276,
+      "impermanent_loss": -0.2446656525,
+      "hold_value": 6041.05638019,
+      "pool_value": 4563.0173793007,
+      "net_pool_value": 4563.0173793007
+     },
+     {
+      "price_ratio": 0.2110226127,
+      "impermanent_loss": -0.2413486394,
+      "hold_value": 6055.1130635362,
+      "pool_value": 4593.719764061,
+      "net_pool_value": 4593.719764061
+     },
+     {
+      "price_ratio": 0.213871909,
+      "impermanent_loss": -0.2380367819,
+      "hold_value": 6069.3595448131,
+      "pool_value": 4624.6287306402,
+      "net_pool_value": 4624.6287306402
+     },
+     {
+      "price_ratio": 0.2167596773,
+      "impermanent_loss": -0.2347304475,
+      "hold_value": 6083.7983867344,
+      "pool_value": 4655.7456690295,
+      "net_pool_value": 4655.7456690295
+     },
+     {
+      "price_ratio": 0.2196864373,
+      "impermanent_loss": -0.2314300077,
+      "hold_value": 6098.4321866162,
+      "pool_value": 4687.0719785731,
+      "net_pool_value": 4687.0719785731
+     },
+     {
+      "price_ratio": 0.2226527154,
+      "impermanent_loss": -0.228135838,
+      "hold_value": 6113.2635768448,
+      "pool_value": 4718.6090680301,
+      "net_pool_value": 4718.6090680301
+     },
+     {
+      "price_ratio": 0.2256590451,
+      "impermanent_loss": -0.2248483174,
+      "hold_value": 6128.2952253495,
+      "pool_value": 4750.358355639,
+      "net_pool_value": 4750.358355639
+     },
+     {
+      "price_ratio": 0.2287059672,
+      "impermanent_loss": -0.2215678288,
+      "hold_value": 6143.5298360829,
+      "pool_value": 4782.3212691807,
+      "net_pool_value": 4782.3212691807
+     },
+     {
+      "price_ratio": 0.2317940299,
+      "impermanent_loss": -0.2182947588,
+      "hold_value": 6158.9701495075,
+      "pool_value": 4814.4992460431,
+      "net_pool_value": 4814.4992460431
+     },
+     {
+      "price_ratio": 0.2349237886,
+      "impermanent_loss": -0.2150294977,
+      "hold_value": 6174.618943088,
+      "pool_value": 4846.8937332853,
+      "net_pool_value": 4846.8937332853
+     },
+     {
+      "price_ratio": 0.2380958064,
+      "impermanent_loss": -0.2117724392,
+      "hold_value": 6190.4790317918,
+      "pool_value": 4879.5061877034,
+      "net_pool_value": 4879.5061877034
+     },
+     {
+      "price_ratio": 0.2413106537,
+      "impermanent_loss": -0.2085239805,
+      "hold_value": 6206.5532685945,
+      "pool_value": 4912.3380758953,
+      "net_pool_value": 4912.3380758953
+     },
+     {
+      "price_ratio": 0.244568909,
+      "impermanent_loss": -0.2052845224,
+      "hold_value": 6222.8445449939,
+      "pool_value": 4945.390874327,
+      "net_pool_value": 4945.390874327
+     },
+     {
+      "price_ratio": 0.2478711583,
+      "impermanent_loss": -0.2020544691,
+      "hold_value": 6239.3557915293,
+      "pool_value": 4978.6660693991,
+      "net_pool_value": 4978.6660693991
+     },
+     {
+      "price_ratio": 0.2512179957,
+      "impermanent_loss": -0.1988342279,
+      "hold_value": 6256.0899783095,
+      "pool_value": 5012.1651575132,
+      "net_pool_value": 5012.1651575132
+     },
+     {
+      "price_ratio": 0.2546100231,
+      "impermanent_loss": -0.1956242096,
+      "hold_value": 6273.0501155464,
+      "pool_value": 5045.8896451397,
+      "net_pool_value": 5045.8896451397
+     },
+     {
+      "price_ratio": 0.2580478508,
+      "impermanent_loss": -0.1924248278,
+      "hold_value": 6290.239254097,
+      "pool_value": 5079.8410488853,
+      "net_pool_value": 5079.8410488853
+     },
+     {
+      "price_ratio": 0.2615320972,
+      "impermanent_loss": -0.1892364995,
+      "hold_value": 6307.6604860118,
+      "pool_value": 5114.0208955612,
+      "net_pool_value": 5114.0208955612
+     },
+     {
+      "price_ratio": 0.265063389,
+      "impermanent_loss": -0.1860596446,
+      "hold_value": 6325.3169450913,
+      "pool_value": 5148.4307222517,
+      "net_pool_value": 5148.4307222517
+     },
+     {
+      "price_ratio": 0.2686423615,
+      "impermanent_loss": -0.1828946859,
+      "hold_value": 6343.2118074493,
+      "pool_value": 5183.0720763835,
+      "net_pool_value": 5183.0720763835
+     },
+     {
+      "price_ratio": 0.2722696584,
+      "impermanent_loss": -0.179742049,
+      "hold_value": 6361.348292085,
+      "pool_value": 5217.9465157953,
+      "net_pool_value": 5217.9465157953
+     },
+     {
+      "price_ratio": 0.2759459323,
+      "impermanent_loss": -0.1766021622,
+      "hold_value": 6379.7296614612,
+      "pool_value": 5253.0556088075,
+      "net_pool_value": 5253.0556088075
+     },
+     {
+      "price_ratio": 0.2796718444,
+      "impermanent_loss": -0.1734754566,
+      "hold_value": 6398.3592220917,
+      "pool_value": 5288.4009342933,
+      "net_pool_value": 5288.4009342933
+     },
+     {
+      "price_ratio": 0.283448065,
+      "impermanent_loss": -0.1703623658,
+      "hold_value": 6417.2403251359,
+      "pool_value": 5323.9840817491,
+      "net_pool_value": 5323.9840817491
+     },
+     {
+      "price_ratio": 0.2872752734,
+      "impermanent_loss": -0.1672633255,
+      "hold_value": 6436.3763670016,
+      "pool_value": 5359.8066513665,
+      "net_pool_value": 5359.8066513665
+     },
+     {
+      "price_ratio": 0.291154158,
+      "impermanent_loss": -0.1641787744,
+      "hold_value": 6455.7707899561,
+      "pool_value": 5395.8702541039,
+      "net_pool_value": 5395.8702541039
+     },
+     {
+      "price_ratio": 0.2950854165,
+      "impermanent_loss": -0.1611091527,
+      "hold_value": 6475.4270827453,
+      "pool_value": 5432.176511759,
+      "net_pool_value": 5432.176511759
+     },
+     {
+      "price_ratio": 0.2990697562,
+      "impermanent_loss": -0.1580549034,
+      "hold_value": 6495.3487812212,
+      "pool_value": 5468.7270570421,
+      "net_pool_value": 5468.7270570421
+     },
+     {
+      "price_ratio": 0.3031078938,
+      "impermanent_loss": -0.155016471,
+      "hold_value": 6515.5394689781,
+      "pool_value": 5505.523533649,
+      "net_pool_value": 5505.523533649
+     },
+     {
+      "price_ratio": 0.3072005556,
+      "impermanent_loss": -0.1519943022,
+      "hold_value": 6536.0027779972,
+      "pool_value": 5542.5675963351,
+      "net_pool_value": 5542.5675963351
+     },
+     {
+      "price_ratio": 0.3113484779,
+      "impermanent_loss": -0.1489888454,
+      "hold_value": 6556.7423892997,
+      "pool_value": 5579.8609109901,
+      "net_pool_value": 5579.8609109901
+     },
+     {
+      "price_ratio": 0.3155524067,
+      "impermanent_loss": -0.1460005506,
+      "hold_value": 6577.7620336095,
+      "pool_value": 5617.4051547124,
+      "net_pool_value": 5617.4051547124
+     },
+     {
+      "price_ratio": 0.3198130984,
+      "impermanent_loss": -0.1430298695,
+      "hold_value": 6599.0654920236,
+      "pool_value": 5655.2020158852,
+      "net_pool_value": 5655.2020158852
+     },
+     {
+      "price_ratio": 0.3241313193,
+      "impermanent_loss": -0.140077255,
+      "hold_value": 6620.6565966928,
+      "pool_value": 5693.2531942515,
+      "net_pool_value": 5693.2531942515
+     },
+     {
+      "price_ratio": 0.3285078463,
+      "impermanent_loss": -0.1371431615,
+      "hold_value": 6642.5392315108,
+      "pool_value": 5731.5604009916,
+      "net_pool_value": 5731.5604009916
+     },
+     {
+      "price_ratio": 0.3329434666,
+      "impermanent_loss": -0.1342280444,
+      "hold_value": 6664.7173328129,
+      "pool_value": 5770.1253587992,
+      "net_pool_value": 5770.1253587992
+     },
+     {
+      "price_ratio": 0.337438978,
+      "impermanent_loss": -0.1313323602,
+      "hold_value": 6687.1948900841,
+      "pool_value": 5808.9498019591,
+      "net_pool_value": 5808.9498019591
+     },
+     {
+      "price_ratio": 0.3419951893,
+      "impermanent_loss": -0.1284565663,
+      "hold_value": 6709.9759466767,
+      "pool_value": 5848.0354764257,
+      "net_pool_value": 5848.0354764257
+     },
+     {
+      "price_ratio": 0.3466129201,
+      "impermanent_loss": -0.1256011209,
+      "hold_value": 6733.0646005378,
+      "pool_value": 5887.3841399008,
+      "net_pool_value": 5887.3841399008
+     },
+     {
+      "price_ratio": 0.351293001,
+      "impermanent_loss": -0.1227664825,
+      "hold_value": 6756.465004946,
+      "pool_value": 5926.9975619128,
+      "net_pool_value": 5926.9975619128
+     },
+     {
+      "price_ratio": 0.3560362739,
+      "impermanent_loss": -0.1199531106,
+      "hold_value": 6780.1813692593,
+      "pool_value": 5966.8775238968,
+      "net_pool_value": 5966.8775238968
+     },
+     {
+      "price_ratio": 0.3608435919,
+      "impermanent_loss": -0.1171614644,
+      "hold_value": 6804.2179596713,
+      "pool_value": 6007.0258192741,
+      "net_pool_value": 6007.0258192741
+     },
+     {
+      "price_ratio": 0.36571582,
+      "impermanent_loss": -0.1143920038,
+      "hold_value": 6828.5790999796,
+      "pool_value": 6047.4442535332,
+      "net_pool_value": 6047.4442535332
+     },
+     {
+      "price_ratio": 0.3706538345,
+      "impermanent_loss": -0.1116451884,
+      "hold_value": 6853.2691723628,
+      "pool_value": 6088.1346443106,
+      "net_pool_value": 6088.1346443106
+     },
+     {
+      "price_ratio": 0.3756585236,
+      "impermanent_loss": -0.1089214778,
+      "hold_value": 6878.2926181693,
+      "pool_value": 6129.0988214733,
+      "net_pool_value": 6129.0988214733
+     },
+     {
+      "price_ratio": 0.3807307877,
+      "impermanent_loss": -0.1062213312,
+      "hold_value": 6903.6539387159,
+      "pool_value": 6170.3386272001,
+      "net_pool_value": 6170.3386272001
+     },
+     {
+      "price_ratio": 0.3858715392,
+      "impermanent_loss": -0.1035452074,
+      "hold_value": 6929.3576960978,
+      "pool_value": 6211.8559160653,
+      "net_pool_value": 6211.8559160653
+     },
+     {
+      "price_ratio": 0.3910817028,
+      "impermanent_loss": -0.1008935647,
+      "hold_value": 6955.4085140089,
+      "pool_value": 6253.6525551216,
+      "net_pool_value": 6253.6525551216
+     },
+     {
+      "price_ratio": 0.3963622157,
+      "impermanent_loss": -0.0982668604,
+      "hold_value": 6981.811078574,
+      "pool_value": 6295.7304239843,
+      "net_pool_value": 6295.7304239843
+     },
+     {
+      "price_ratio": 0.4017140278,
+      "impermanent_loss": -0.095665551,
+      "hold_value": 7008.5701391913,
+      "pool_value": 6338.0914149156,
+      "net_pool_value": 6338.0914149156
+     },
+     {
+      "price_ratio": 0.4071381019,
+      "impermanent_loss": -0.093090092,
+      "hold_value": 7035.6905093869,
+      "pool_value": 6380.7374329099,
+      "net_pool_value": 6380.7374329099
+     },
+     {
+      "price_ratio": 0.4126354135,
+      "impermanent_loss": -0.0905409373,
+      "hold_value": 7063.1770676808,
+      "pool_value": 6423.6703957797,
+      "net_pool_value": 6423.6703957797
+     },
+     {
+      "price_ratio": 0.4182069517,
+      "impermanent_loss": -0.0880185397,
+      "hold_value": 7091.0347584643,
+      "pool_value": 6466.892234241,
+      "net_pool_value": 6466.892234241
+     },
+     {
+      "price_ratio": 0.4238537186,
+      "impermanent_loss": -0.0855233502,
+      "hold_value": 7119.2685928895,
+      "pool_value": 6510.404892001,
+      "net_pool_value": 6510.404892001
+     },
+     {
+      "price_ratio": 0.42957673,
+      "impermanent_loss": -0.0830558181,
+      "hold_value": 7147.8836497708,
+      "pool_value": 6554.2103258453,
+      "net_pool_value": 6554.2103258453
+     },
+     {
+      "price_ratio": 0.4353770153,
+      "impermanent_loss": -0.0806163906,
+      "hold_value": 7176.8850764984,
+      "pool_value": 6598.3105057255,
+      "net_pool_value": 6598.3105057255
+     },
+     {
+      "price_ratio": 0.441255618,
+      "impermanent_loss": -0.078205513,
+      "hold_value": 7206.278089964,
+      "pool_value": 6642.7074148483,
+      "net_pool_value": 6642.7074148483
+     },
+     {
+      "price_ratio": 0.4472135955,
+      "impermanent_loss": -0.0758236282,
+      "hold_value": 7236.0679774998,
+      "pool_value": 6687.4030497642,
+      "net_pool_value": 6687.4030497642
+     },
+     {
+      "price_ratio": 0.4532520196,
+      "impermanent_loss": -0.0734711764,
+      "hold_value": 7266.2600978291,
+      "pool_value": 6732.3994204579,
+      "net_pool_value": 6732.3994204579
+     },
+     {
+      "price_ratio": 0.4593719764,
+      "impermanent_loss": -0.0711485954,
+      "hold_value": 7296.8598820305,
+      "pool_value": 6777.698550438,
+      "net_pool_value": 6777.698550438
+     },
+     {
+      "price_ratio": 0.4655745669,
+      "impermanent_loss": -0.0688563201,
+      "hold_value": 7327.8728345148,
+      "pool_value": 6823.3024768286,
+      "net_pool_value": 6823.3024768286
+     },
+     {
+      "price_ratio": 0.4718609068,
+      "impermanent_loss": -0.0665947823,
+      "hold_value": 7359.3045340151,
+      "pool_value": 6869.2132504604,
+      "net_pool_value": 6869.2132504604
+     },
+     {
+      "price_ratio": 0.4782321269,
+      "impermanent_loss": -0.0643644107,
+      "hold_value": 7391.1606345904,
+      "pool_value": 6915.4329359634,
+      "net_pool_value": 6915.4329359634
+     },
+     {
+      "price_ratio": 0.4846893733,
+      "impermanent_loss": -0.0621656305,
+      "hold_value": 7423.4468666427,
+      "pool_value": 6961.9636118593,
+      "net_pool_value": 6961.9636118593
+     },
+     {
+      "price_ratio": 0.4912338076,
+      "impermanent_loss": -0.0599988634,
+      "hold_value": 7456.1690379476,
+      "pool_value": 7008.8073706554,
+      "net_pool_value": 7008.8073706554
+     },
+     {
+      "price_ratio": 0.4978666069,
+      "impermanent_loss": -0.0578645273,
+      "hold_value": 7489.3330346995,
+      "pool_value": 7055.9663189382,
+      "net_pool_value": 7055.9663189382
+     },
+     {
+      "price_ratio": 0.5045889645,
+      "impermanent_loss": -0.0557630363,
+      "hold_value": 7522.9448225699,
+      "pool_value": 7103.4425774689,
+      "net_pool_value": 7103.4425774689
+     },
+     {
+      "price_ratio": 0.5114020896,
+      "impermanent_loss": -0.0536948003,
+      "hold_value": 7557.0104477806,
+      "pool_value": 7151.2382812777,
+      "net_pool_value": 7151.2382812777
+     },
+     {
+      "price_ratio": 0.5183072076,
+      "impermanent_loss": -0.0516602248,
+      "hold_value": 7591.5360381918,
+      "pool_value": 7199.355579761,
+      "net_pool_value": 7199.355579761
+     },
+     {
+      "price_ratio": 0.5253055609,
+      "impermanent_loss": -0.0496597111,
+      "hold_value": 7626.5278044038,
+      "pool_value": 7247.796636777,
+      "net_pool_value": 7247.796636777
+     },
+     {
+      "price_ratio": 0.5323984082,
+      "impermanent_loss": -0.0476936557,
+      "hold_value": 7661.9920408746,
+      "pool_value": 7296.5636307437,
+      "net_pool_value": 7296.5636307437
+     },
+     {
+      "price_ratio": 0.5395870254,
+      "impermanent_loss": -0.0457624501,
+      "hold_value": 7697.9351270519,
+      "pool_value": 7345.6587547366,
+      "net_pool_value": 7345.6587547366
+     },
+     {
+      "price_ratio": 0.5468727057,
+      "impermanent_loss": -0.0438664812,
+      "hold_value": 7734.3635285211,
+      "pool_value": 7395.0842165875,
+      "net_pool_value": 7395.0842165875
+     },
+     {
+      "price_ratio": 0.5542567596,
+      "impermanent_loss": -0.0420061302,
+      "hold_value": 7771.2837981675,
+      "pool_value": 7444.8422389834,
+      "net_pool_value": 7444.8422389834
+     },
+     {
+      "price_ratio": 0.5617405155,
+      "impermanent_loss": -0.0401817734,
+      "hold_value": 7808.7025773562,
+      "pool_value": 7494.9350595668,
+      "net_pool_value": 7494.9350595668
+     },
+     {
+      "price_ratio": 0.5693253194,
+      "impermanent_loss": -0.0383937814,
+      "hold_value": 7846.6265971258,
+      "pool_value": 7545.3649310365,
+      "net_pool_value": 7545.3649310365
+     },
+     {
+      "price_ratio": 0.5770125359,
+      "impermanent_loss": -0.0366425189,
+      "hold_value": 7885.0626793996,
+      "pool_value": 7596.1341212482,
+      "net_pool_value": 7596.1341212482
+     },
+     {
+      "price_ratio": 0.5848035476,
+      "impermanent_loss": -0.0349283449,
+      "hold_value": 7924.0177382129,
+      "pool_value": 7647.2449133173,
+      "net_pool_value": 7647.2449133173
+     },
+     {
+      "price_ratio": 0.5926997562,
+      "impermanent_loss": -0.0332516125,
+      "hold_value": 7963.4987809564,
+      "pool_value": 7698.699605721,
+      "net_pool_value": 7698.699605721
+     },
+     {
+      "price_ratio": 0.6007025819,
+      "impermanent_loss": -0.0316126681,
+      "hold_value": 8003.5129096371,
+      "pool_value": 7750.5005124019,
+      "net_pool_value": 7750.5005124019
+     },
+     {
+      "price_ratio": 0.6088134644,
+      "impermanent_loss": -0.0300118522,
+      "hold_value": 8044.0673221553,
+      "pool_value": 7802.649962872,
+      "net_pool_value": 7802.649962872
+     },
+     {
+      "price_ratio": 0.6170338627,
+      "impermanent_loss": -0.0284494984,
+      "hold_value": 8085.1693136,
+      "pool_value": 7855.1503023176,
+      "net_pool_value": 7855.1503023176
+     },
+     {
+      "price_ratio": 0.6253652555,
+      "impermanent_loss": -0.0269259337,
+      "hold_value": 8126.8262775608,
+      "pool_value": 7908.0038917047,
+      "net_pool_value": 7908.0038917047
+     },
+     {
+      "price_ratio": 0.6338091415,
+      "impermanent_loss": -0.0254414784,
+      "hold_value": 8169.0457074578,
+      "pool_value": 7961.2131078847,
+      "net_pool_value": 7961.2131078847
+     },
+     {
+      "price_ratio": 0.6423670396,
+      "impermanent_loss": -0.0239964453,
+      "hold_value": 8211.8351978898,
+      "pool_value": 8014.7803437023,
+      "net_pool_value": 8014.7803437023
+     },
+     {
+      "price_ratio": 0.6510404892,
+      "impermanent_loss": -0.0225911404,
+      "hold_value": 8255.2024460005,
+      "pool_value": 8068.708008102,
+      "net_pool_value": 8068.708008102
+     },
+     {
+      "price_ratio": 0.6598310506,
+      "impermanent_loss": -0.0212258623,
+      "hold_value": 8299.1552528627,
+      "pool_value": 8122.9985262374,
+      "net_pool_value": 8122.9985262374
+     },
+     {
+      "price_ratio": 0.668740305,
+      "impermanent_loss": -0.0199009019,
+      "hold_value": 8343.7015248821,
+      "pool_value": 8177.6543395794,
+      "net_pool_value": 8177.6543395794
+     },
+     {
+      "price_ratio": 0.677769855,
+      "impermanent_loss": -0.0186165425,
+      "hold_value": 8388.849275219,
+      "pool_value": 8232.6779060267,
+      "net_pool_value": 8232.6779060267
+     },
+     {
+      "price_ratio": 0.686921325,
+      "impermanent_loss": -0.0173730598,
+      "hold_value": 8434.6066252302,
+      "pool_value": 8288.0717000159,
+      "net_pool_value": 8288.0717000159
+     },
+     {
+      "price_ratio": 0.6961963612,
+      "impermanent_loss": -0.0161707213,
+      "hold_value": 8480.9818059297,
+      "pool_value": 8343.8382126329,
+      "net_pool_value": 8343.8382126329
+     },
+     {
+      "price_ratio": 0.7055966319,
+      "impermanent_loss": -0.0150097866,
+      "hold_value": 8527.9831594691,
+      "pool_value": 8399.979951725,
+      "net_pool_value": 8399.979951725
+     },
+     {
+      "price_ratio": 0.7151238281,
+      "impermanent_loss": -0.0138905071,
+      "hold_value": 8575.6191406389,
+      "pool_value": 8456.4994420137,
+      "net_pool_value": 8456.4994420137
+     },
+     {
+      "price_ratio": 0.7247796637,
+      "impermanent_loss": -0.0128131257,
+      "hold_value": 8623.8983183885,
+      "pool_value": 8513.3992252078,
+      "net_pool_value": 8513.3992252078
+     },
+     {
+      "price_ratio": 0.7345658755,
+      "impermanent_loss": -0.011777877,
+      "hold_value": 8672.8293773683,
+      "pool_value": 8570.6818601186,
+      "net_pool_value": 8570.6818601186
+     },
+     {
+      "price_ratio": 0.7444842239,
+      "impermanent_loss": -0.0107849868,
+      "hold_value": 8722.4211194917,
+      "pool_value": 8628.349922774,
+      "net_pool_value": 8628.349922774
+     },
+     {
+      "price_ratio": 0.7545364931,
+      "impermanent_loss": -0.0098346725,
+      "hold_value": 8772.6824655182,
+      "pool_value": 8686.4060065349,
+      "net_pool_value": 8686.4060065349
+     },
+     {
+      "price_ratio": 0.7647244913,
+      "impermanent_loss": -0.0089271424,
+      "hold_value": 8823.6224566587,
+      "pool_value": 8744.8527222117,
+      "net_pool_value": 8744.8527222117
+     },
+     {
+      "price_ratio": 0.7750500512,
+      "impermanent_loss": -0.0080625961,
+      "hold_value": 8875.2502562009,
+      "pool_value": 8803.6926981817,
+      "net_pool_value": 8803.6926981817
+     },
+     {
+      "price_ratio": 0.7855150302,
+      "impermanent_loss": -0.0072412239,
+      "hold_value": 8927.5751511588,
+      "pool_value": 8862.9285805075,
+      "net_pool_value": 8862.9285805075
+     },
+     {
+      "price_ratio": 0.7961213108,
+      "impermanent_loss": -0.0064632072,
+      "hold_value": 8980.6065539424,
+      "pool_value": 8922.5630330554,
+      "net_pool_value": 8922.5630330554
+     },
+     {
+      "price_ratio": 0.8068708008,
+      "impermanent_loss": -0.005728718,
+      "hold_value": 9034.354004051,
+      "pool_value": 8982.598737616,
+      "net_pool_value": 8982.598737616
+     },
+     {
+      "price_ratio": 0.817765434,
+      "impermanent_loss": -0.0050379191,
+      "hold_value": 9088.8271697897,
+      "pool_value": 9043.0383940241,
+      "net_pool_value": 9043.0383940241
+     },
+     {
+      "price_ratio": 0.82880717,
+      "impermanent_loss": -0.0043909637,
+      "hold_value": 9144.0358500079,
+      "pool_value": 9103.8847202806,
+      "net_pool_value": 9103.8847202806
+     },
+     {
+      "price_ratio": 0.8399979952,
+      "impermanent_loss": -0.0037879958,
+      "hold_value": 9199.9899758625,
+      "pool_value": 9165.1404526745,
+      "net_pool_value": 9165.1404526745
+     },
+     {
+      "price_ratio": 0.8513399225,
+      "impermanent_loss": -0.0032291495,
+      "hold_value": 9256.6996126039,
+      "pool_value": 9226.8083459059,
+      "net_pool_value": 9226.8083459059
+     },
+     {
+      "price_ratio": 0.8628349923,
+      "impermanent_loss": -0.0027145494,
+      "hold_value": 9314.174961387,
+      "pool_value": 9288.8911732101,
+      "net_pool_value": 9288.8911732101
+     },
+     {
+      "price_ratio": 0.8744852722,
+      "impermanent_loss": -0.0022443105,
+      "hold_value": 9372.4263611058,
+      "pool_value": 9351.391726482,
+      "net_pool_value": 9351.391726482
+     },
+     {
+      "price_ratio": 0.8862928581,
+      "impermanent_loss": -0.0018185378,
+      "hold_value": 9431.4642902537,
+      "pool_value": 9414.3128164022,
+      "net_pool_value": 9414.3128164022
+     },
+     {
+      "price_ratio": 0.8982598738,
+      "impermanent_loss": -0.0014373265,
+      "hold_value": 9491.299368808,
+      "pool_value": 9477.6572725627,
+      "net_pool_value": 9477.6572725627
+     },
+     {
+      "price_ratio": 0.910388472,
+      "impermanent_loss": -0.0011007621,
+      "hold_value": 9551.9423601403,
+      "pool_value": 9541.4279435945,
+      "net_pool_value": 9541.4279435945
+     },
+     {
+      "price_ratio": 0.9226808346,
+      "impermanent_loss": -0.0008089201,
+      "hold_value": 9613.4041729529,
+      "pool_value": 9605.6276972959,
+      "net_pool_value": 9605.6276972959
+     },
+     {
+      "price_ratio": 0.9351391726,
+      "impermanent_loss": -0.0005618658,
+      "hold_value": 9675.695863241,
+      "pool_value": 9670.2594207612,
+      "net_pool_value": 9670.2594207612
+     },
+     {
+      "price_ratio": 0.9477657273,
+      "impermanent_loss": -0.0003596547,
+      "hold_value": 9738.8286362813,
+      "pool_value": 9735.3260205104,
+      "net_pool_value": 9735.3260205104
+     },
+     {
+      "price_ratio": 0.9605627697,
+      "impermanent_loss": -0.0002023323,
+      "hold_value": 9802.813848648,
+      "pool_value": 9800.8304226203,
+      "net_pool_value": 9800.8304226203
+     },
+     {
+      "price_ratio": 0.9735326021,
+      "impermanent_loss": -0.0000899339,
+      "hold_value": 9867.6630102552,
+      "pool_value": 9866.7755728558,
+      "net_pool_value": 9866.7755728558
+     },
+     {
+      "price_ratio": 0.9866775573,
+      "impermanent_loss": -0.0000224847,
+      "hold_value": 9933.3877864279,
+      "pool_value": 9933.1644368025,
+      "net_pool_value": 9933.1644368025
+     },
+     {
+      "price_ratio": 1,
+      "impermanent_loss": 0,
+      "hold_value": 10000,
+      "pool_value": 10000,
+      "net_pool_value": 10000
+     },
+     {
+      "price_ratio": 1.0135023267,
+      "impermanent_loss": -0.0000224847,
+      "hold_value": 10067.5116334412,
+      "pool_value": 10067.2852680762,
+      "net_pool_value": 10067.2852680762
+     },
+     {
+      "price_ratio": 1.0271869662,
+      "impermanent_loss": -0.0000899339,
+      "hold_value": 10135.9348310123,
+      "pool_value": 10135.0232668824,
+      "net_pool_value": 10135.0232668824
+     },
+     {
+      "price_ratio": 1.0410563802,
+      "impermanent_loss": -0.0002023323,
+      "hold_value": 10205.2819009501,
+      "pool_value": 10203.2170426294,
+      "net_pool_value": 10203.2170426294
+     },
+     {
+      "price_ratio": 1.0551130635,
+      "impermanent_loss": -0.0003596547,
+      "hold_value": 10275.5653176811,
+      "pool_value": 10271.8696620247,
+      "net_pool_value": 10271.8696620247
+     },
+     {
+      "price_ratio": 1.0693595448,
+      "impermanent_loss": -0.0005618658,
+      "hold_value": 10346.7977240656,
+      "pool_value": 10340.98421241,
+      "net_pool_value": 10340.98421241
+     },
+     {
+      "price_ratio": 1.0837983867,
+      "impermanent_loss": -0.0008089201,
+      "hold_value": 10418.9919336718,
+      "pool_value": 10410.5638019003,
+      "net_pool_value": 10410.5638019003
+     },
+     {
+      "price_ratio": 1.0984321866,
+      "impermanent_loss": -0.0011007621,
+      "hold_value": 10492.1609330812,
+      "pool_value": 10480.6115595238,
+      "net_pool_value": 10480.6115595238
+     },
+     {
+      "price_ratio": 1.1132635768,
+      "impermanent_loss": -0.0014373265,
+      "hold_value": 10566.317884224,
+      "pool_value": 10551.1306353623,
+      "net_pool_value": 10551.1306353623
+     },
+     {
+      "price_ratio": 1.1282952253,
+      "impermanent_loss": -0.0018185378,
+      "hold_value": 10641.4761267474,
+      "pool_value": 10622.124200693,
+      "net_pool_value": 10622.124200693
+     },
+     {
+      "price_ratio": 1.1435298361,
+      "impermanent_loss": -0.0022443105,
+      "hold_value": 10717.6491804146,
+      "pool_value": 10693.5954481312,
+      "net_pool_value": 10693.5954481312
+     },
+     {
+      "price_ratio": 1.1589701495,
+      "impermanent_loss": -0.0027145494,
+      "hold_value": 10794.8507475373,
+      "pool_value": 10765.5475917738,
+      "net_pool_value": 10765.5475917738
+     },
+     {
+      "price_ratio": 1.1746189431,
+      "impermanent_loss": -0.0032291495,
+      "hold_value": 10873.0947154401,
+      "pool_value": 10837.9838673437,
+      "net_pool_value": 10837.9838673437
+     },
+     {
+      "price_ratio": 1.1904790318,
+      "impermanent_loss": -0.0037879958,
+      "hold_value": 10952.3951589589,
+      "pool_value": 10910.9075323356,
+      "net_pool_value": 10910.9075323356
+     },
+     {
+      "price_ratio": 1.2065532686,
+      "impermanent_loss": -0.0043909637,
+      "hold_value": 11032.7663429727,
+      "pool_value": 10984.3218661624,
+      "net_pool_value": 10984.3218661624
+     },
+     {
+      "price_ratio": 1.222844545,
+      "impermanent_loss": -0.0050379191,
+      "hold_value": 11114.2227249693,
+      "pool_value": 11058.2301703024,
+      "net_pool_value": 11058.2301703024
+     },
+     {
+      "price_ratio": 1.2393557915,
+      "impermanent_loss": -0.005728718,
+      "hold_value": 11196.7789576464,
+      "pool_value": 11132.635768448,
+      "net_pool_value": 11132.635768448
+     },
+     {
+      "price_ratio": 1.2560899783,
+      "impermanent_loss": -0.0064632072,
+      "hold_value": 11280.4498915474,
+      "pool_value": 11207.5420066555,
+      "net_pool_value": 11207.5420066555
+     },
+     {
+      "price_ratio": 1.2730501155,
+      "impermanent_loss": -0.0072412239,
+      "hold_value": 11365.2505777321,
+      "pool_value": 11282.9522534948,
+      "net_pool_value": 11282.9522534948
+     },
+     {
+      "price_ratio": 1.2902392541,
+      "impermanent_loss": -0.0080625961,
+      "hold_value": 11451.1962704851,
+      "pool_value": 11358.8699002015,
+      "net_pool_value": 11358.8699002015
+     },
+     {
+      "price_ratio": 1.307660486,
+      "impermanent_loss": -0.0089271424,
+      "hold_value": 11538.3024300592,
+      "pool_value": 11435.2983608292,
+      "net_pool_value": 11435.2983608292
+     },
+     {
+      "price_ratio": 1.3253169451,
+      "impermanent_loss": -0.0098346725,
+      "hold_value": 11626.5847254563,
+      "pool_value": 11512.2410724031,
+      "net_pool_value": 11512.2410724031
+     },
+     {
+      "price_ratio": 1.3432118074,
+      "impermanent_loss": -0.0107849868,
+      "hold_value": 11716.0590372467,
+      "pool_value": 11589.7014950746,
+      "net_pool_value": 11589.7014950746
+     },
+     {
+      "price_ratio": 1.3613482921,
+      "impermanent_loss": -0.011777877,
+      "hold_value": 11806.7414604251,
+      "pool_value": 11667.6831122765,
+      "net_pool_value": 11667.6831122765
+     },
+     {
+      "price_ratio": 1.3797296615,
+      "impermanent_loss": -0.0128131257,
+      "hold_value": 11898.6483073061,
+      "pool_value": 11746.1894308802,
+      "net_pool_value": 11746.1894308802
+     },
+     {
+      "price_ratio": 1.3983592221,
+      "impermanent_loss": -0.0138905071,
+      "hold_value": 11991.7961104586,
+      "pool_value": 11825.2239813532,
+      "net_pool_value": 11825.2239813532
+     },
+     {
+      "price_ratio": 1.4172403251,
+      "impermanent_loss": -0.0150097866,
+      "hold_value": 12086.2016256795,
+      "pool_value": 11904.7903179178,
+      "net_pool_value": 11904.7903179178
+     },
+     {
+      "price_ratio": 1.436376367,
+      "impermanent_loss": -0.0161707213,
+      "hold_value": 12181.8818350081,
+      "pool_value": 11984.892018711,
+      "net_pool_value": 11984.892018711
+     },
+     {
+      "price_ratio": 1.45577079,
+      "impermanent_loss": -0.0173730598,
+      "hold_value": 12278.8539497807,
+      "pool_value": 12065.5326859453,
+      "net_pool_value": 12065.5326859453
+     },
+     {
+      "price_ratio": 1.4754270827,
+      "impermanent_loss": -0.0186165425,
+      "hold_value": 12377.1354137266,
+      "pool_value": 12146.7159460709,
+      "net_pool_value": 12146.7159460709
+     },
+     {
+      "price_ratio": 1.4953487812,
+      "impermanent_loss": -0.0199009019,
+      "hold_value": 12476.7439061061,
+      "pool_value": 12228.4454499385,
+      "net_pool_value": 12228.4454499385
+     },
+     {
+      "price_ratio": 1.515539469,
+      "impermanent_loss": -0.0212258623,
+      "hold_value": 12577.6973448906,
+      "pool_value": 12310.7248729639,
+      "net_pool_value": 12310.7248729639
+     },
+     {
+      "price_ratio": 1.536002778,
+      "impermanent_loss": -0.0225911404,
+      "hold_value": 12680.0138899859,
+      "pool_value": 12393.5579152929,
+      "net_pool_value": 12393.5579152929
+     },
+     {
+      "price_ratio": 1.5567423893,
+      "impermanent_loss": -0.0239964453,
+      "hold_value": 12783.7119464987,
+      "pool_value": 12476.9483019677,
+      "net_pool_value": 12476.9483019677
+     },
+     {
+      "price_ratio": 1.5777620336,
+      "impermanent_loss": -0.0254414784,
+      "hold_value": 12888.8101680474,
+      "pool_value": 12560.8997830947,
+      "net_pool_value": 12560.8997830947
+     },
+     {
+      "price_ratio": 1.599065492,
+      "impermanent_loss": -0.0269259337,
+      "hold_value": 12995.3274601179,
+      "pool_value": 12645.4161340131,
+      "net_pool_value": 12645.4161340131
+     },
+     {
+      "price_ratio": 1.6206565967,
+      "impermanent_loss": -0.0284494984,
+      "hold_value": 13103.2829834638,
+      "pool_value": 12730.5011554642,
+      "net_pool_value": 12730.5011554642
+     },
+     {
+      "price_ratio": 1.6425392315,
+      "impermanent_loss": -0.0300118522,
+      "hold_value": 13212.6961575538,
+      "pool_value": 12816.1586737632,
+      "net_pool_value": 12816.1586737632
+     },
+     {
+      "price_ratio": 1.6647173328,
+      "impermanent_loss": -0.0316126681,
+      "hold_value": 13323.5866640643,
+      "pool_value": 12902.3925409703,
+      "net_pool_value": 12902.3925409703
+     },
+     {
+      "price_ratio": 1.6871948901,
+      "impermanent_loss": -0.0332516125,
+      "hold_value": 13435.9744504203,
+      "pool_value": 12989.2066350646,
+      "net_pool_value": 12989.2066350646
+     },
+     {
+      "price_ratio": 1.7099759467,
+      "impermanent_loss": -0.0349283449,
+      "hold_value": 13549.8797333835,
+      "pool_value": 13076.6048601183,
+      "net_pool_value": 13076.6048601183
+     },
+     {
+      "price_ratio": 1.7330646005,
+      "impermanent_loss": -0.0366425189,
+      "hold_value": 13665.3230026888,
+      "pool_value": 13164.5911464722,
+      "net_pool_value": 13164.5911464722
+     },
+     {
+      "price_ratio": 1.7564650049,
+      "impermanent_loss": -0.0383937814,
+      "hold_value": 13782.3250247301,
+      "pool_value": 13253.1694509126,
+      "net_pool_value": 13253.1694509126
+     },
+     {
+      "price_ratio": 1.7801813693,
+      "impermanent_loss": -0.0401817734,
+      "hold_value": 13900.9068462963,
+      "pool_value": 13342.3437568489,
+      "net_pool_value": 13342.3437568489
+     },
+     {
+      "price_ratio": 1.8042179597,
+      "impermanent_loss": -0.0420061302,
+      "hold_value": 14021.0897983566,
+      "pool_value": 13432.1180744934,
+      "net_pool_value": 13432.1180744934
+     },
+     {
+      "price_ratio": 1.8285791,
+      "impermanent_loss": -0.0438664812,
+      "hold_value": 14142.8954998979,
+      "pool_value": 13522.4964410407,
+      "net_pool_value": 13522.4964410407
+     },
+     {
+      "price_ratio": 1.8532691724,
+      "impermanent_loss": -0.0457624501,
+      "hold_value": 14266.3458618139,
+      "pool_value": 13613.4829208501,
+      "net_pool_value": 13613.4829208501
+     },
+     {
+      "price_ratio": 1.8782926182,
+      "impermanent_loss": -0.0476936557,
+      "hold_value": 14391.4630908463,
+      "pool_value": 13705.0816056281,
+      "net_pool_value": 13705.0816056281
+     },
+     {
+      "price_ratio": 1.9036539387,
+      "impermanent_loss": -0.0496597111,
+      "hold_value": 14518.2696935794,
+      "pool_value": 13797.2966146121,
+      "net_pool_value": 13797.2966146121
+     },
+     {
+      "price_ratio": 1.9293576961,
+      "impermanent_loss": -0.0516602248,
+      "hold_value": 14646.7884804888,
+      "pool_value": 13890.1320947562,
+      "net_pool_value": 13890.1320947562
+     },
+     {
+      "price_ratio": 1.955408514,
+      "impermanent_loss": -0.0536948003,
+      "hold_value": 14777.0425700447,
+      "pool_value": 13983.5922209171,
+      "net_pool_value": 13983.5922209171
+     },
+     {
+      "price_ratio": 1.9818110786,
+      "impermanent_loss": -0.0557630363,
+      "hold_value": 14909.0553928702,
+      "pool_value": 14077.6811960424,
+      "net_pool_value": 14077.6811960424
+     },
+     {
+      "price_ratio": 2.0085701392,
+      "impermanent_loss": -0.0578645273,
+      "hold_value": 15042.8506959566,
+      "pool_value": 14172.403251359,
+      "net_pool_value": 14172.403251359
+     },
+     {
+      "price_ratio": 2.0356905094,
+      "impermanent_loss": -0.0599988634,
+      "hold_value": 15178.4525469346,
+      "pool_value": 14267.7626465641,
+      "net_pool_value": 14267.7626465641
+     },
+     {
+      "price_ratio": 2.0631770677,
+      "impermanent_loss": -0.0621656305,
+      "hold_value": 15315.885338404,
+      "pool_value": 14363.7636700163,
+      "net_pool_value": 14363.7636700163
+     },
+     {
+      "price_ratio": 2.0910347585,
+      "impermanent_loss": -0.0643644107,
+      "hold_value": 15455.1737923215,
+      "pool_value": 14460.4106389283,
+      "net_pool_value": 14460.4106389283
+     },
+     {
+      "price_ratio": 2.1192685929,
+      "impermanent_loss": -0.0665947823,
+      "hold_value": 15596.3429644477,
+      "pool_value": 14557.7078995614,
+      "net_pool_value": 14557.7078995614
+     },
+     {
+      "price_ratio": 2.1478836498,
+      "impermanent_loss": -0.0688563201,
+      "hold_value": 15739.4182488542,
+      "pool_value": 14655.6598274211,
+      "net_pool_value": 14655.6598274211
+     },
+     {
+      "price_ratio": 2.1768850765,
+      "impermanent_loss": -0.0711485954,
+      "hold_value": 15884.4253824919,
+      "pool_value": 14754.2708274532,
+      "net_pool_value": 14754.2708274532
+     },
+     {
+      "price_ratio": 2.20627809,
+      "impermanent_loss": -0.0734711764,
+      "hold_value": 16031.39044982,
+      "pool_value": 14853.5453342426,
+      "net_pool_value": 14853.5453342426
+     },
+     {
+      "price_ratio": 2.2360679775,
+      "impermanent_loss": -0.0758236282,
+      "hold_value": 16180.3398874989,
+      "pool_value": 14953.4878122122,
+      "net_pool_value": 14953.4878122122
+     },
+     {
+      "price_ratio": 2.2662600978,
+      "impermanent_loss": -0.078205513,
+      "hold_value": 16331.3004891455,
+      "pool_value": 15054.1027558241,
+      "net_pool_value": 15054.1027558241
+     },
+     {
+      "price_ratio": 2.296859882,
+      "impermanent_loss": -0.0806163906,
+      "hold_value": 16484.2994101525,
+      "pool_value": 15155.3946897812,
+      "net_pool_value": 15155.3946897812
+     },
+     {
+      "price_ratio": 2.3278728345,
+      "impermanent_loss": -0.0830558181,
+      "hold_value": 16639.3641725739,
+      "pool_value": 15257.3681692315,
+      "net_pool_value": 15257.3681692315
+     },
+     {
+      "price_ratio": 2.359304534,
+      "impermanent_loss": -0.0855233502,
+      "hold_value": 16796.5226700753,
+      "pool_value": 15360.0277799718,
+      "net_pool_value": 15360.0277799718
+     },
+     {
+      "price_ratio": 2.3911606346,
+      "impermanent_loss": -0.0880185397,
+      "hold_value": 16955.8031729518,
+      "pool_value": 15463.3781386551,
+      "net_pool_value": 15463.3781386551
+     },
+     {
+      "price_ratio": 2.4234468666,
+      "impermanent_loss": -0.0905409373,
+      "hold_value": 17117.2343332133,
+      "pool_value": 15567.4238929974,
+      "net_pool_value": 15567.4238929974
+     },
+     {
+      "price_ratio": 2.4561690379,
+      "impermanent_loss": -0.093090092,
+      "hold_value": 17280.8451897382,
+      "pool_value": 15672.1697219869,
+      "net_pool_value": 15672.1697219869
+     },
+     {
+      "price_ratio": 2.4893330347,
+      "impermanent_loss": -0.095665551,
+      "hold_value": 17446.6651734977,
+      "pool_value": 15777.6203360949,
+      "net_pool_value": 15777.6203360949
+     },
+     {
+      "price_ratio": 2.5229448226,
+      "impermanent_loss": -0.0982668604,
+      "hold_value": 17614.7241128494,
+      "pool_value": 15883.7804774867,
+      "net_pool_value": 15883.7804774867
+     },
+     {
+      "price_ratio": 2.5570104478,
+      "impermanent_loss": -0.1008935647,
+      "hold_value": 17785.052238903,
+      "pool_value": 15990.6549202358,
+      "net_pool_value": 15990.6549202358
+     },
+     {
+      "price_ratio": 2.5915360382,
+      "impermanent_loss": -0.1035452074,
+      "hold_value": 17957.6801909588,
+      "pool_value": 16098.2484705379,
+      "net_pool_value": 16098.2484705379
+     },
+     {
+      "price_ratio": 2.6265278044,
+      "impermanent_loss": -0.1062213312,
+      "hold_value": 18132.6390220188,
+      "pool_value": 16206.5659669276,
+      "net_pool_value": 16206.5659669276
+     },
+     {
+      "price_ratio": 2.6619920409,
+      "impermanent_loss": -0.1089214778,
+      "hold_value": 18309.9602043728,
+      "pool_value": 16315.6122804955,
+      "net_pool_value": 16315.6122804955
+     },
+     {
+      "price_ratio": 2.6979351271,
+      "impermanent_loss": -0.1116451884,
+      "hold_value": 18489.6756352597,
+      "pool_value": 16425.3923151075,
+      "net_pool_value": 16425.3923151075
+     },
+     {
+      "price_ratio": 2.7343635285,
+      "impermanent_loss": -0.1143920038,
+      "hold_value": 18671.8176426053,
+      "pool_value": 16535.9110076254,
+      "net_pool_value": 16535.9110076254
+     },
+     {
+      "price_ratio": 2.7712837982,
+      "impermanent_loss": -0.1171614644,
+      "hold_value": 18856.4189908377,
+      "pool_value": 16647.1733281285,
+      "net_pool_value": 16647.1733281285
+     },
+     {
+      "price_ratio": 2.8087025774,
+      "impermanent_loss": -0.1199531106,
+      "hold_value": 19043.5128867811,
+      "pool_value": 16759.1842801379,
+      "net_pool_value": 16759.1842801379
+     },
+     {
+      "price_ratio": 2.8466265971,
+      "impermanent_loss": -0.1227664825,
+      "hold_value": 19233.1329856288,
+      "pool_value": 16871.9489008406,
+      "net_pool_value": 16871.9489008406
+     },
+     {
+      "price_ratio": 2.8850626794,
+      "impermanent_loss": -0.1256011209,
+      "hold_value": 19425.3133969979,
+      "pool_value": 16985.4722613167,
+      "net_pool_value": 16985.4722613167
+     },
+     {
+      "price_ratio": 2.9240177382,
+      "impermanent_loss": -0.1284565663,
+      "hold_value": 19620.0886910643,
+      "pool_value": 17099.759466767,
+      "net_pool_value": 17099.759466767
+     },
+     {
+      "price_ratio": 2.963498781,
+      "impermanent_loss": -0.1313323602,
+      "hold_value": 19817.4939047821,
+      "pool_value": 17214.8156567429,
+      "net_pool_value": 17214.8156567429
+     },
+     {
+      "price_ratio": 3.0035129096,
+      "impermanent_loss": -0.1342280444,
+      "hold_value": 20017.5645481854,
+      "pool_value": 17330.6460053775,
+      "net_pool_value": 17330.6460053775
+     },
+     {
+      "price_ratio": 3.0440673222,
+      "impermanent_loss": -0.1371431615,
+      "hold_value": 20220.3366107766,
+      "pool_value": 17447.255721618,
+      "net_pool_value": 17447.255721618
+     },
+     {
+      "price_ratio": 3.0851693136,
+      "impermanent_loss": -0.140077255,
+      "hold_value": 20425.8465680002,
+      "pool_value": 17564.6500494603,
+      "net_pool_value": 17564.6500494603
+     },
+     {
+      "price_ratio": 3.1268262776,
+      "impermanent_loss": -0.1430298695,
+      "hold_value": 20634.131387804,
+      "pool_value": 17682.8342681845,
+      "net_pool_value": 17682.8342681845
+     },
+     {
+      "price_ratio": 3.1690457075,
+      "impermanent_loss": -0.1460005506,
+      "hold_value": 20845.2285372889,
+      "pool_value": 17801.8136925926,
+      "net_pool_value": 17801.8136925926
+     },
+     {
+      "price_ratio": 3.2118351979,
+      "impermanent_loss": -0.1489888454,
+      "hold_value": 21059.1759894491,
+      "pool_value": 17921.5936732474,
+      "net_pool_value": 17921.5936732474
+     },
+     {
+      "price_ratio": 3.255202446,
+      "impermanent_loss": -0.1519943022,
+      "hold_value": 21276.0122300025,
+      "pool_value": 18042.1795967131,
+      "net_pool_value": 18042.1795967131
+     },
+     {
+      "price_ratio": 3.2991552529,
+      "impermanent_loss": -0.155016471,
+      "hold_value": 21495.7762643137,
+      "pool_value": 18163.5768857974,
+      "net_pool_value": 18163.5768857974
+     },
+     {
+      "price_ratio": 3.3437015249,
+      "impermanent_loss": -0.1580549034,
+      "hold_value": 21718.5076244106,
+      "pool_value": 18285.7909997957,
+      "net_pool_value": 18285.7909997957
+     },
+     {
+      "price_ratio": 3.3888492752,
+      "impermanent_loss": -0.1611091527,
+      "hold_value": 21944.2463760951,
+      "pool_value": 18408.8274347364,
+      "net_pool_value": 18408.8274347364
+     },
+     {
+      "price_ratio": 3.4346066252,
+      "impermanent_loss": -0.1641787744,
+      "hold_value": 22173.0331261511,
+      "pool_value": 18532.6917236278,
+      "net_pool_value": 18532.6917236278
+     },
+     {
+      "price_ratio": 3.4809818059,
+      "impermanent_loss": -0.1672633255,
+      "hold_value": 22404.9090296483,
+      "pool_value": 18657.3894367075,
+      "net_pool_value": 18657.3894367075
+     },
+     {
+      "price_ratio": 3.5279831595,
+      "impermanent_loss": -0.1703623658,
+      "hold_value": 22639.9157973456,
+      "pool_value": 18782.9261816926,
+      "net_pool_value": 18782.9261816926
+     },
+     {
+      "price_ratio": 3.5756191406,
+      "impermanent_loss": -0.1734754566,
+      "hold_value": 22878.0957031943,
+      "pool_value": 18909.3076040316,
+      "net_pool_value": 18909.3076040316
+     },
+     {
+      "price_ratio": 3.6238983184,
+      "impermanent_loss": -0.1766021622,
+      "hold_value": 23119.4915919424,
+      "pool_value": 19036.5393871588,
+      "net_pool_value": 19036.5393871588
+     },
+     {
+      "price_ratio": 3.6728293774,
+      "impermanent_loss": -0.179742049,
+      "hold_value": 23364.1468868415,
+      "pool_value": 19164.6272527495,
+      "net_pool_value": 19164.6272527495
+     },
+     {
+      "price_ratio": 3.7224211195,
+      "impermanent_loss": -0.1828946859,
+      "hold_value": 23612.1055974584,
+      "pool_value": 19293.5769609777,
+      "net_pool_value": 19293.5769609777
+     },
+     {
+      "price_ratio": 3.7726824655,
+      "impermanent_loss": -0.1860596446,
+      "hold_value": 23863.4123275912,
+      "pool_value": 19423.3943107744,
+      "net_pool_value": 19423.3943107744
+     },
+     {
+      "price_ratio": 3.8236224567,
+      "impermanent_loss": -0.1892364995,
+      "hold_value": 24118.1122832933,
+      "pool_value": 19554.0851400894,
+      "net_pool_value": 19554.0851400894
+     },
+     {
+      "price_ratio": 3.8752502562,
+      "impermanent_loss": -0.1924248278,
+      "hold_value": 24376.2512810046,
+      "pool_value": 19685.6553261529,
+      "net_pool_value": 19685.6553261529
+     },
+     {
+      "price_ratio": 3.9275751512,
+      "impermanent_loss": -0.1956242096,
+      "hold_value": 24637.8757557941,
+      "pool_value": 19818.1107857405,
+      "net_pool_value": 19818.1107857405
+     },
+     {
+      "price_ratio": 3.9806065539,
+      "impermanent_loss": -0.1988342279,
+      "hold_value": 24903.0327697118,
+      "pool_value": 19951.4574754386,
+      "net_pool_value": 19951.4574754386
+     },
+     {
+      "price_ratio": 4.0343540041,
+      "impermanent_loss": -0.2020544691,
+      "hold_value": 25171.7700202551,
+      "pool_value": 20085.7013919132,
+      "net_pool_value": 20085.7013919132
+     },
+     {
+      "price_ratio": 4.0888271698,
+      "impermanent_loss": -0.2052845224,
+      "hold_value": 25444.1358489486,
+      "pool_value": 20220.8485721784,
+      "net_pool_value": 20220.8485721784
+     },
+     {
+      "price_ratio": 4.14403585,
+      "impermanent_loss": -0.2085239805,
+      "hold_value": 25720.1792500397,
+      "pool_value": 20356.9050938691,
+      "net_pool_value": 20356.9050938691
+     },
+     {
+      "price_ratio": 4.1999899759,
+      "impermanent_loss": -0.2117724392,
+      "hold_value": 25999.9498793126,
+      "pool_value": 20493.8770755133,
+      "net_pool_value": 20493.8770755133
+     },
+     {
+      "price_ratio": 4.2566996126,
+      "impermanent_loss": -0.2150294977,
+      "hold_value": 26283.4980630196,
+      "pool_value": 20631.7706768079,
+      "net_pool_value": 20631.7706768079
+     },
+     {
+      "price_ratio": 4.3141749614,
+      "impermanent_loss": -0.2182947588,
+      "hold_value": 26570.8748069349,
+      "pool_value": 20770.5920988955,
+      "net_pool_value": 20770.5920988955
+     },
+     {
+      "price_ratio": 4.3724263611,
+      "impermanent_loss": -0.2215678288,
+      "hold_value": 26862.1318055292,
+      "pool_value": 20910.347584643,
+      "net_pool_value": 20910.347584643
+     },
+     {
+      "price_ratio": 4.4314642903,
+      "impermanent_loss": -0.2248483174,
+      "hold_value": 27157.3214512687,
+      "pool_value": 21051.0434189228,
+      "net_pool_value": 21051.0434189228
+     },
+     {
+      "price_ratio": 4.4912993688,
+      "impermanent_loss": -0.228135838,
+      "hold_value": 27456.49684404,
+      "pool_value": 21192.6859288954,
+      "net_pool_value": 21192.6859288954
+     },
+     {
+      "price_ratio": 4.5519423601,
+      "impermanent_loss": -0.2314300077,
+      "hold_value": 27759.7118007015,
+      "pool_value": 21335.2814842934,
+      "net_pool_value": 21335.2814842934
+     },
+     {
+      "price_ratio": 4.613404173,
+      "impermanent_loss": -0.2347304475,
+      "hold_value": 28067.0208647647,
+      "pool_value": 21478.8364977085,
+      "net_pool_value": 21478.8364977085
+     },
+     {
+      "price_ratio": 4.6756958632,
+      "impermanent_loss": -0.2380367819,
+      "hold_value": 28378.4793162051,
+      "pool_value": 21623.3574248797,
+      "net_pool_value": 21623.3574248797
+     },
+     {
+      "price_ratio": 4.7388286363,
+      "impermanent_loss": -0.2413486394,
+      "hold_value": 28694.1431814067,
+      "pool_value": 21768.8507649837,
+      "net_pool_value": 21768.8507649837
+     },
+     {
+      "price_ratio": 4.8028138486,
+      "impermanent_loss": -0.2446656525,
+      "hold_value": 29014.0692432398,
+      "pool_value": 21915.323060927,
+      "net_pool_value": 21915.323060927
+     },
+     {
+      "price_ratio": 4.8676630103,
+      "impermanent_loss": -0.2479874573,
+      "hold_value": 29338.315051276,
+      "pool_value": 22062.78089964,
+      "net_pool_value": 22062.78089964
+     },
+     {
+      "price_ratio": 4.9333877864,
+      "impermanent_loss": -0.2513136942,
+      "hold_value": 29666.9389321395,
+      "pool_value": 22211.2309123738,
+      "net_pool_value": 22211.2309123738
+     },
+     {
+      "price_ratio": 5,
+      "impermanent_loss": -0.2546440075,
+      "hold_value": 30000,
+      "pool_value": 22360.6797749979,
+      "net_pool_value": 22360.6797749979
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "cases": [
+  {
+   "name": "corrections, cancels and replays",
+   "source": "datasets/shared_fixture.json",
+   "args": [
+    [
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E2",
+      "trade_id": "T1",
+      "action": "CORRECT",
+      "ref_event_id": "E1",
+      "receive_ts": "2026-07-20T13:30:00.003Z",
+      "sequence": 2,
+      "price": 101,
+      "size": 12
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E1",
+      "trade_id": "T1",
+      "action": "NEW",
+      "receive_ts": "2026-07-20T13:30:00.004Z",
+      "sequence": 1,
+      "price": 100,
+      "size": 10
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E1",
+      "trade_id": "T1",
+      "action": "NEW",
+      "receive_ts": "2026-07-20T13:30:00.004Z",
+      "sequence": 1,
+      "price": 100,
+      "size": 10
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E3",
+      "trade_id": "T1",
+      "action": "CANCEL",
+      "ref_event_id": "E2",
+      "receive_ts": "2026-07-20T13:30:00.005Z",
+      "sequence": 3
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E4",
+      "trade_id": "T1",
+      "action": "CORRECT",
+      "ref_event_id": "E2",
+      "receive_ts": "2026-07-20T13:30:00.006Z",
+      "sequence": 4,
+      "price": 102,
+      "size": 15
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E5",
+      "trade_id": "T1",
+      "action": "NEW",
+      "receive_ts": "2026-07-20T13:30:00.007Z",
+      "sequence": 5,
+      "price": 100,
+      "size": 10
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E6",
+      "trade_id": "T2",
+      "action": "NEW",
+      "receive_ts": "2026-07-20T13:30:00.008Z",
+      "sequence": 6,
+      "price": 50,
+      "size": 5
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E6",
+      "trade_id": "T2",
+      "action": "NEW",
+      "receive_ts": "2026-07-20T13:30:00.008Z",
+      "sequence": 6,
+      "price": 51,
+      "size": 5
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E7",
+      "trade_id": "T3",
+      "action": "NEW",
+      "receive_ts": "2026-07-20T13:30:00.009Z",
+      "sequence": 7,
+      "price": 75,
+      "size": 20
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E8",
+      "trade_id": "T3",
+      "action": "ERROR",
+      "ref_event_id": "E7",
+      "receive_ts": "2026-07-20T13:30:00.010Z",
+      "sequence": 8
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E9",
+      "trade_id": "T4",
+      "action": "NEW",
+      "receive_ts": "2026-07-20T13:30:00.011Z",
+      "sequence": 9,
+      "price": 60,
+      "size": 8
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E10",
+      "trade_id": "T4",
+      "action": "CORRECT",
+      "ref_event_id": "MISSING",
+      "receive_ts": "2026-07-20T13:30:00.012Z",
+      "sequence": 10,
+      "price": 61,
+      "size": 9
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "ABC",
+      "event_id": "E11",
+      "trade_id": "T4",
+      "action": "CORRECT",
+      "ref_event_id": "E9",
+      "receive_ts": "2026-07-20T13:30:00.013Z",
+      "sequence": 11,
+      "price": 61,
+      "size": 9
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E12",
+      "trade_id": "T5",
+      "action": "NEW",
+      "receive_ts": "2026-07-20T13:30:00.014Z",
+      "sequence": 12,
+      "price": 80,
+      "size": 30
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E13",
+      "trade_id": "T5",
+      "action": "CORRECT",
+      "ref_event_id": "E12",
+      "receive_ts": "2026-07-20T13:30:00.015Z",
+      "sequence": 13,
+      "price": 80.5,
+      "size": 32
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E14",
+      "trade_id": "T5",
+      "action": "CORRECT",
+      "ref_event_id": "E12",
+      "receive_ts": "2026-07-20T13:30:00.016Z",
+      "sequence": 14,
+      "price": 81,
+      "size": 35
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-21",
+      "instrument_id": "XYZ",
+      "event_id": "E1",
+      "trade_id": "T1",
+      "action": "NEW",
+      "receive_ts": "2026-07-21T13:30:00.001Z",
+      "sequence": 1,
+      "price": 103,
+      "size": 11
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-21",
+      "instrument_id": "XYZ",
+      "event_id": "E2",
+      "trade_id": "T1",
+      "action": "ERROR",
+      "ref_event_id": "E1",
+      "receive_ts": "2026-07-21T13:30:00.002Z",
+      "sequence": 2
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E15",
+      "trade_id": "T6",
+      "action": "NEW",
+      "receive_ts": "2026-07-20T13:30:00.017Z",
+      "sequence": 15,
+      "price": 90,
+      "size": 6
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E16",
+      "trade_id": "T7",
+      "action": "NEW",
+      "receive_ts": "2026-07-20T13:30:00.018Z",
+      "sequence": 15,
+      "price": 91,
+      "size": 7
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E17",
+      "trade_id": "T8",
+      "action": "NEW",
+      "receive_ts": "2026-07-20T13:30:00.019Z",
+      "sequence": 16,
+      "price": 92,
+      "size": 0
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E18",
+      "trade_id": "T4",
+      "action": "CANCEL",
+      "ref_event_id": "E9",
+      "receive_ts": "2026-07-20T13:30:00.020Z",
+      "sequence": 17
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E19",
+      "trade_id": "T4",
+      "action": "CANCEL",
+      "ref_event_id": "E18",
+      "receive_ts": "2026-07-20T13:30:00.021Z",
+      "sequence": 18
+     },
+     {
+      "source_id": "SIP-X",
+      "session_id": "2026-07-20",
+      "instrument_id": "XYZ",
+      "event_id": "E20",
+      "trade_id": "T8",
+      "action": "CANCEL",
+      "ref_event_id": "E19",
+      "receive_ts": "2026-07-20T13:30:00.022Z",
+      "sequence": 19
+     }
+    ]
+   ],
+   "expected": {
+    "active": [
+     {
+      "trade_key": "SIP-X|2026-07-20|XYZ|T5",
+      "price": 80.5,
+      "size": 32,
+      "chain": [
+       "E12",
+       "E13"
+      ]
+     }
+    ],
+    "audit": [
+     {
+      "decision": "APPLY_CORRECTION"
+     },
+     {
+      "decision": "APPLY_NEW"
+     },
+     {
+      "decision": "DROP_REPLAY"
+     },
+     {
+      "decision": "APPLY_CANCEL"
+     },
+     {
+      "decision": "REJECT_TERMINAL"
+     },
+     {
+      "decision": "DROP_DUPLICATE_KEY"
+     },
+     {
+      "decision": "CONFLICT_EVENT_ID"
+     },
+     {
+      "decision": "CONFLICT_EVENT_ID"
+     },
+     {
+      "decision": "APPLY_NEW"
+     },
+     {
+      "decision": "APPLY_ERROR"
+     },
+     {
+      "decision": "APPLY_NEW"
+     },
+     {
+      "decision": "PENDING_REFERENCE"
+     },
+     {
+      "decision": "REJECT_CROSS_KEY_REFERENCE"
+     },
+     {
+      "decision": "APPLY_NEW"
+     },
+     {
+      "decision": "APPLY_CORRECTION"
+     },
+     {
+      "decision": "REJECT_STALE_REFERENCE"
+     },
+     {
+      "decision": "APPLY_NEW"
+     },
+     {
+      "decision": "APPLY_ERROR"
+     },
+     {
+      "decision": "CONFLICT_SEQUENCE"
+     },
+     {
+      "decision": "CONFLICT_SEQUENCE"
+     },
+     {
+      "decision": "REJECT_INVALID"
+     },
+     {
+      "decision": "APPLY_CANCEL"
+     },
+     {
+      "decision": "REJECT_TERMINAL"
+     },
+     {
+      "decision": "REJECT_CROSS_KEY_REFERENCE"
+     }
+    ],
+    "tombstones": [
+     {
+      "status": "CANCELED"
+     },
+     {
+      "status": "ERRORED"
+     },
+     {
+      "status": "CANCELED"
+     },
+     {
+      "status": "ERRORED"
+     }
+    ]
+   }
+  }
+ ]
+}

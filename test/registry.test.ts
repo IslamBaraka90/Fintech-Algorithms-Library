@@ -23,8 +23,10 @@ const testManifest = JSON.parse(readFileSync(join(HERE, "_manifest.json"), "utf8
   topics: Array<{ id: string; entryParams: string[] }>;
 };
 const docsPayload = JSON.parse(readFileSync(join(REPO, "docs.json"), "utf8")) as {
+  counts: {verified: number};
   topics: Array<{
     id: string;
+    verification: {tier: string; via: string | null};
     api: null | {
       params: Array<{ name: string; type: string }>;
       returns: null | { description?: string };
@@ -34,6 +36,18 @@ const docsPayload = JSON.parse(readFileSync(join(REPO, "docs.json"), "utf8")) as
 };
 
 describe("registry", () => {
+  test("reference coverage matches the registry, manifest and documentation", () => {
+    const ids = topics.map(t => t.id).sort();
+    assert.deepEqual(topics.filter(t => !t.hasFixture).map(t => t.id), []);
+    assert.deepEqual(testManifest.topics.map(t => t.id).sort(), ids);
+    assert.deepEqual(docsPayload.topics.map(t => t.id).sort(), ids);
+    assert.equal(docsPayload.counts.verified, ids.length);
+    for (const {id, verification} of docsPayload.topics) {
+      assert.equal(verification.tier, "verified", id);
+      assert.ok(verification.via, id);
+    }
+  });
+
   test("is non-empty and internally consistent", () => {
     assert.ok(topics.length > 0, "registry is empty");
     const ids = new Set(topics.map((t) => t.id));

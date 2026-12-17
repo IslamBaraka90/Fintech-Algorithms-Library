@@ -1,0 +1,6238 @@
+{
+ "cases": [
+  {
+   "name": "steady-volume/gross-lp-365",
+   "source": "datasets/canonical-output.json",
+   "args": [
+    {
+     "rows": [
+      {
+       "timestamp": "2026-01-01T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-02T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514657,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-03T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574164,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-04T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-05T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-06T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574164,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-07T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514657,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-08T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-09T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485343,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-10T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425836,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-11T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299997,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-12T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299997,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-13T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425836,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-14T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853434,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-15T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-16T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514656,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-17T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574164,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-18T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-19T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-20T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574164,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-21T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514657,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-22T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-23T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853443,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-24T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425836,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-25T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299997,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-26T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299997,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-27T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642584,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-28T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485343,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-29T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.9999999995,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-30T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146566,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-01-31T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357416,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-01T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-02T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-03T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357417,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-04T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514656,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-05T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.0000000005,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-06T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853434,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-07T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425836,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-08T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299997,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-09T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299997,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-10T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425834,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-11T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485343,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-12T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.9999999995,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-13T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146566,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-14T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574145,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-15T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-16T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-17T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357417,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-18T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514657,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-19T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.0000000005,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-20T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853434,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-21T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642584,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-22T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999967,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-23T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299997,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-24T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425834,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-25T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853424,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-26T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.9999999995,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-27T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146566,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-02-28T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357416,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-01T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-02T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-03T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357417,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-04T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514657,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-05T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.0000000005,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-06T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853434,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-07T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642584,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-08T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999972,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-09T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299997,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-10T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425843,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-11T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853424,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-12T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.9999999995,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-13T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514656,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-14T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357416,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-15T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000023,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-16T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-17T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357418,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-18T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514658,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-19T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999999,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-20T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853434,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-21T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642583,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-22T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999972,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-23T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999965,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-24T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425831,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-25T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853443,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-26T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999999,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-27T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514658,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-28T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357416,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-29T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000023,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-30T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000037,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-03-31T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357416,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-01T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514658,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-02T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.000000003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-03T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485344,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-04T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425855,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-05T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999972,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-06T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999972,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-07T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425831,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-08T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853406,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-09T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999999,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-10T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514658,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-11T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357416,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-12T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-13T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-14T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357418,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-15T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146543,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-16T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999999,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-17T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485344,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-18T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425855,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-19T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999972,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-20T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999965,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-21T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642583,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-22T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485344,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-23T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999999,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-24T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146543,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-25T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357416,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-26T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-27T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-28T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357416,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-29T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514658,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-04-30T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.0000000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-01T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853476,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-02T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425831,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-03T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999972,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-04T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999965,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-05T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642583,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-06T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.94348534,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-07T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999999,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-08T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514658,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-09T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357416,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-10T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000023,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-11T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-12T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357416,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-13T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146585,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-14T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.9999999995,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-15T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853443,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-16T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425857,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-17T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999965,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-18T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999972,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-19T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642583,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-20T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.94348534,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-21T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.9999999986,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-22T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514654,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-23T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357416,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-24T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-25T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-26T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574187,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-27T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146618,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-28T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.9999999995,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-29T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853443,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-30T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642586,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-05-31T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999984,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-01T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999972,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-02T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425827,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-03T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.94348534,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-04T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.0000000023,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-05T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514657,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-06T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357416,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-07T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000023,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-08T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-09T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574164,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-10T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146585,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-11T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.0000000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-12T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485348,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-13T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642588,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-14T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999972,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-15T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299996,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-16T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642585,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-17T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853434,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-18T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999998,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-19T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514654,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-20T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357418,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-21T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-22T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-23T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574187,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-24T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514662,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-25T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.000000008,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-26T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853517,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-27T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425808,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-28T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999965,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-29T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299997,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-06-30T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425827,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-01T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853396,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-02T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.9999999944,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-03T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514657,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-04T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357415,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-05T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000023,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-06T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700004,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-07T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574164,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-08T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146585,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-09T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999996,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-10T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485341,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-11T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425836,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-12T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999974,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-13T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299996,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-14T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.68464258,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-15T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485336,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-16T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999998,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-17T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146534,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-18T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574173,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-19T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-20T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-21T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357419,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-22T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146552,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-23T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-24T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853448,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-25T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642586,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-26T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999984,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-27T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999953,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-28T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425873,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-29T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853466,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-30T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.000000002,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-07-31T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146566,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-01T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357415,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-02T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000023,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-03T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700004,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-04T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574164,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-05T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514659,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-06T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.0000000037,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-07T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853485,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-08T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425836,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-09T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999974,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-10T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299998,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-11T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425848,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-12T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485343,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-13T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.9999999977,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-14T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146534,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-15T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357412,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-16T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700001,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-17T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-18T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357419,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-19T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146557,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-20T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-21T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853448,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-22T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425862,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-23T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999967,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-24T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299997,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-25T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425822,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-26T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485339,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-27T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999994,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-28T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146497,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-29T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574103,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-30T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000037,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-08-31T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-01T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357417,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-02T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514659,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-03T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.0000000047,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-04T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853485,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-05T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425836,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-06T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999974,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-07T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299996,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-08T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425799,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-09T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485343,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-10T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.9999999977,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-11T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.05651466,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-12T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574173,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-13T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-14T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-15T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357419,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-16T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146627,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-17T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.0000000084,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-18T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485345,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-19T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425864,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-20T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999967,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-21T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299997,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-22T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642582,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-23T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853387,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-24T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.000000001,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-25T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514656,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-26T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574145,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-27T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000023,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-28T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700004,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-29T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357422,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-09-30T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146524,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-01T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.9999999967,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-02T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485342,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-03T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642584,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-04T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999974,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-05T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299996,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-06T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425794,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-07T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853424,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-08T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999997,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-09T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514653,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-10T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357412,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-11T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700003,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-12T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000037,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-13T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574145,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-14T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514656,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-15T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.000000009,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-16T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853457,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-17T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425817,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-18T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999986,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-19T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999967,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-20T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642577,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-21T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853387,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-22T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.000000001,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-23T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514663,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-24T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574145,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-25T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000037,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-26T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700004,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-27T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357417,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-28T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514667,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-29T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.000000005,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-30T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485342,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-10-31T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425892,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-01T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299998,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-02T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299998,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-03T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425792,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-04T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485342,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-05T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.000000005,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-06T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514653,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-07T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357417,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-08T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700001,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-09T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000037,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-10T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357425,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-11T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514663,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-12T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.000000001,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-13T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853387,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-14T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425866,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-15T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999967,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-16T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299995,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-17T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425817,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-18T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853457,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-19T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999993,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-20T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514656,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-21T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.31535741,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-22T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700002,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-23T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700006,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-24T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.315357412,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-25T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.05651466,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-26T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999997,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-27T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853494,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-28T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425843,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-29T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299996,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-11-30T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999958,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-01T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642584,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-02T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485335,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-03T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.9999999967,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-04T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514645,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-05T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574117,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-06T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3516999995,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-07T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000023,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-08T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574197,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-09T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514656,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-10T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.9999999935,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-11T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485346,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-12T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642582,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-13T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999986,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-14T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.6482999967,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-15T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425768,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-16T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853382,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-17T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999985,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-18T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.0565146483,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-19T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574048,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-20T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.3517000033,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-21T00:00:00Z",
+       "duration_days": 1,
+       "volume": 3036210.351700001,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-22T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2930007.3153574173,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-23T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2738636.056514653,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-24T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2500000.0000000056,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-25T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.943485343,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-26T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.6846425894,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-27T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299998,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-28T00:00:00Z",
+       "duration_days": 1,
+       "volume": 1963789.648299994,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-29T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2069992.684642579,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-30T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2261363.9434853415,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      },
+      {
+       "timestamp": "2026-12-31T00:00:00Z",
+       "duration_days": 1,
+       "volume": 2499999.999999989,
+       "fee_rate": 0.003,
+       "lp_share": 0.02,
+       "lp_capital": 1000000
+      }
+     ]
+    },
+    {
+     "annualization_days": 365,
+     "protocol_fee_share": 0,
+     "capital_basis": "time_weighted"
+    }
+   ],
+   "expected": {
+    "elapsed_days": 365,
+    "gross_volume": 912500000,
+    "lp_fee_income": 54750,
+    "time_weighted_average_capital": 1000000,
+    "capital_denominator": 1000000,
+    "capital_basis": "time_weighted",
+    "protocol_fee_share": 0,
+    "simple_fee_apr": 0.05475,
+    "period_fee_return": 0.05475,
+    "annualization_days": 365,
+    "trace": [
+     {
+      "index": 0,
+      "timestamp": "2026-01-01T00:00:00Z",
+      "volume": 2500000,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 150,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 1,
+      "timestamp": "2026-01-02T00:00:00Z",
+      "volume": 2738636.056514657,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 314.3181633909,
+      "running_apr": 0.0573630648
+     },
+     {
+      "index": 2,
+      "timestamp": "2026-01-03T00:00:00Z",
+      "volume": 2930007.3153574164,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 490.1186023123,
+      "running_apr": 0.0596310966
+     },
+     {
+      "index": 3,
+      "timestamp": "2026-01-04T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 672.2912234143,
+      "running_apr": 0.0613465741
+     },
+     {
+      "index": 4,
+      "timestamp": "2026-01-05T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 854.4638445163,
+      "running_apr": 0.0623758606
+     },
+     {
+      "index": 5,
+      "timestamp": "2026-01-06T00:00:00Z",
+      "volume": 2930007.3153574164,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 1030.2642834378,
+      "running_apr": 0.0626744106
+     },
+     {
+      "index": 6,
+      "timestamp": "2026-01-07T00:00:00Z",
+      "volume": 2738636.056514657,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 1194.5824468286,
+      "running_apr": 0.0622889419
+     },
+     {
+      "index": 7,
+      "timestamp": "2026-01-08T00:00:00Z",
+      "volume": 2500000,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 1344.5824468286,
+      "running_apr": 0.0613465741
+     },
+     {
+      "index": 8,
+      "timestamp": "2026-01-09T00:00:00Z",
+      "volume": 2261363.943485343,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 1480.2642834378,
+      "running_apr": 0.0600329404
+     },
+     {
+      "index": 9,
+      "timestamp": "2026-01-10T00:00:00Z",
+      "volume": 2069992.6846425836,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 1604.4638445163,
+      "running_apr": 0.0585629303
+     },
+     {
+      "index": 10,
+      "timestamp": "2026-01-11T00:00:00Z",
+      "volume": 1963789.648299997,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 1722.2912234143,
+      "running_apr": 0.0571487542
+     },
+     {
+      "index": 11,
+      "timestamp": "2026-01-12T00:00:00Z",
+      "volume": 1963789.648299997,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 1840.1186023123,
+      "running_apr": 0.0559702742
+     },
+     {
+      "index": 12,
+      "timestamp": "2026-01-13T00:00:00Z",
+      "volume": 2069992.6846425836,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 1964.3181633909,
+      "running_apr": 0.05515201
+     },
+     {
+      "index": 13,
+      "timestamp": "2026-01-14T00:00:00Z",
+      "volume": 2261363.9434853434,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 2100,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 14,
+      "timestamp": "2026-01-15T00:00:00Z",
+      "volume": 2500000,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 2250,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 15,
+      "timestamp": "2026-01-16T00:00:00Z",
+      "volume": 2738636.056514656,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 2414.3181633909,
+      "running_apr": 0.0550766331
+     },
+     {
+      "index": 16,
+      "timestamp": "2026-01-17T00:00:00Z",
+      "volume": 2930007.3153574164,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 2590.1186023123,
+      "running_apr": 0.05561137
+     },
+     {
+      "index": 17,
+      "timestamp": "2026-01-18T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 2772.2912234143,
+      "running_apr": 0.0562159054
+     },
+     {
+      "index": 18,
+      "timestamp": "2026-01-19T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 2954.4638445163,
+      "running_apr": 0.0567568054
+     },
+     {
+      "index": 19,
+      "timestamp": "2026-01-20T00:00:00Z",
+      "volume": 2930007.3153574164,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 3130.2642834378,
+      "running_apr": 0.0571273232
+     },
+     {
+      "index": 20,
+      "timestamp": "2026-01-21T00:00:00Z",
+      "volume": 2738636.056514657,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 3294.5824468286,
+      "running_apr": 0.0572629806
+     },
+     {
+      "index": 21,
+      "timestamp": "2026-01-22T00:00:00Z",
+      "volume": 2500000,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 3444.5824468286,
+      "running_apr": 0.0571487542
+     },
+     {
+      "index": 22,
+      "timestamp": "2026-01-23T00:00:00Z",
+      "volume": 2261363.9434853443,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 3580.2642834378,
+      "running_apr": 0.0568172375
+     },
+     {
+      "index": 23,
+      "timestamp": "2026-01-24T00:00:00Z",
+      "volume": 2069992.6846425836,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 3704.4638445163,
+      "running_apr": 0.056338721
+     },
+     {
+      "index": 24,
+      "timestamp": "2026-01-25T00:00:00Z",
+      "volume": 1963789.648299997,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 3822.2912234143,
+      "running_apr": 0.0558054519
+     },
+     {
+      "index": 25,
+      "timestamp": "2026-01-26T00:00:00Z",
+      "volume": 1963789.648299997,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 3940.1186023123,
+      "running_apr": 0.0553132035
+     },
+     {
+      "index": 26,
+      "timestamp": "2026-01-27T00:00:00Z",
+      "volume": 2069992.684642584,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 4064.3181633909,
+      "running_apr": 0.0549435604
+     },
+     {
+      "index": 27,
+      "timestamp": "2026-01-28T00:00:00Z",
+      "volume": 2261363.943485343,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 4200,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 28,
+      "timestamp": "2026-01-29T00:00:00Z",
+      "volume": 2499999.9999999995,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 4350,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 29,
+      "timestamp": "2026-01-30T00:00:00Z",
+      "volume": 2738636.0565146566,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 4514.3181633909,
+      "running_apr": 0.0549242043
+     },
+     {
+      "index": 30,
+      "timestamp": "2026-01-31T00:00:00Z",
+      "volume": 2930007.315357416,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 4690.1186023123,
+      "running_apr": 0.0552223642
+     },
+     {
+      "index": 31,
+      "timestamp": "2026-02-01T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 4872.2912234143,
+      "running_apr": 0.0555745718
+     },
+     {
+      "index": 32,
+      "timestamp": "2026-02-02T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 5054.4638445163,
+      "running_apr": 0.0559054334
+     },
+     {
+      "index": 33,
+      "timestamp": "2026-02-03T00:00:00Z",
+      "volume": 2930007.315357417,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 5230.2642834378,
+      "running_apr": 0.0561484254
+     },
+     {
+      "index": 34,
+      "timestamp": "2026-02-04T00:00:00Z",
+      "volume": 2738636.056514656,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 5394.5824468287,
+      "running_apr": 0.0562577884
+     },
+     {
+      "index": 35,
+      "timestamp": "2026-02-05T00:00:00Z",
+      "volume": 2500000.0000000005,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 5544.5824468287,
+      "running_apr": 0.0562159054
+     },
+     {
+      "index": 36,
+      "timestamp": "2026-02-06T00:00:00Z",
+      "volume": 2261363.9434853434,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 5680.2642834378,
+      "running_apr": 0.0560350396
+     },
+     {
+      "index": 37,
+      "timestamp": "2026-02-07T00:00:00Z",
+      "volume": 2069992.6846425836,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 5804.4638445163,
+      "running_apr": 0.0557534027
+     },
+     {
+      "index": 38,
+      "timestamp": "2026-02-08T00:00:00Z",
+      "volume": 1963789.648299997,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 5922.2912234143,
+      "running_apr": 0.0554265717
+     },
+     {
+      "index": 39,
+      "timestamp": "2026-02-09T00:00:00Z",
+      "volume": 1963789.648299997,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 6040.1186023123,
+      "running_apr": 0.0551160822
+     },
+     {
+      "index": 40,
+      "timestamp": "2026-02-10T00:00:00Z",
+      "volume": 2069992.6846425834,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 6164.3181633909,
+      "running_apr": 0.0548774666
+     },
+     {
+      "index": 41,
+      "timestamp": "2026-02-11T00:00:00Z",
+      "volume": 2261363.943485343,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 6300,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 42,
+      "timestamp": "2026-02-12T00:00:00Z",
+      "volume": 2499999.9999999995,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 6450,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 43,
+      "timestamp": "2026-02-13T00:00:00Z",
+      "volume": 2738636.0565146566,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 6614.3181633909,
+      "running_apr": 0.0548687757
+     },
+     {
+      "index": 44,
+      "timestamp": "2026-02-14T00:00:00Z",
+      "volume": 2930007.3153574145,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 6790.1186023123,
+      "running_apr": 0.0550754064
+     },
+     {
+      "index": 45,
+      "timestamp": "2026-02-15T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 6972.2912234143,
+      "running_apr": 0.0553236151
+     },
+     {
+      "index": 46,
+      "timestamp": "2026-02-16T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 7154.4638445163,
+      "running_apr": 0.0555612618
+     },
+     {
+      "index": 47,
+      "timestamp": "2026-02-17T00:00:00Z",
+      "volume": 2930007.315357417,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 7330.2642834378,
+      "running_apr": 0.0557405513
+     },
+     {
+      "index": 48,
+      "timestamp": "2026-02-18T00:00:00Z",
+      "volume": 2738636.056514657,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 7494.5824468287,
+      "running_apr": 0.0558269917
+     },
+     {
+      "index": 49,
+      "timestamp": "2026-02-19T00:00:00Z",
+      "volume": 2500000.0000000005,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 7644.5824468287,
+      "running_apr": 0.0558054519
+     },
+     {
+      "index": 50,
+      "timestamp": "2026-02-20T00:00:00Z",
+      "volume": 2261363.9434853434,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 7780.2642834378,
+      "running_apr": 0.0556822836
+     },
+     {
+      "index": 51,
+      "timestamp": "2026-02-21T00:00:00Z",
+      "volume": 2069992.684642584,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 7904.4638445163,
+      "running_apr": 0.0554832558
+     },
+     {
+      "index": 52,
+      "timestamp": "2026-02-22T00:00:00Z",
+      "volume": 1963789.6482999967,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 8022.2912234143,
+      "running_apr": 0.0552478547
+     },
+     {
+      "index": 53,
+      "timestamp": "2026-02-23T00:00:00Z",
+      "volume": 1963789.648299997,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 8140.1186023123,
+      "running_apr": 0.055021172
+     },
+     {
+      "index": 54,
+      "timestamp": "2026-02-24T00:00:00Z",
+      "volume": 2069992.6846425834,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 8264.3181633909,
+      "running_apr": 0.0548450205
+     },
+     {
+      "index": 55,
+      "timestamp": "2026-02-25T00:00:00Z",
+      "volume": 2261363.9434853424,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 8400,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 56,
+      "timestamp": "2026-02-26T00:00:00Z",
+      "volume": 2499999.9999999995,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 8550,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 57,
+      "timestamp": "2026-02-27T00:00:00Z",
+      "volume": 2738636.0565146566,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 8714.3181633909,
+      "running_apr": 0.0548401057
+     },
+     {
+      "index": 58,
+      "timestamp": "2026-02-28T00:00:00Z",
+      "volume": 2930007.315357416,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 8890.1186023123,
+      "running_apr": 0.0549981914
+     },
+     {
+      "index": 59,
+      "timestamp": "2026-03-01T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 9072.2912234143,
+      "running_apr": 0.0551897716
+     },
+     {
+      "index": 60,
+      "timestamp": "2026-03-02T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 9254.4638445163,
+      "running_apr": 0.0553750705
+     },
+     {
+      "index": 61,
+      "timestamp": "2026-03-03T00:00:00Z",
+      "volume": 2930007.315357417,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 9430.2642834378,
+      "running_apr": 0.0555168784
+     },
+     {
+      "index": 62,
+      "timestamp": "2026-03-04T00:00:00Z",
+      "volume": 2738636.056514657,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 9594.5824468286,
+      "running_apr": 0.0555876602
+     },
+     {
+      "index": 63,
+      "timestamp": "2026-03-05T00:00:00Z",
+      "volume": 2500000.0000000005,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 9744.5824468286,
+      "running_apr": 0.0555745718
+     },
+     {
+      "index": 64,
+      "timestamp": "2026-03-06T00:00:00Z",
+      "volume": 2261363.9434853434,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 9880.2642834378,
+      "running_apr": 0.0554814841
+     },
+     {
+      "index": 65,
+      "timestamp": "2026-03-07T00:00:00Z",
+      "volume": 2069992.684642584,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 10004.4638445163,
+      "running_apr": 0.0553277167
+     },
+     {
+      "index": 66,
+      "timestamp": "2026-03-08T00:00:00Z",
+      "volume": 1963789.6482999972,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 10122.2912234143,
+      "running_apr": 0.0551438253
+     },
+     {
+      "index": 67,
+      "timestamp": "2026-03-09T00:00:00Z",
+      "volume": 1963789.648299997,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 10240.1186023123,
+      "running_apr": 0.0549653425
+     },
+     {
+      "index": 68,
+      "timestamp": "2026-03-10T00:00:00Z",
+      "volume": 2069992.6846425843,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 10364.3181633909,
+      "running_apr": 0.054825741
+     },
+     {
+      "index": 69,
+      "timestamp": "2026-03-11T00:00:00Z",
+      "volume": 2261363.9434853424,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 10500,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 70,
+      "timestamp": "2026-03-12T00:00:00Z",
+      "volume": 2499999.9999999995,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 10650,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 71,
+      "timestamp": "2026-03-13T00:00:00Z",
+      "volume": 2738636.056514656,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 10814.3181633909,
+      "running_apr": 0.0548225851
+     },
+     {
+      "index": 72,
+      "timestamp": "2026-03-14T00:00:00Z",
+      "volume": 2930007.315357416,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 10990.1186023123,
+      "running_apr": 0.054950593
+     },
+     {
+      "index": 73,
+      "timestamp": "2026-03-15T00:00:00Z",
+      "volume": 3036210.3517000023,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 11172.2912234143,
+      "running_apr": 0.0551065716
+     },
+     {
+      "index": 74,
+      "timestamp": "2026-03-16T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 11354.4638445163,
+      "running_apr": 0.0552583907
+     },
+     {
+      "index": 75,
+      "timestamp": "2026-03-17T00:00:00Z",
+      "volume": 2930007.315357418,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 11530.2642834378,
+      "running_apr": 0.0553756114
+     },
+     {
+      "index": 76,
+      "timestamp": "2026-03-18T00:00:00Z",
+      "volume": 2738636.056514658,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 11694.5824468286,
+      "running_apr": 0.0554353584
+     },
+     {
+      "index": 77,
+      "timestamp": "2026-03-19T00:00:00Z",
+      "volume": 2499999.999999999,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 11844.5824468286,
+      "running_apr": 0.0554265717
+     },
+     {
+      "index": 78,
+      "timestamp": "2026-03-20T00:00:00Z",
+      "volume": 2261363.9434853434,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 11980.2642834378,
+      "running_apr": 0.055351854
+     },
+     {
+      "index": 79,
+      "timestamp": "2026-03-21T00:00:00Z",
+      "volume": 2069992.684642583,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 12104.4638445163,
+      "running_apr": 0.0552266163
+     },
+     {
+      "index": 80,
+      "timestamp": "2026-03-22T00:00:00Z",
+      "volume": 1963789.6482999972,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 12222.2912234143,
+      "running_apr": 0.0550757567
+     },
+     {
+      "index": 81,
+      "timestamp": "2026-03-23T00:00:00Z",
+      "volume": 1963789.6482999965,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 12340.1186023123,
+      "running_apr": 0.0549285767
+     },
+     {
+      "index": 82,
+      "timestamp": "2026-03-24T00:00:00Z",
+      "volume": 2069992.6846425831,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 12464.3181633909,
+      "running_apr": 0.0548129654
+     },
+     {
+      "index": 83,
+      "timestamp": "2026-03-25T00:00:00Z",
+      "volume": 2261363.9434853443,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 12600,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 84,
+      "timestamp": "2026-03-26T00:00:00Z",
+      "volume": 2499999.999999999,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 12750,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 85,
+      "timestamp": "2026-03-27T00:00:00Z",
+      "volume": 2738636.056514658,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 12914.3181633909,
+      "running_apr": 0.0548107689
+     },
+     {
+      "index": 86,
+      "timestamp": "2026-03-28T00:00:00Z",
+      "volume": 2930007.315357416,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 13090.1186023123,
+      "running_apr": 0.0549183137
+     },
+     {
+      "index": 87,
+      "timestamp": "2026-03-29T00:00:00Z",
+      "volume": 3036210.3517000023,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 13272.2912234143,
+      "running_apr": 0.0550498443
+     },
+     {
+      "index": 88,
+      "timestamp": "2026-03-30T00:00:00Z",
+      "volume": 3036210.3517000037,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 13454.4638445163,
+      "running_apr": 0.0551784191
+     },
+     {
+      "index": 89,
+      "timestamp": "2026-03-31T00:00:00Z",
+      "volume": 2930007.315357416,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 13630.2642834378,
+      "running_apr": 0.055278294
+     },
+     {
+      "index": 90,
+      "timestamp": "2026-04-01T00:00:00Z",
+      "volume": 2738636.056514658,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 13794.5824468286,
+      "running_apr": 0.0553299186
+     },
+     {
+      "index": 91,
+      "timestamp": "2026-04-02T00:00:00Z",
+      "volume": 2500000.000000003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 13944.5824468286,
+      "running_apr": 0.0553236151
+     },
+     {
+      "index": 92,
+      "timestamp": "2026-04-03T00:00:00Z",
+      "volume": 2261363.943485344,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 14080.2642834378,
+      "running_apr": 0.0552612523
+     },
+     {
+      "index": 93,
+      "timestamp": "2026-04-04T00:00:00Z",
+      "volume": 2069992.6846425855,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 14204.4638445163,
+      "running_apr": 0.0551556309
+     },
+     {
+      "index": 94,
+      "timestamp": "2026-04-05T00:00:00Z",
+      "volume": 1963789.6482999972,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 14322.2912234143,
+      "running_apr": 0.0550277505
+     },
+     {
+      "index": 95,
+      "timestamp": "2026-04-06T00:00:00Z",
+      "volume": 1963789.6482999972,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 14440.1186023123,
+      "running_apr": 0.0549025343
+     },
+     {
+      "index": 96,
+      "timestamp": "2026-04-07T00:00:00Z",
+      "volume": 2069992.6846425831,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 14564.3181633909,
+      "running_apr": 0.0548038776
+     },
+     {
+      "index": 97,
+      "timestamp": "2026-04-08T00:00:00Z",
+      "volume": 2261363.9434853406,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 14700,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 98,
+      "timestamp": "2026-04-09T00:00:00Z",
+      "volume": 2499999.999999999,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 14850,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 99,
+      "timestamp": "2026-04-10T00:00:00Z",
+      "volume": 2738636.056514658,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 15014.3181633909,
+      "running_apr": 0.0548022613
+     },
+     {
+      "index": 100,
+      "timestamp": "2026-04-11T00:00:00Z",
+      "volume": 2930007.315357416,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 15190.1186023123,
+      "running_apr": 0.0548949831
+     },
+     {
+      "index": 101,
+      "timestamp": "2026-04-12T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 15372.2912234143,
+      "running_apr": 0.0550086892
+     },
+     {
+      "index": 102,
+      "timestamp": "2026-04-13T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 15554.4638445163,
+      "running_apr": 0.0551201874
+     },
+     {
+      "index": 103,
+      "timestamp": "2026-04-14T00:00:00Z",
+      "volume": 2930007.315357418,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 15730.2642834378,
+      "running_apr": 0.0552071775
+     },
+     {
+      "index": 104,
+      "timestamp": "2026-04-15T00:00:00Z",
+      "volume": 2738636.0565146543,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 15894.5824468286,
+      "running_apr": 0.0552525961
+     },
+     {
+      "index": 105,
+      "timestamp": "2026-04-16T00:00:00Z",
+      "volume": 2499999.999999999,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 16044.5824468286,
+      "running_apr": 0.0552478547
+     },
+     {
+      "index": 106,
+      "timestamp": "2026-04-17T00:00:00Z",
+      "volume": 2261363.943485344,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 16180.2642834378,
+      "running_apr": 0.0551943595
+     },
+     {
+      "index": 107,
+      "timestamp": "2026-04-18T00:00:00Z",
+      "volume": 2069992.6846425855,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 16304.4638445163,
+      "running_apr": 0.0551030491
+     },
+     {
+      "index": 108,
+      "timestamp": "2026-04-19T00:00:00Z",
+      "volume": 1963789.6482999972,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 16422.2912234143,
+      "running_apr": 0.0549920761
+     },
+     {
+      "index": 109,
+      "timestamp": "2026-04-20T00:00:00Z",
+      "volume": 1963789.6482999965,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 16540.1186023123,
+      "running_apr": 0.0548831208
+     },
+     {
+      "index": 110,
+      "timestamp": "2026-04-21T00:00:00Z",
+      "volume": 2069992.684642583,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 16664.3181633909,
+      "running_apr": 0.0547970822
+     },
+     {
+      "index": 111,
+      "timestamp": "2026-04-22T00:00:00Z",
+      "volume": 2261363.943485344,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 16800,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 112,
+      "timestamp": "2026-04-23T00:00:00Z",
+      "volume": 2499999.999999999,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 16950,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 113,
+      "timestamp": "2026-04-24T00:00:00Z",
+      "volume": 2738636.0565146543,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 17114.3181633909,
+      "running_apr": 0.0547958432
+     },
+     {
+      "index": 114,
+      "timestamp": "2026-04-25T00:00:00Z",
+      "volume": 2930007.315357416,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 17290.1186023123,
+      "running_apr": 0.054877333
+     },
+     {
+      "index": 115,
+      "timestamp": "2026-04-26T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 17472.2912234143,
+      "running_apr": 0.0549774681
+     },
+     {
+      "index": 116,
+      "timestamp": "2026-04-27T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 17654.4638445163,
+      "running_apr": 0.0550758915
+     },
+     {
+      "index": 117,
+      "timestamp": "2026-04-28T00:00:00Z",
+      "volume": 2930007.315357416,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 17830.2642834378,
+      "running_apr": 0.0551529361
+     },
+     {
+      "index": 118,
+      "timestamp": "2026-04-29T00:00:00Z",
+      "volume": 2738636.056514658,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 17994.5824468286,
+      "running_apr": 0.0551934672
+     },
+     {
+      "index": 119,
+      "timestamp": "2026-04-30T00:00:00Z",
+      "volume": 2500000.0000000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 18144.5824468286,
+      "running_apr": 0.0551897716
+     },
+     {
+      "index": 120,
+      "timestamp": "2026-05-01T00:00:00Z",
+      "volume": 2261363.9434853476,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 18280.2642834378,
+      "running_apr": 0.055142946
+     },
+     {
+      "index": 121,
+      "timestamp": "2026-05-02T00:00:00Z",
+      "volume": 2069992.6846425831,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 18404.4638445163,
+      "running_apr": 0.0550625353
+     },
+     {
+      "index": 122,
+      "timestamp": "2026-05-03T00:00:00Z",
+      "volume": 1963789.6482999972,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 18522.2912234143,
+      "running_apr": 0.0549645227
+     },
+     {
+      "index": 123,
+      "timestamp": "2026-05-04T00:00:00Z",
+      "volume": 1963789.6482999965,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 18640.1186023123,
+      "running_apr": 0.054868091
+     },
+     {
+      "index": 124,
+      "timestamp": "2026-05-05T00:00:00Z",
+      "volume": 2069992.684642583,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 18764.3181633909,
+      "running_apr": 0.054791809
+     },
+     {
+      "index": 125,
+      "timestamp": "2026-05-06T00:00:00Z",
+      "volume": 2261363.94348534,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 18900,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 126,
+      "timestamp": "2026-05-07T00:00:00Z",
+      "volume": 2499999.999999999,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 19050,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 127,
+      "timestamp": "2026-05-08T00:00:00Z",
+      "volume": 2738636.056514658,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 19214.3181633909,
+      "running_apr": 0.0547908291
+     },
+     {
+      "index": 128,
+      "timestamp": "2026-05-09T00:00:00Z",
+      "volume": 2930007.315357416,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 19390.1186023123,
+      "running_apr": 0.0548635139
+     },
+     {
+      "index": 129,
+      "timestamp": "2026-05-10T00:00:00Z",
+      "volume": 3036210.3517000023,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 19572.2912234143,
+      "running_apr": 0.0549529715
+     },
+     {
+      "index": 130,
+      "timestamp": "2026-05-11T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 19754.4638445163,
+      "running_apr": 0.0550410634
+     },
+     {
+      "index": 131,
+      "timestamp": "2026-05-12T00:00:00Z",
+      "volume": 2930007.315357416,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 19930.2642834378,
+      "running_apr": 0.0551102005
+     },
+     {
+      "index": 132,
+      "timestamp": "2026-05-13T00:00:00Z",
+      "volume": 2738636.0565146585,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 20094.5824468286,
+      "running_apr": 0.0551467864
+     },
+     {
+      "index": 133,
+      "timestamp": "2026-05-14T00:00:00Z",
+      "volume": 2499999.9999999995,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 20244.5824468286,
+      "running_apr": 0.0551438253
+     },
+     {
+      "index": 134,
+      "timestamp": "2026-05-15T00:00:00Z",
+      "volume": 2261363.9434853443,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 20380.2642834378,
+      "running_apr": 0.055102196
+     },
+     {
+      "index": 135,
+      "timestamp": "2026-05-16T00:00:00Z",
+      "volume": 2069992.6846425857,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 20504.4638445163,
+      "running_apr": 0.0550303625
+     },
+     {
+      "index": 136,
+      "timestamp": "2026-05-17T00:00:00Z",
+      "volume": 1963789.6482999965,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 20622.2912234143,
+      "running_apr": 0.0549426007
+     },
+     {
+      "index": 137,
+      "timestamp": "2026-05-18T00:00:00Z",
+      "volume": 1963789.6482999972,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 20740.1186023123,
+      "running_apr": 0.0548561108
+     },
+     {
+      "index": 138,
+      "timestamp": "2026-05-19T00:00:00Z",
+      "volume": 2069992.684642583,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 20864.3181633909,
+      "running_apr": 0.0547875981
+     },
+     {
+      "index": 139,
+      "timestamp": "2026-05-20T00:00:00Z",
+      "volume": 2261363.94348534,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 21000,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 140,
+      "timestamp": "2026-05-21T00:00:00Z",
+      "volume": 2499999.9999999986,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 21150,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 141,
+      "timestamp": "2026-05-22T00:00:00Z",
+      "volume": 2738636.056514654,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 21314.3181633909,
+      "running_apr": 0.0547868037
+     },
+     {
+      "index": 142,
+      "timestamp": "2026-05-23T00:00:00Z",
+      "volume": 2930007.315357416,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 21490.1186023123,
+      "running_apr": 0.0548524006
+     },
+     {
+      "index": 143,
+      "timestamp": "2026-05-24T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 21672.2912234143,
+      "running_apr": 0.0549332382
+     },
+     {
+      "index": 144,
+      "timestamp": "2026-05-25T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 21854.4638445163,
+      "running_apr": 0.0550129607
+     },
+     {
+      "index": 145,
+      "timestamp": "2026-05-26T00:00:00Z",
+      "volume": 2930007.3153574187,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 22030.2642834378,
+      "running_apr": 0.0550756607
+     },
+     {
+      "index": 146,
+      "timestamp": "2026-05-27T00:00:00Z",
+      "volume": 2738636.0565146618,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 22194.5824468286,
+      "running_apr": 0.0551089972
+     },
+     {
+      "index": 147,
+      "timestamp": "2026-05-28T00:00:00Z",
+      "volume": 2499999.9999999995,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 22344.5824468286,
+      "running_apr": 0.0551065716
+     },
+     {
+      "index": 148,
+      "timestamp": "2026-05-29T00:00:00Z",
+      "volume": 2261363.9434853443,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 22480.2642834378,
+      "running_apr": 0.0550691038
+     },
+     {
+      "index": 149,
+      "timestamp": "2026-05-30T00:00:00Z",
+      "volume": 2069992.684642586,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 22604.4638445163,
+      "running_apr": 0.0550041954
+     },
+     {
+      "index": 150,
+      "timestamp": "2026-05-31T00:00:00Z",
+      "volume": 1963789.6482999984,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 22722.2912234143,
+      "running_apr": 0.0549247437
+     },
+     {
+      "index": 151,
+      "timestamp": "2026-06-01T00:00:00Z",
+      "volume": 1963789.6482999972,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 22840.1186023123,
+      "running_apr": 0.0548463374
+     },
+     {
+      "index": 152,
+      "timestamp": "2026-06-02T00:00:00Z",
+      "volume": 2069992.6846425827,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 22964.3181633909,
+      "running_apr": 0.0547841577
+     },
+     {
+      "index": 153,
+      "timestamp": "2026-06-03T00:00:00Z",
+      "volume": 2261363.94348534,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 23100,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 154,
+      "timestamp": "2026-06-04T00:00:00Z",
+      "volume": 2500000.0000000023,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 23250,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 155,
+      "timestamp": "2026-06-05T00:00:00Z",
+      "volume": 2738636.056514657,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 23414.3181633909,
+      "running_apr": 0.0547835008
+     },
+     {
+      "index": 156,
+      "timestamp": "2026-06-06T00:00:00Z",
+      "volume": 2930007.315357416,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 23590.1186023123,
+      "running_apr": 0.0548432694
+     },
+     {
+      "index": 157,
+      "timestamp": "2026-06-07T00:00:00Z",
+      "volume": 3036210.3517000023,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 23772.2912234143,
+      "running_apr": 0.0549170019
+     },
+     {
+      "index": 158,
+      "timestamp": "2026-06-08T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 23954.4638445163,
+      "running_apr": 0.0549898069
+     },
+     {
+      "index": 159,
+      "timestamp": "2026-06-09T00:00:00Z",
+      "volume": 2930007.3153574164,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 24130.2642834378,
+      "running_apr": 0.0550471654
+     },
+     {
+      "index": 160,
+      "timestamp": "2026-06-10T00:00:00Z",
+      "volume": 2738636.0565146585,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 24294.5824468286,
+      "running_apr": 0.0550777801
+     },
+     {
+      "index": 161,
+      "timestamp": "2026-06-11T00:00:00Z",
+      "volume": 2500000.0000000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 24444.5824468286,
+      "running_apr": 0.0550757567
+     },
+     {
+      "index": 162,
+      "timestamp": "2026-06-12T00:00:00Z",
+      "volume": 2261363.943485348,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 24580.2642834378,
+      "running_apr": 0.0550416961
+     },
+     {
+      "index": 163,
+      "timestamp": "2026-06-13T00:00:00Z",
+      "volume": 2069992.684642588,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 24704.4638445163,
+      "running_apr": 0.0549824958
+     },
+     {
+      "index": 164,
+      "timestamp": "2026-06-14T00:00:00Z",
+      "volume": 1963789.6482999972,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 24822.2912234143,
+      "running_apr": 0.0549099169
+     },
+     {
+      "index": 165,
+      "timestamp": "2026-06-15T00:00:00Z",
+      "volume": 1963789.648299996,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 24940.1186023123,
+      "running_apr": 0.0548382126
+     },
+     {
+      "index": 166,
+      "timestamp": "2026-06-16T00:00:00Z",
+      "volume": 2069992.684642585,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 25064.3181633909,
+      "running_apr": 0.0547812942
+     },
+     {
+      "index": 167,
+      "timestamp": "2026-06-17T00:00:00Z",
+      "volume": 2261363.9434853434,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 25200,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 168,
+      "timestamp": "2026-06-18T00:00:00Z",
+      "volume": 2499999.999999998,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 25350,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 169,
+      "timestamp": "2026-06-19T00:00:00Z",
+      "volume": 2738636.056514654,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 25514.3181633909,
+      "running_apr": 0.0547807419
+     },
+     {
+      "index": 170,
+      "timestamp": "2026-06-20T00:00:00Z",
+      "volume": 2930007.315357418,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 25690.1186023123,
+      "running_apr": 0.0548356333
+     },
+     {
+      "index": 171,
+      "timestamp": "2026-06-21T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 25872.2912234143,
+      "running_apr": 0.0549034087
+     },
+     {
+      "index": 172,
+      "timestamp": "2026-06-22T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 26054.4638445163,
+      "running_apr": 0.0549704006
+     },
+     {
+      "index": 173,
+      "timestamp": "2026-06-23T00:00:00Z",
+      "volume": 2930007.3153574187,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 26230.2642834378,
+      "running_apr": 0.0550232555
+     },
+     {
+      "index": 174,
+      "timestamp": "2026-06-24T00:00:00Z",
+      "volume": 2738636.056514662,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 26394.5824468286,
+      "running_apr": 0.0550515577
+     },
+     {
+      "index": 175,
+      "timestamp": "2026-06-25T00:00:00Z",
+      "volume": 2500000.000000008,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 26544.5824468286,
+      "running_apr": 0.0550498443
+     },
+     {
+      "index": 176,
+      "timestamp": "2026-06-26T00:00:00Z",
+      "volume": 2261363.9434853517,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 26680.2642834378,
+      "running_apr": 0.0550186241
+     },
+     {
+      "index": 177,
+      "timestamp": "2026-06-27T00:00:00Z",
+      "volume": 2069992.6846425808,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 26804.4638445163,
+      "running_apr": 0.0549642096
+     },
+     {
+      "index": 178,
+      "timestamp": "2026-06-28T00:00:00Z",
+      "volume": 1963789.6482999965,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 26922.2912234143,
+      "running_apr": 0.0548974095
+     },
+     {
+      "index": 179,
+      "timestamp": "2026-06-29T00:00:00Z",
+      "volume": 1963789.648299997,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 27040.1186023123,
+      "running_apr": 0.0548313516
+     },
+     {
+      "index": 180,
+      "timestamp": "2026-06-30T00:00:00Z",
+      "volume": 2069992.6846425827,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 27164.3181633909,
+      "running_apr": 0.0547788736
+     },
+     {
+      "index": 181,
+      "timestamp": "2026-07-01T00:00:00Z",
+      "volume": 2261363.9434853396,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 27300,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 182,
+      "timestamp": "2026-07-02T00:00:00Z",
+      "volume": 2499999.9999999944,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 27450,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 183,
+      "timestamp": "2026-07-03T00:00:00Z",
+      "volume": 2738636.056514657,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 27614.3181633909,
+      "running_apr": 0.0547784029
+     },
+     {
+      "index": 184,
+      "timestamp": "2026-07-04T00:00:00Z",
+      "volume": 2930007.315357415,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 27790.1186023123,
+      "running_apr": 0.0548291529
+     },
+     {
+      "index": 185,
+      "timestamp": "2026-07-05T00:00:00Z",
+      "volume": 3036210.3517000023,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 27972.2912234143,
+      "running_apr": 0.0548918618
+     },
+     {
+      "index": 186,
+      "timestamp": "2026-07-06T00:00:00Z",
+      "volume": 3036210.351700004,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 28154.4638445163,
+      "running_apr": 0.0549539
+     },
+     {
+      "index": 187,
+      "timestamp": "2026-07-07T00:00:00Z",
+      "volume": 2930007.3153574164,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 28330.2642834378,
+      "running_apr": 0.0550029067
+     },
+     {
+      "index": 188,
+      "timestamp": "2026-07-08T00:00:00Z",
+      "volume": 2738636.0565146585,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 28494.5824468286,
+      "running_apr": 0.0550292201
+     },
+     {
+      "index": 189,
+      "timestamp": "2026-07-09T00:00:00Z",
+      "volume": 2499999.999999996,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 28644.5824468286,
+      "running_apr": 0.0550277505
+     },
+     {
+      "index": 190,
+      "timestamp": "2026-07-10T00:00:00Z",
+      "volume": 2261363.943485341,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 28780.2642834378,
+      "running_apr": 0.0549989344
+     },
+     {
+      "index": 191,
+      "timestamp": "2026-07-11T00:00:00Z",
+      "volume": 2069992.6846425836,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 28904.4638445163,
+      "running_apr": 0.0549485901
+     },
+     {
+      "index": 192,
+      "timestamp": "2026-07-12T00:00:00Z",
+      "volume": 1963789.6482999974,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 29022.2912234143,
+      "running_apr": 0.0548867166
+     },
+     {
+      "index": 193,
+      "timestamp": "2026-07-13T00:00:00Z",
+      "volume": 1963789.648299996,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 29140.1186023123,
+      "running_apr": 0.0548254809
+     },
+     {
+      "index": 194,
+      "timestamp": "2026-07-14T00:00:00Z",
+      "volume": 2069992.68464258,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 29264.3181633909,
+      "running_apr": 0.0547768007
+     },
+     {
+      "index": 195,
+      "timestamp": "2026-07-15T00:00:00Z",
+      "volume": 2261363.943485336,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 29400,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 196,
+      "timestamp": "2026-07-16T00:00:00Z",
+      "volume": 2499999.999999998,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 29550,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 197,
+      "timestamp": "2026-07-17T00:00:00Z",
+      "volume": 2738636.0565146534,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 29714.3181633909,
+      "running_apr": 0.0547763946
+     },
+     {
+      "index": 198,
+      "timestamp": "2026-07-18T00:00:00Z",
+      "volume": 2930007.3153574173,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 29890.1186023123,
+      "running_apr": 0.0548235844
+     },
+     {
+      "index": 199,
+      "timestamp": "2026-07-19T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 30072.2912234143,
+      "running_apr": 0.0548819315
+     },
+     {
+      "index": 200,
+      "timestamp": "2026-07-20T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 30254.4638445163,
+      "running_apr": 0.054939698
+     },
+     {
+      "index": 201,
+      "timestamp": "2026-07-21T00:00:00Z",
+      "volume": 2930007.315357419,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 30430.2642834378,
+      "running_apr": 0.0549853785
+     },
+     {
+      "index": 202,
+      "timestamp": "2026-07-22T00:00:00Z",
+      "volume": 2738636.0565146552,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 30594.5824468286,
+      "running_apr": 0.0550099635
+     },
+     {
+      "index": 203,
+      "timestamp": "2026-07-23T00:00:00Z",
+      "volume": 2500000,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 30744.5824468286,
+      "running_apr": 0.0550086892
+     },
+     {
+      "index": 204,
+      "timestamp": "2026-07-24T00:00:00Z",
+      "volume": 2261363.9434853448,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 30880.2642834378,
+      "running_apr": 0.054981934
+     },
+     {
+      "index": 205,
+      "timestamp": "2026-07-25T00:00:00Z",
+      "volume": 2069992.684642586,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 31004.4638445163,
+      "running_apr": 0.0549350937
+     },
+     {
+      "index": 206,
+      "timestamp": "2026-07-26T00:00:00Z",
+      "volume": 1963789.6482999984,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 31122.2912234143,
+      "running_apr": 0.05487747
+     },
+     {
+      "index": 207,
+      "timestamp": "2026-07-27T00:00:00Z",
+      "volume": 1963789.6482999953,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 31240.1186023123,
+      "running_apr": 0.0548204004
+     },
+     {
+      "index": 208,
+      "timestamp": "2026-07-28T00:00:00Z",
+      "volume": 2069992.6846425873,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 31364.3181633909,
+      "running_apr": 0.0547750054
+     },
+     {
+      "index": 209,
+      "timestamp": "2026-07-29T00:00:00Z",
+      "volume": 2261363.9434853466,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 31500,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 210,
+      "timestamp": "2026-07-30T00:00:00Z",
+      "volume": 2500000.000000002,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 31650,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 211,
+      "timestamp": "2026-07-31T00:00:00Z",
+      "volume": 2738636.0565146566,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 31814.3181633909,
+      "running_apr": 0.0547746516
+     },
+     {
+      "index": 212,
+      "timestamp": "2026-08-01T00:00:00Z",
+      "volume": 2930007.315357415,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 31990.1186023123,
+      "running_apr": 0.0548187478
+     },
+     {
+      "index": 213,
+      "timestamp": "2026-08-02T00:00:00Z",
+      "volume": 3036210.3517000023,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 32172.2912234143,
+      "running_apr": 0.0548733005
+     },
+     {
+      "index": 214,
+      "timestamp": "2026-08-03T00:00:00Z",
+      "volume": 3036210.351700004,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 32354.4638445163,
+      "running_apr": 0.0549273456
+     },
+     {
+      "index": 215,
+      "timestamp": "2026-08-04T00:00:00Z",
+      "volume": 2930007.3153574164,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 32530.2642834378,
+      "running_apr": 0.0549701225
+     },
+     {
+      "index": 216,
+      "timestamp": "2026-08-05T00:00:00Z",
+      "volume": 2738636.056514659,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 32694.5824468286,
+      "running_apr": 0.0549931917
+     },
+     {
+      "index": 217,
+      "timestamp": "2026-08-06T00:00:00Z",
+      "volume": 2500000.0000000037,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 32844.5824468286,
+      "running_apr": 0.0549920761
+     },
+     {
+      "index": 218,
+      "timestamp": "2026-08-07T00:00:00Z",
+      "volume": 2261363.9434853485,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 32980.2642834378,
+      "running_apr": 0.0549671071
+     },
+     {
+      "index": 219,
+      "timestamp": "2026-08-08T00:00:00Z",
+      "volume": 2069992.6846425836,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 33104.4638445163,
+      "running_apr": 0.054923315
+     },
+     {
+      "index": 220,
+      "timestamp": "2026-08-09T00:00:00Z",
+      "volume": 1963789.6482999974,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 33222.2912234143,
+      "running_apr": 0.054869395
+     },
+     {
+      "index": 221,
+      "timestamp": "2026-08-10T00:00:00Z",
+      "volume": 1963789.648299998,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 33340.1186023123,
+      "running_apr": 0.0548159608
+     },
+     {
+      "index": 222,
+      "timestamp": "2026-08-11T00:00:00Z",
+      "volume": 2069992.6846425848,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 33464.3181633909,
+      "running_apr": 0.0547734356
+     },
+     {
+      "index": 223,
+      "timestamp": "2026-08-12T00:00:00Z",
+      "volume": 2261363.943485343,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 33600,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 224,
+      "timestamp": "2026-08-13T00:00:00Z",
+      "volume": 2499999.9999999977,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 33750,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 225,
+      "timestamp": "2026-08-14T00:00:00Z",
+      "volume": 2738636.0565146534,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 33914.3181633909,
+      "running_apr": 0.0547731245
+     },
+     {
+      "index": 226,
+      "timestamp": "2026-08-15T00:00:00Z",
+      "volume": 2930007.315357412,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 34090.1186023123,
+      "running_apr": 0.0548145079
+     },
+     {
+      "index": 227,
+      "timestamp": "2026-08-16T00:00:00Z",
+      "volume": 3036210.351700001,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 34272.2912234143,
+      "running_apr": 0.0548657294
+     },
+     {
+      "index": 228,
+      "timestamp": "2026-08-17T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 34454.4638445163,
+      "running_apr": 0.0549165035
+     },
+     {
+      "index": 229,
+      "timestamp": "2026-08-18T00:00:00Z",
+      "volume": 2930007.315357419,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 34630.2642834378,
+      "running_apr": 0.0549567238
+     },
+     {
+      "index": 230,
+      "timestamp": "2026-08-19T00:00:00Z",
+      "volume": 2738636.0565146557,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 34794.5824468286,
+      "running_apr": 0.0549784528
+     },
+     {
+      "index": 231,
+      "timestamp": "2026-08-20T00:00:00Z",
+      "volume": 2500000,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 34944.5824468286,
+      "running_apr": 0.0549774681
+     },
+     {
+      "index": 232,
+      "timestamp": "2026-08-21T00:00:00Z",
+      "volume": 2261363.9434853448,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 35080.2642834378,
+      "running_apr": 0.0549540621
+     },
+     {
+      "index": 233,
+      "timestamp": "2026-08-22T00:00:00Z",
+      "volume": 2069992.6846425862,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 35204.4638445163,
+      "running_apr": 0.0549129457
+     },
+     {
+      "index": 234,
+      "timestamp": "2026-08-23T00:00:00Z",
+      "volume": 1963789.6482999967,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 35322.2912234143,
+      "running_apr": 0.0548622821
+     },
+     {
+      "index": 235,
+      "timestamp": "2026-08-24T00:00:00Z",
+      "volume": 1963789.648299997,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 35440.1186023123,
+      "running_apr": 0.0548120478
+     },
+     {
+      "index": 236,
+      "timestamp": "2026-08-25T00:00:00Z",
+      "volume": 2069992.6846425822,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 35564.3181633909,
+      "running_apr": 0.0547720512
+     },
+     {
+      "index": 237,
+      "timestamp": "2026-08-26T00:00:00Z",
+      "volume": 2261363.943485339,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 35700,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 238,
+      "timestamp": "2026-08-27T00:00:00Z",
+      "volume": 2499999.999999994,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 35850,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 239,
+      "timestamp": "2026-08-28T00:00:00Z",
+      "volume": 2738636.0565146497,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 36014.3181633909,
+      "running_apr": 0.0547717755
+     },
+     {
+      "index": 240,
+      "timestamp": "2026-08-29T00:00:00Z",
+      "volume": 2930007.3153574103,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 36190.1186023123,
+      "running_apr": 0.0548107605
+     },
+     {
+      "index": 241,
+      "timestamp": "2026-08-30T00:00:00Z",
+      "volume": 3036210.3517000037,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 36372.2912234143,
+      "running_apr": 0.0548590343
+     },
+     {
+      "index": 242,
+      "timestamp": "2026-08-31T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 36554.4638445163,
+      "running_apr": 0.0549069107
+     },
+     {
+      "index": 243,
+      "timestamp": "2026-09-01T00:00:00Z",
+      "volume": 2930007.315357417,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 36730.2642834378,
+      "running_apr": 0.0549448626
+     },
+     {
+      "index": 244,
+      "timestamp": "2026-09-02T00:00:00Z",
+      "volume": 2738636.056514659,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 36894.5824468286,
+      "running_apr": 0.0549653983
+     },
+     {
+      "index": 245,
+      "timestamp": "2026-09-03T00:00:00Z",
+      "volume": 2500000.0000000047,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 37044.5824468286,
+      "running_apr": 0.0549645227
+     },
+     {
+      "index": 246,
+      "timestamp": "2026-09-04T00:00:00Z",
+      "volume": 2261363.9434853485,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 37180.2642834378,
+      "running_apr": 0.0549424958
+     },
+     {
+      "index": 247,
+      "timestamp": "2026-09-05T00:00:00Z",
+      "volume": 2069992.6846425836,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 37304.4638445163,
+      "running_apr": 0.0549037472
+     },
+     {
+      "index": 248,
+      "timestamp": "2026-09-06T00:00:00Z",
+      "volume": 1963789.6482999974,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 37422.2912234143,
+      "running_apr": 0.0548559691
+     },
+     {
+      "index": 249,
+      "timestamp": "2026-09-07T00:00:00Z",
+      "volume": 1963789.648299996,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 37540.1186023123,
+      "running_apr": 0.0548085732
+     },
+     {
+      "index": 250,
+      "timestamp": "2026-09-08T00:00:00Z",
+      "volume": 2069992.6846425799,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 37664.3181633909,
+      "running_apr": 0.0547708212
+     },
+     {
+      "index": 251,
+      "timestamp": "2026-09-09T00:00:00Z",
+      "volume": 2261363.943485343,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 37800,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 252,
+      "timestamp": "2026-09-10T00:00:00Z",
+      "volume": 2499999.9999999977,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 37950,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 253,
+      "timestamp": "2026-09-11T00:00:00Z",
+      "volume": 2738636.05651466,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 38114.3181633909,
+      "running_apr": 0.0547705753
+     },
+     {
+      "index": 254,
+      "timestamp": "2026-09-12T00:00:00Z",
+      "volume": 2930007.3153574173,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 38290.1186023123,
+      "running_apr": 0.0548074247
+     },
+     {
+      "index": 255,
+      "timestamp": "2026-09-13T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 38472.2912234143,
+      "running_apr": 0.0548530715
+     },
+     {
+      "index": 256,
+      "timestamp": "2026-09-14T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 38654.4638445163,
+      "running_apr": 0.054898363
+     },
+     {
+      "index": 257,
+      "timestamp": "2026-09-15T00:00:00Z",
+      "volume": 2930007.315357419,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 38830.2642834378,
+      "running_apr": 0.0549342886
+     },
+     {
+      "index": 258,
+      "timestamp": "2026-09-16T00:00:00Z",
+      "volume": 2738636.0565146627,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 38994.5824468286,
+      "running_apr": 0.0549537552
+     },
+     {
+      "index": 259,
+      "timestamp": "2026-09-17T00:00:00Z",
+      "volume": 2500000.0000000084,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 39144.5824468286,
+      "running_apr": 0.0549529715
+     },
+     {
+      "index": 260,
+      "timestamp": "2026-09-18T00:00:00Z",
+      "volume": 2261363.943485345,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 39280.2642834378,
+      "running_apr": 0.0549321704
+     },
+     {
+      "index": 261,
+      "timestamp": "2026-09-19T00:00:00Z",
+      "volume": 2069992.6846425864,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 39404.4638445163,
+      "running_apr": 0.0548955317
+     },
+     {
+      "index": 262,
+      "timestamp": "2026-09-20T00:00:00Z",
+      "volume": 1963789.6482999967,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 39522.2912234143,
+      "running_apr": 0.0548503281
+     },
+     {
+      "index": 263,
+      "timestamp": "2026-09-21T00:00:00Z",
+      "volume": 1963789.648299997,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 39640.1186023123,
+      "running_apr": 0.054805467
+     },
+     {
+      "index": 264,
+      "timestamp": "2026-09-22T00:00:00Z",
+      "volume": 2069992.684642582,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 39764.3181633909,
+      "running_apr": 0.0547697212
+     },
+     {
+      "index": 265,
+      "timestamp": "2026-09-23T00:00:00Z",
+      "volume": 2261363.9434853387,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 39900,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 266,
+      "timestamp": "2026-09-24T00:00:00Z",
+      "volume": 2500000.000000001,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 40050,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 267,
+      "timestamp": "2026-09-25T00:00:00Z",
+      "volume": 2738636.056514656,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 40214.3181633909,
+      "running_apr": 0.0547695005
+     },
+     {
+      "index": 268,
+      "timestamp": "2026-09-26T00:00:00Z",
+      "volume": 2930007.3153574145,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 40390.1186023123,
+      "running_apr": 0.054804436
+     },
+     {
+      "index": 269,
+      "timestamp": "2026-09-27T00:00:00Z",
+      "volume": 3036210.3517000023,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 40572.2912234143,
+      "running_apr": 0.054847727
+     },
+     {
+      "index": 270,
+      "timestamp": "2026-09-28T00:00:00Z",
+      "volume": 3036210.351700004,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 40754.4638445163,
+      "running_apr": 0.0548906985
+     },
+     {
+      "index": 271,
+      "timestamp": "2026-09-29T00:00:00Z",
+      "volume": 2930007.315357422,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 40930.2642834378,
+      "running_apr": 0.0549248032
+     },
+     {
+      "index": 272,
+      "timestamp": "2026-09-30T00:00:00Z",
+      "volume": 2738636.0565146524,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 41094.5824468286,
+      "running_apr": 0.0549433062
+     },
+     {
+      "index": 273,
+      "timestamp": "2026-10-01T00:00:00Z",
+      "volume": 2499999.9999999967,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 41244.5824468286,
+      "running_apr": 0.0549426007
+     },
+     {
+      "index": 274,
+      "timestamp": "2026-10-02T00:00:00Z",
+      "volume": 2261363.943485342,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 41380.2642834378,
+      "running_apr": 0.0549228962
+     },
+     {
+      "index": 275,
+      "timestamp": "2026-10-03T00:00:00Z",
+      "volume": 2069992.684642584,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 41504.4638445163,
+      "running_apr": 0.0548881496
+     },
+     {
+      "index": 276,
+      "timestamp": "2026-10-04T00:00:00Z",
+      "volume": 1963789.6482999974,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 41622.2912234143,
+      "running_apr": 0.0548452574
+     },
+     {
+      "index": 277,
+      "timestamp": "2026-10-05T00:00:00Z",
+      "volume": 1963789.648299996,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 41740.1186023123,
+      "running_apr": 0.0548026737
+     },
+     {
+      "index": 278,
+      "timestamp": "2026-10-06T00:00:00Z",
+      "volume": 2069992.6846425794,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 41864.3181633909,
+      "running_apr": 0.0547687316
+     },
+     {
+      "index": 279,
+      "timestamp": "2026-10-07T00:00:00Z",
+      "volume": 2261363.9434853424,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 42000,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 280,
+      "timestamp": "2026-10-08T00:00:00Z",
+      "volume": 2499999.999999997,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 42150,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 281,
+      "timestamp": "2026-10-09T00:00:00Z",
+      "volume": 2738636.056514653,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 42314.3181633909,
+      "running_apr": 0.0547685324
+     },
+     {
+      "index": 282,
+      "timestamp": "2026-10-10T00:00:00Z",
+      "volume": 2930007.315357412,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 42490.1186023123,
+      "running_apr": 0.0548017431
+     },
+     {
+      "index": 283,
+      "timestamp": "2026-10-11T00:00:00Z",
+      "volume": 3036210.351700003,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 42672.2912234143,
+      "running_apr": 0.0548429095
+     },
+     {
+      "index": 284,
+      "timestamp": "2026-10-12T00:00:00Z",
+      "volume": 3036210.3517000037,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 42854.4638445163,
+      "running_apr": 0.054883787
+     },
+     {
+      "index": 285,
+      "timestamp": "2026-10-13T00:00:00Z",
+      "volume": 2930007.3153574145,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 43030.2642834378,
+      "running_apr": 0.0549162464
+     },
+     {
+      "index": 286,
+      "timestamp": "2026-10-14T00:00:00Z",
+      "volume": 2738636.056514656,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 43194.5824468286,
+      "running_apr": 0.0549338766
+     },
+     {
+      "index": 287,
+      "timestamp": "2026-10-15T00:00:00Z",
+      "volume": 2500000.000000009,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 43344.5824468286,
+      "running_apr": 0.0549332382
+     },
+     {
+      "index": 288,
+      "timestamp": "2026-10-16T00:00:00Z",
+      "volume": 2261363.9434853457,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 43480.2642834378,
+      "running_apr": 0.0549145206
+     },
+     {
+      "index": 289,
+      "timestamp": "2026-10-17T00:00:00Z",
+      "volume": 2069992.6846425817,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 43604.4638445163,
+      "running_apr": 0.0548814804
+     },
+     {
+      "index": 290,
+      "timestamp": "2026-10-18T00:00:00Z",
+      "volume": 1963789.6482999986,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 43722.2912234143,
+      "running_apr": 0.0548406746
+     },
+     {
+      "index": 291,
+      "timestamp": "2026-10-19T00:00:00Z",
+      "volume": 1963789.6482999967,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 43840.1186023123,
+      "running_apr": 0.0548001483
+     },
+     {
+      "index": 292,
+      "timestamp": "2026-10-20T00:00:00Z",
+      "volume": 2069992.684642577,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 43964.3181633909,
+      "running_apr": 0.0547678366
+     },
+     {
+      "index": 293,
+      "timestamp": "2026-10-21T00:00:00Z",
+      "volume": 2261363.9434853387,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 44100,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 294,
+      "timestamp": "2026-10-22T00:00:00Z",
+      "volume": 2500000.000000001,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 44250,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 295,
+      "timestamp": "2026-10-23T00:00:00Z",
+      "volume": 2738636.056514663,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 44414.3181633909,
+      "running_apr": 0.0547676558
+     },
+     {
+      "index": 296,
+      "timestamp": "2026-10-24T00:00:00Z",
+      "volume": 2930007.3153574145,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 44590.1186023123,
+      "running_apr": 0.054799304
+     },
+     {
+      "index": 297,
+      "timestamp": "2026-10-25T00:00:00Z",
+      "volume": 3036210.3517000037,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 44772.2912234143,
+      "running_apr": 0.0548385446
+     },
+     {
+      "index": 298,
+      "timestamp": "2026-10-26T00:00:00Z",
+      "volume": 3036210.351700004,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 44954.4638445163,
+      "running_apr": 0.0548775228
+     },
+     {
+      "index": 299,
+      "timestamp": "2026-10-27T00:00:00Z",
+      "volume": 2930007.315357417,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 45130.2642834378,
+      "running_apr": 0.0549084882
+     },
+     {
+      "index": 300,
+      "timestamp": "2026-10-28T00:00:00Z",
+      "volume": 2738636.056514667,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 45294.5824468286,
+      "running_apr": 0.0549253242
+     },
+     {
+      "index": 301,
+      "timestamp": "2026-10-29T00:00:00Z",
+      "volume": 2500000.000000005,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 45444.5824468286,
+      "running_apr": 0.0549247437
+     },
+     {
+      "index": 302,
+      "timestamp": "2026-10-30T00:00:00Z",
+      "volume": 2261363.943485342,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 45580.2642834378,
+      "running_apr": 0.054906919
+     },
+     {
+      "index": 303,
+      "timestamp": "2026-10-31T00:00:00Z",
+      "volume": 2069992.6846425892,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 45704.4638445163,
+      "running_apr": 0.0548754253
+     },
+     {
+      "index": 304,
+      "timestamp": "2026-11-01T00:00:00Z",
+      "volume": 1963789.648299998,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 45822.2912234143,
+      "running_apr": 0.0548365124
+     },
+     {
+      "index": 305,
+      "timestamp": "2026-11-02T00:00:00Z",
+      "volume": 1963789.648299998,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 45940.1186023123,
+      "running_apr": 0.0547978539
+     },
+     {
+      "index": 306,
+      "timestamp": "2026-11-03T00:00:00Z",
+      "volume": 2069992.6846425792,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 46064.3181633909,
+      "running_apr": 0.0547670232
+     },
+     {
+      "index": 307,
+      "timestamp": "2026-11-04T00:00:00Z",
+      "volume": 2261363.943485342,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 46200,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 308,
+      "timestamp": "2026-11-05T00:00:00Z",
+      "volume": 2500000.000000005,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 46350,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 309,
+      "timestamp": "2026-11-06T00:00:00Z",
+      "volume": 2738636.056514653,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 46514.3181633909,
+      "running_apr": 0.0547668585
+     },
+     {
+      "index": 310,
+      "timestamp": "2026-11-07T00:00:00Z",
+      "volume": 2930007.315357417,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 46690.1186023123,
+      "running_apr": 0.0547970845
+     },
+     {
+      "index": 311,
+      "timestamp": "2026-11-08T00:00:00Z",
+      "volume": 3036210.351700001,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 46872.2912234143,
+      "running_apr": 0.0548345715
+     },
+     {
+      "index": 312,
+      "timestamp": "2026-11-09T00:00:00Z",
+      "volume": 3036210.3517000037,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 47054.4638445163,
+      "running_apr": 0.0548718189
+     },
+     {
+      "index": 313,
+      "timestamp": "2026-11-10T00:00:00Z",
+      "volume": 2930007.315357425,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 47230.2642834378,
+      "running_apr": 0.0549014219
+     },
+     {
+      "index": 314,
+      "timestamp": "2026-11-11T00:00:00Z",
+      "volume": 2738636.056514663,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 47394.5824468286,
+      "running_apr": 0.054917532
+     },
+     {
+      "index": 315,
+      "timestamp": "2026-11-12T00:00:00Z",
+      "volume": 2500000.000000001,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 47544.5824468286,
+      "running_apr": 0.0549170019
+     },
+     {
+      "index": 316,
+      "timestamp": "2026-11-13T00:00:00Z",
+      "volume": 2261363.9434853387,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 47680.2642834378,
+      "running_apr": 0.0548999888
+     },
+     {
+      "index": 317,
+      "timestamp": "2026-11-14T00:00:00Z",
+      "volume": 2069992.6846425866,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 47804.4638445163,
+      "running_apr": 0.0548699035
+     },
+     {
+      "index": 318,
+      "timestamp": "2026-11-15T00:00:00Z",
+      "volume": 1963789.6482999967,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 47922.2912234143,
+      "running_apr": 0.0548327157
+     },
+     {
+      "index": 319,
+      "timestamp": "2026-11-16T00:00:00Z",
+      "volume": 1963789.648299995,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 48040.1186023123,
+      "running_apr": 0.0547957603
+     },
+     {
+      "index": 320,
+      "timestamp": "2026-11-17T00:00:00Z",
+      "volume": 2069992.6846425817,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 48164.3181633909,
+      "running_apr": 0.0547662808
+     },
+     {
+      "index": 321,
+      "timestamp": "2026-11-18T00:00:00Z",
+      "volume": 2261363.9434853457,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 48300,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 322,
+      "timestamp": "2026-11-19T00:00:00Z",
+      "volume": 2499999.999999993,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 48450,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 323,
+      "timestamp": "2026-11-20T00:00:00Z",
+      "volume": 2738636.056514656,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 48614.3181633909,
+      "running_apr": 0.05476613
+     },
+     {
+      "index": 324,
+      "timestamp": "2026-11-21T00:00:00Z",
+      "volume": 2930007.31535741,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 48790.1186023123,
+      "running_apr": 0.0547950563
+     },
+     {
+      "index": 325,
+      "timestamp": "2026-11-22T00:00:00Z",
+      "volume": 3036210.351700002,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 48972.2912234143,
+      "running_apr": 0.0548309396
+     },
+     {
+      "index": 326,
+      "timestamp": "2026-11-23T00:00:00Z",
+      "volume": 3036210.351700006,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 49154.4638445163,
+      "running_apr": 0.0548666034
+     },
+     {
+      "index": 327,
+      "timestamp": "2026-11-24T00:00:00Z",
+      "volume": 2930007.315357412,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 49330.2642834378,
+      "running_apr": 0.0548949587
+     },
+     {
+      "index": 328,
+      "timestamp": "2026-11-25T00:00:00Z",
+      "volume": 2738636.05651466,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 49494.5824468286,
+      "running_apr": 0.054910403
+     },
+     {
+      "index": 329,
+      "timestamp": "2026-11-26T00:00:00Z",
+      "volume": 2499999.999999997,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 49644.5824468286,
+      "running_apr": 0.0549099169
+     },
+     {
+      "index": 330,
+      "timestamp": "2026-11-27T00:00:00Z",
+      "volume": 2261363.9434853494,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 49780.2642834378,
+      "running_apr": 0.0548936449
+     },
+     {
+      "index": 331,
+      "timestamp": "2026-11-28T00:00:00Z",
+      "volume": 2069992.6846425843,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 49904.4638445163,
+      "running_apr": 0.0548648473
+     },
+     {
+      "index": 332,
+      "timestamp": "2026-11-29T00:00:00Z",
+      "volume": 1963789.648299996,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 50022.2912234143,
+      "running_apr": 0.0548292381
+     },
+     {
+      "index": 333,
+      "timestamp": "2026-11-30T00:00:00Z",
+      "volume": 1963789.6482999958,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 50140.1186023123,
+      "running_apr": 0.0547938422
+     },
+     {
+      "index": 334,
+      "timestamp": "2026-12-01T00:00:00Z",
+      "volume": 2069992.684642584,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 50264.3181633909,
+      "running_apr": 0.0547656004
+     },
+     {
+      "index": 335,
+      "timestamp": "2026-12-02T00:00:00Z",
+      "volume": 2261363.943485335,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 50400,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 336,
+      "timestamp": "2026-12-03T00:00:00Z",
+      "volume": 2499999.9999999967,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 50550,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 337,
+      "timestamp": "2026-12-04T00:00:00Z",
+      "volume": 2738636.056514645,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 50714.3181633909,
+      "running_apr": 0.0547654619
+     },
+     {
+      "index": 338,
+      "timestamp": "2026-12-05T00:00:00Z",
+      "volume": 2930007.3153574117,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 50890.1186023123,
+      "running_apr": 0.0547931955
+     },
+     {
+      "index": 339,
+      "timestamp": "2026-12-06T00:00:00Z",
+      "volume": 3036210.3516999995,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 51072.2912234143,
+      "running_apr": 0.0548276068
+     },
+     {
+      "index": 340,
+      "timestamp": "2026-12-07T00:00:00Z",
+      "volume": 3036210.3517000023,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 51254.4638445163,
+      "running_apr": 0.0548618161
+     },
+     {
+      "index": 341,
+      "timestamp": "2026-12-08T00:00:00Z",
+      "volume": 2930007.3153574197,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 51430.2642834378,
+      "running_apr": 0.0548890247
+     },
+     {
+      "index": 342,
+      "timestamp": "2026-12-09T00:00:00Z",
+      "volume": 2738636.056514656,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 51594.5824468286,
+      "running_apr": 0.054903856
+     },
+     {
+      "index": 343,
+      "timestamp": "2026-12-10T00:00:00Z",
+      "volume": 2499999.9999999935,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 51744.5824468286,
+      "running_apr": 0.0549034087
+     },
+     {
+      "index": 344,
+      "timestamp": "2026-12-11T00:00:00Z",
+      "volume": 2261363.943485346,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 51880.2642834378,
+      "running_apr": 0.0548878158
+     },
+     {
+      "index": 345,
+      "timestamp": "2026-12-12T00:00:00Z",
+      "volume": 2069992.684642582,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 52004.4638445163,
+      "running_apr": 0.0548602003
+     },
+     {
+      "index": 346,
+      "timestamp": "2026-12-13T00:00:00Z",
+      "volume": 1963789.6482999986,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 52122.2912234143,
+      "running_apr": 0.0548260412
+     },
+     {
+      "index": 347,
+      "timestamp": "2026-12-14T00:00:00Z",
+      "volume": 1963789.6482999967,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 52240.1186023123,
+      "running_apr": 0.0547920784
+     },
+     {
+      "index": 348,
+      "timestamp": "2026-12-15T00:00:00Z",
+      "volume": 2069992.6846425768,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 52364.3181633909,
+      "running_apr": 0.0547649746
+     },
+     {
+      "index": 349,
+      "timestamp": "2026-12-16T00:00:00Z",
+      "volume": 2261363.9434853382,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 52500,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 350,
+      "timestamp": "2026-12-17T00:00:00Z",
+      "volume": 2499999.999999985,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 52650,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 351,
+      "timestamp": "2026-12-18T00:00:00Z",
+      "volume": 2738636.0565146483,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 52814.3181633909,
+      "running_apr": 0.054764847
+     },
+     {
+      "index": 352,
+      "timestamp": "2026-12-19T00:00:00Z",
+      "volume": 2930007.3153574048,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 52990.1186023123,
+      "running_apr": 0.0547914824
+     },
+     {
+      "index": 353,
+      "timestamp": "2026-12-20T00:00:00Z",
+      "volume": 3036210.3517000033,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 53172.2912234143,
+      "running_apr": 0.0548245376
+     },
+     {
+      "index": 354,
+      "timestamp": "2026-12-21T00:00:00Z",
+      "volume": 3036210.351700001,
+      "lp_capital": 1000000,
+      "daily_fee_income": 182.172621102,
+      "cumulative_fee_income": 53354.4638445163,
+      "running_apr": 0.0548574065
+     },
+     {
+      "index": 355,
+      "timestamp": "2026-12-22T00:00:00Z",
+      "volume": 2930007.3153574173,
+      "lp_capital": 1000000,
+      "daily_fee_income": 175.8004389214,
+      "cumulative_fee_income": 53530.2642834377,
+      "running_apr": 0.0548835575
+     },
+     {
+      "index": 356,
+      "timestamp": "2026-12-23T00:00:00Z",
+      "volume": 2738636.056514653,
+      "lp_capital": 1000000,
+      "daily_fee_income": 164.3181633909,
+      "cumulative_fee_income": 53694.5824468286,
+      "running_apr": 0.0548978224
+     },
+     {
+      "index": 357,
+      "timestamp": "2026-12-24T00:00:00Z",
+      "volume": 2500000.0000000056,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 53844.5824468286,
+      "running_apr": 0.0548974095
+     },
+     {
+      "index": 358,
+      "timestamp": "2026-12-25T00:00:00Z",
+      "volume": 2261363.943485343,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 53980.2642834377,
+      "running_apr": 0.0548824414
+     },
+     {
+      "index": 359,
+      "timestamp": "2026-12-26T00:00:00Z",
+      "volume": 2069992.6846425894,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 54104.4638445163,
+      "running_apr": 0.0548559147
+     },
+     {
+      "index": 360,
+      "timestamp": "2026-12-27T00:00:00Z",
+      "volume": 1963789.648299998,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 54222.2912234143,
+      "running_apr": 0.0548230922
+     },
+     {
+      "index": 361,
+      "timestamp": "2026-12-28T00:00:00Z",
+      "volume": 1963789.648299994,
+      "lp_capital": 1000000,
+      "daily_fee_income": 117.827378898,
+      "cumulative_fee_income": 54340.1186023123,
+      "running_apr": 0.0547904511
+     },
+     {
+      "index": 362,
+      "timestamp": "2026-12-29T00:00:00Z",
+      "volume": 2069992.684642579,
+      "lp_capital": 1000000,
+      "daily_fee_income": 124.1995610786,
+      "cumulative_fee_income": 54464.3181633909,
+      "running_apr": 0.0547643971
+     },
+     {
+      "index": 363,
+      "timestamp": "2026-12-30T00:00:00Z",
+      "volume": 2261363.9434853415,
+      "lp_capital": 1000000,
+      "daily_fee_income": 135.6818366091,
+      "cumulative_fee_income": 54600,
+      "running_apr": 0.05475
+     },
+     {
+      "index": 364,
+      "timestamp": "2026-12-31T00:00:00Z",
+      "volume": 2499999.999999989,
+      "lp_capital": 1000000,
+      "daily_fee_income": 150,
+      "cumulative_fee_income": 54750,
+      "running_apr": 0.05475
+     }
+    ]
+   }
+  }
+ ]
+}

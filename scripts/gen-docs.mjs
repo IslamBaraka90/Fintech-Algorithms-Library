@@ -413,7 +413,10 @@ function workedExample(topic, entryParams) {
   };
 }
 
-const TIER = { A: "input-expected", B: "row-fixture", C: "scenario-fixture", G: "python-reference" };
+const TIER = {
+  A: "input-expected", B: "row-fixture", C: "scenario-fixture",
+  G: "python-reference", H: "catalog-reference-cases",
+};
 
 // ------------------------------------------------------------ api contract
 

@@ -1,0 +1,162 @@
+{
+ "cases": [
+  {
+   "name": "quoted spreads in ticks",
+   "source": "datasets/shared_fixture.json",
+   "args": [
+    [
+     {
+      "instrument": "SYNTH",
+      "market_scope": "SYNTHETIC_CONSOLIDATED_TOP",
+      "feed": "SYNTH-SIP",
+      "event_time": "2026-07-20T13:30:00.000Z",
+      "receive_time": "2026-07-20T13:30:00.003Z",
+      "sequence": 1001,
+      "bid_source": "VENUE-A",
+      "ask_source": "VENUE-B",
+      "bid": 100,
+      "ask": 100.02,
+      "tick_size": 0.01
+     },
+     {
+      "instrument": "SYNTH",
+      "market_scope": "SYNTHETIC_CONSOLIDATED_TOP",
+      "feed": "SYNTH-SIP",
+      "event_time": "2026-07-20T13:30:00.100Z",
+      "receive_time": "2026-07-20T13:30:00.104Z",
+      "sequence": 1002,
+      "bid_source": "VENUE-A",
+      "ask_source": "VENUE-B",
+      "bid": 100.01,
+      "ask": 100.01,
+      "tick_size": 0.01
+     },
+     {
+      "instrument": "SYNTH",
+      "market_scope": "SYNTHETIC_CONSOLIDATED_TOP",
+      "feed": "SYNTH-SIP",
+      "event_time": "2026-07-20T13:30:00.200Z",
+      "receive_time": "2026-07-20T13:30:00.207Z",
+      "sequence": 1003,
+      "bid_source": "VENUE-A",
+      "ask_source": "VENUE-C",
+      "bid": 100.03,
+      "ask": 100.02,
+      "tick_size": 0.01
+     },
+     {
+      "instrument": "SYNTH",
+      "market_scope": "SYNTHETIC_SINGLE_VENUE_TOP",
+      "feed": "SYNTH-DIRECT",
+      "event_time": "2026-07-20T13:30:00.300Z",
+      "receive_time": "2026-07-20T13:30:00.301Z",
+      "sequence": 1004,
+      "bid_source": "VENUE-A",
+      "ask_source": "VENUE-A",
+      "bid": 10,
+      "ask": 10.0001,
+      "tick_size": 0.0001
+     },
+     {
+      "instrument": "SYNTH",
+      "market_scope": "SYNTHETIC_SINGLE_VENUE_TOP",
+      "feed": "SYNTH-DIRECT",
+      "event_time": "2026-07-20T13:30:00.400Z",
+      "receive_time": "2026-07-20T13:30:00.401Z",
+      "sequence": 1005,
+      "bid_source": "VENUE-A",
+      "ask_source": "VENUE-A",
+      "bid": null,
+      "ask": 10.0001,
+      "tick_size": 0.0001
+     },
+     {
+      "instrument": "SYNTH",
+      "market_scope": "SYNTHETIC_SINGLE_VENUE_TOP",
+      "feed": "SYNTH-DIRECT",
+      "event_time": "2026-07-20T13:30:00.500Z",
+      "receive_time": "2026-07-20T13:30:00.501Z",
+      "sequence": 1006,
+      "bid_source": "VENUE-A",
+      "ask_source": "VENUE-A",
+      "bid": 10,
+      "ask": 10.01,
+      "tick_size": 0
+     },
+     {
+      "instrument": "SYNTH",
+      "market_scope": "SYNTHETIC_CONSOLIDATED_TOP",
+      "feed": "SYNTH-SIP",
+      "event_time": "2026-07-20T13:30:00.600Z",
+      "receive_time": "2026-07-20T13:30:00.599Z",
+      "sequence": 1007,
+      "bid_source": "VENUE-A",
+      "ask_source": "VENUE-B",
+      "bid": 50,
+      "ask": 50,
+      "tick_size": 0.01
+     },
+     {
+      "instrument": "SYNTH",
+      "market_scope": "SYNTHETIC_CONSOLIDATED_TOP",
+      "feed": "SYNTH-SIP",
+      "event_time": "2026-07-20T13:30:00.700Z",
+      "receive_time": "2026-07-20T13:30:00.702Z",
+      "sequence": 1008,
+      "bid_source": "VENUE-B",
+      "ask_source": "VENUE-C",
+      "bid": 0.9999,
+      "ask": 1,
+      "tick_size": 0.0001
+     }
+    ],
+    {
+     "tolerance_ticks": 0,
+     "relative_tolerance_ppm": 0
+    }
+   ],
+   "expected": [
+    {
+     "state": "NORMAL",
+     "diagnostic": "POSITIVE_SPREAD_OBSERVATION",
+     "spread_ticks": 2
+    },
+    {
+     "state": "LOCKED",
+     "diagnostic": "LOCKED_OBSERVATION",
+     "spread_ticks": 0
+    },
+    {
+     "state": "CROSSED",
+     "diagnostic": "CROSSED_OBSERVATION",
+     "spread_ticks": -1
+    },
+    {
+     "state": "NORMAL",
+     "diagnostic": "POSITIVE_SPREAD_OBSERVATION",
+     "spread_ticks": 1
+    },
+    {
+     "state": "INVALID",
+     "diagnostic": "CONTEXT_OR_VALUE_INVALID",
+     "spread_ticks": null
+    },
+    {
+     "state": "INVALID",
+     "diagnostic": "CONTEXT_OR_VALUE_INVALID",
+     "spread_ticks": null
+    },
+    {
+     "state": "LOCKED",
+     "diagnostic": "LOCKED_OBSERVATION",
+     "spread_ticks": 0
+    },
+    {
+     "state": "NORMAL",
+     "diagnostic": "POSITIVE_SPREAD_OBSERVATION",
+     "spread_ticks": 1
+    }
+   ]
+  }
+ ]
+}

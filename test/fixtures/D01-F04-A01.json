@@ -1,0 +1,280 @@
+{
+ "cases": [
+  {
+   "name": "gap labels and counts",
+   "source": "datasets/shared-fixture.json",
+   "args": [
+    [
+     {
+      "case_id": "C01",
+      "scenario": "canonical",
+      "timestamp": "2026-07-13T13:30:00Z",
+      "bar_state": "present",
+      "session_status": "open",
+      "halt_status": "inactive",
+      "heartbeat_status": "healthy",
+      "sequence_status": "continuous",
+      "activity_status": "trades",
+      "activity_independent": true,
+      "evidence_ids": [
+       "BAR-001",
+       "CAL-2026C"
+      ]
+     },
+     {
+      "case_id": "C02",
+      "scenario": "canonical",
+      "timestamp": "2026-07-13T13:35:00Z",
+      "bar_state": "absent",
+      "session_status": "closed",
+      "halt_status": "unknown",
+      "heartbeat_status": "unknown",
+      "sequence_status": "unknown",
+      "activity_status": "unknown",
+      "activity_independent": false,
+      "evidence_ids": [
+       "CAL-CLOSED-001"
+      ]
+     },
+     {
+      "case_id": "C03",
+      "scenario": "canonical",
+      "timestamp": "2026-07-13T13:40:00Z",
+      "bar_state": "absent",
+      "session_status": "open",
+      "halt_status": "active",
+      "heartbeat_status": "healthy",
+      "sequence_status": "continuous",
+      "activity_status": "no_trades",
+      "activity_independent": true,
+      "evidence_ids": [
+       "CAL-2026C",
+       "HALT-0042"
+      ]
+     },
+     {
+      "case_id": "C04",
+      "scenario": "canonical",
+      "timestamp": "2026-07-13T13:45:00Z",
+      "bar_state": "absent",
+      "session_status": "open",
+      "halt_status": "inactive",
+      "heartbeat_status": "lost",
+      "sequence_status": "gap",
+      "activity_status": "unknown",
+      "activity_independent": false,
+      "evidence_ids": [
+       "CAL-2026C",
+       "HB-778",
+       "SEQ-991"
+      ]
+     },
+     {
+      "case_id": "C05",
+      "scenario": "canonical",
+      "timestamp": "2026-07-13T13:50:00Z",
+      "bar_state": "absent",
+      "session_status": "open",
+      "halt_status": "inactive",
+      "heartbeat_status": "healthy",
+      "sequence_status": "continuous",
+      "activity_status": "no_trades",
+      "activity_independent": true,
+      "evidence_ids": [
+       "CAL-2026C",
+       "HB-779",
+       "SEQ-992",
+       "ALT-TAPE-000"
+      ]
+     },
+     {
+      "case_id": "C06",
+      "scenario": "canonical",
+      "timestamp": "2026-07-13T13:55:00Z",
+      "bar_state": "absent",
+      "session_status": "open",
+      "halt_status": "inactive",
+      "heartbeat_status": "healthy",
+      "sequence_status": "continuous",
+      "activity_status": "trades",
+      "activity_independent": true,
+      "evidence_ids": [
+       "CAL-2026C",
+       "HB-780",
+       "SEQ-993",
+       "ALT-TAPE-014"
+      ]
+     },
+     {
+      "case_id": "U01",
+      "scenario": "unknowns",
+      "timestamp": "2026-07-13T14:00:00Z",
+      "bar_state": "unknown",
+      "session_status": "open",
+      "halt_status": "inactive",
+      "heartbeat_status": "healthy",
+      "sequence_status": "continuous",
+      "activity_status": "trades",
+      "activity_independent": true,
+      "evidence_ids": [
+       "QUERY-TIMEOUT-01"
+      ]
+     },
+     {
+      "case_id": "U02",
+      "scenario": "unknowns",
+      "timestamp": "2026-07-13T14:05:00Z",
+      "bar_state": "absent",
+      "session_status": "unknown",
+      "halt_status": "inactive",
+      "heartbeat_status": "healthy",
+      "sequence_status": "continuous",
+      "activity_status": "no_trades",
+      "activity_independent": true,
+      "evidence_ids": [
+       "CAL-MISSING-01"
+      ]
+     },
+     {
+      "case_id": "U03",
+      "scenario": "unknowns",
+      "timestamp": "2026-07-13T14:10:00Z",
+      "bar_state": "absent",
+      "session_status": "open",
+      "halt_status": "unknown",
+      "heartbeat_status": "healthy",
+      "sequence_status": "continuous",
+      "activity_status": "no_trades",
+      "activity_independent": true,
+      "evidence_ids": [
+       "HALT-FEED-LATE-01"
+      ]
+     },
+     {
+      "case_id": "U04",
+      "scenario": "unknowns",
+      "timestamp": "2026-07-13T14:15:00Z",
+      "bar_state": "absent",
+      "session_status": "open",
+      "halt_status": "inactive",
+      "heartbeat_status": "healthy",
+      "sequence_status": "unknown",
+      "activity_status": "no_trades",
+      "activity_independent": true,
+      "evidence_ids": [
+       "SEQ-MONITOR-DOWN-01"
+      ]
+     },
+     {
+      "case_id": "U05",
+      "scenario": "unknowns",
+      "timestamp": "2026-07-13T14:20:00Z",
+      "bar_state": "absent",
+      "session_status": "open",
+      "halt_status": "inactive",
+      "heartbeat_status": "healthy",
+      "sequence_status": "continuous",
+      "activity_status": "no_trades",
+      "activity_independent": false,
+      "evidence_ids": [
+       "SAME-FEED-ZERO-01"
+      ]
+     },
+     {
+      "case_id": "X01",
+      "scenario": "conflicts",
+      "timestamp": "2026-07-13T14:25:00Z",
+      "bar_state": "absent",
+      "session_status": "conflicting",
+      "halt_status": "inactive",
+      "heartbeat_status": "healthy",
+      "sequence_status": "continuous",
+      "activity_status": "no_trades",
+      "activity_independent": true,
+      "evidence_ids": [
+       "CAL-V1-OPEN",
+       "CAL-V2-CLOSED"
+      ]
+     },
+     {
+      "case_id": "X02",
+      "scenario": "conflicts",
+      "timestamp": "2026-07-13T14:30:00Z",
+      "bar_state": "absent",
+      "session_status": "open",
+      "halt_status": "conflicting",
+      "heartbeat_status": "healthy",
+      "sequence_status": "continuous",
+      "activity_status": "no_trades",
+      "activity_independent": true,
+      "evidence_ids": [
+       "HALT-ACTIVE-01",
+       "HALT-INACTIVE-02"
+      ]
+     },
+     {
+      "case_id": "X03",
+      "scenario": "conflicts",
+      "timestamp": "2026-07-13T14:35:00Z",
+      "bar_state": "absent",
+      "session_status": "open",
+      "halt_status": "inactive",
+      "heartbeat_status": "conflicting",
+      "sequence_status": "continuous",
+      "activity_status": "no_trades",
+      "activity_independent": true,
+      "evidence_ids": [
+       "HB-HEALTHY-A",
+       "HB-LOST-B"
+      ]
+     },
+     {
+      "case_id": "X04",
+      "scenario": "conflicts",
+      "timestamp": "2026-07-13T14:40:00Z",
+      "bar_state": "absent",
+      "session_status": "open",
+      "halt_status": "inactive",
+      "heartbeat_status": "healthy",
+      "sequence_status": "continuous",
+      "activity_status": "conflicting",
+      "activity_independent": true,
+      "evidence_ids": [
+       "TAPE-A-ZERO",
+       "TAPE-B-TRADE"
+      ]
+     }
+    ]
+   ],
+   "expected": {
+    "labels": [
+     "present",
+     "closed_session",
+     "expected_halt",
+     "feed_outage",
+     "inactive",
+     "bar_builder_error",
+     "unknown",
+     "unknown",
+     "unknown",
+     "unknown",
+     "unknown",
+     "conflicting_evidence",
+     "conflicting_evidence",
+     "conflicting_evidence",
+     "conflicting_evidence"
+    ],
+    "counts": {
+     "unknown": 5,
+     "conflicting_evidence": 4,
+     "present": 1,
+     "closed_session": 1,
+     "expected_halt": 1,
+     "feed_outage": 1,
+     "inactive": 1,
+     "bar_builder_error": 1
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "cases": [
+  {
+   "name": "midpoint and observability",
+   "source": "datasets/parity_cases.json",
+   "args": [
+    [
+     {
+      "instrument": "A",
+      "venue": "X",
+      "session_id": "S",
+      "event_time": "2026-01-01T00:00:00.000Z",
+      "available_time": "2026-01-01T00:00:00.100Z",
+      "bid": 99,
+      "ask": 101
+     },
+     {
+      "instrument": "A",
+      "venue": "X",
+      "session_id": "S",
+      "event_time": "2026-01-01T00:00:02.000Z",
+      "available_time": "2026-01-01T00:00:02.120Z",
+      "bid": 101,
+      "ask": 103
+     }
+    ],
+    [
+     {
+      "instrument": "A",
+      "venue": "X",
+      "session_id": "S",
+      "target_time": "2026-01-01T00:00:01.000Z",
+      "evaluation_time": "2026-01-01T00:00:01.000Z"
+     },
+     {
+      "instrument": "A",
+      "venue": "X",
+      "session_id": "S",
+      "target_time": "2026-01-01T00:00:01.000Z",
+      "evaluation_time": "2026-01-01T00:00:02.120Z"
+     },
+     {
+      "instrument": "A",
+      "venue": "X",
+      "session_id": "S",
+      "target_time": "2026-01-01T00:00:00.000Z",
+      "evaluation_time": "2026-01-01T00:00:00.000Z"
+     },
+     {
+      "instrument": "A",
+      "venue": "X",
+      "session_id": "S",
+      "target_time": "2026-01-01T00:00:00.000Z",
+      "evaluation_time": "2026-01-01T00:00:00.100Z"
+     },
+     {
+      "instrument": "A",
+      "venue": "X",
+      "session_id": "S",
+      "target_time": "2025-12-31T23:59:59.000Z",
+      "evaluation_time": "2026-01-01T00:00:03.000Z"
+     }
+    ],
+    2000
+   ],
+   "expected": [
+    {
+     "status": "right_not_available",
+     "bid": null,
+     "ask": null
+    },
+    {
+     "status": "linear",
+     "bid": 100,
+     "ask": 102,
+     "weight": 0.5,
+     "gap_ms": 2000
+    },
+    {
+     "status": "exact_not_available",
+     "bid": null,
+     "ask": null
+    },
+    {
+     "status": "exact",
+     "bid": 99,
+     "ask": 101,
+     "weight": 0,
+     "gap_ms": 0
+    },
+    {
+     "status": "unavailable",
+     "bid": null,
+     "ask": null
+    }
+   ]
+  }
+ ]
+}

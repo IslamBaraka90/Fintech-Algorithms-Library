@@ -1,0 +1,330 @@
+{
+ "cases": [
+  {
+   "name": "canonical",
+   "source": "tests/fixtures/a04-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      0.24,
+      0.08
+     ],
+     [
+      0.2,
+      0.06
+     ],
+     [
+      0.16,
+      0.04
+     ],
+     [
+      -0.2,
+      -0.02
+     ]
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    0.75,
+    0.5
+   ],
+   "expected": {
+    "weights": [
+     0,
+     1
+    ],
+    "expectedReturn": 0.04,
+    "cvar": 0.02,
+    "objective": 0.03
+   }
+  },
+  {
+   "name": "allGains",
+   "source": "tests/fixtures/a04-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      0.02,
+      0.01
+     ],
+     [
+      0.03,
+      0.02
+     ]
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    0.8,
+    0.5
+   ],
+   "expected": {
+    "cvar": -0.02
+   }
+  },
+  {
+   "name": "scale-1",
+   "source": "tests/fixtures/scale-regressions.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      0.24,
+      0.08
+     ],
+     [
+      0.2,
+      0.06
+     ],
+     [
+      0.16,
+      0.04
+     ],
+     [
+      -0.2,
+      -0.02
+     ]
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    0.75,
+    0.5
+   ],
+   "expected": {
+    "status": "optimal",
+    "weights": [
+     0,
+     1
+    ],
+    "cvar": 0.02
+   }
+  },
+  {
+   "name": "scale-1e-15",
+   "source": "tests/fixtures/scale-regressions.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      2.4e-16,
+      8e-17
+     ],
+     [
+      2.0000000000000002e-16,
+      6e-17
+     ],
+     [
+      1.6e-16,
+      4e-17
+     ],
+     [
+      -2.0000000000000002e-16,
+      -2e-17
+     ]
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    0.75,
+    0.5
+   ],
+   "expected": {
+    "status": "optimal",
+    "weights": [
+     0,
+     1
+    ],
+    "cvar": 2e-17
+   }
+  },
+  {
+   "name": "scale-1e-12",
+   "source": "tests/fixtures/scale-regressions.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      2.4e-13,
+      8e-14
+     ],
+     [
+      2e-13,
+      6e-14
+     ],
+     [
+      1.6e-13,
+      4e-14
+     ],
+     [
+      -2e-13,
+      -2e-14
+     ]
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    0.75,
+    0.5
+   ],
+   "expected": {
+    "status": "optimal",
+    "weights": [
+     0,
+     1
+    ],
+    "cvar": 2e-14
+   }
+  },
+  {
+   "name": "scale-1e-08",
+   "source": "tests/fixtures/scale-regressions.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      2.4e-9,
+      8e-10
+     ],
+     [
+      2e-9,
+      6e-10
+     ],
+     [
+      1.6e-9,
+      4e-10
+     ],
+     [
+      -2e-9,
+      -2e-10
+     ]
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    0.75,
+    0.5
+   ],
+   "expected": {
+    "status": "optimal",
+    "weights": [
+     0,
+     1
+    ],
+    "cvar": 2e-10
+   }
+  },
+  {
+   "name": "scale-100000000.0",
+   "source": "tests/fixtures/scale-regressions.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      24000000,
+      8000000
+     ],
+     [
+      20000000,
+      6000000
+     ],
+     [
+      16000000,
+      4000000
+     ],
+     [
+      -20000000,
+      -2000000
+     ]
+    ],
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    0.75,
+    0.5
+   ],
+   "expected": {
+    "status": "optimal",
+    "weights": [
+     0,
+     1
+    ],
+    "cvar": 2000000
+   }
+  },
+  {
+   "name": "duplicate-asset-tie",
+   "source": "tests/fixtures/scale-regressions.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      0.1,
+      0.1
+     ],
+     [
+      -0.1,
+      -0.1
+     ]
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    0.75,
+    0.5
+   ],
+   "expected": {
+    "status": "optimal",
+    "solutionClass": "non_unique",
+    "expectedReturn": 0,
+    "cvar": 0.1
+   }
+  }
+ ]
+}

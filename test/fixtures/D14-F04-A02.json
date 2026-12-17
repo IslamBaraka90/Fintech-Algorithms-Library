@@ -1,0 +1,63 @@
+{
+ "cases": [
+  {
+   "name": "optimizer",
+   "source": "tests/fixtures/a02-transaction-cost-fixtures.json",
+   "args": [
+    [
+     0.08,
+     0.04,
+     0
+    ],
+    [
+     [
+      0.04,
+      0,
+      0
+     ],
+     [
+      0,
+      0.01,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    0.0005,
+    [
+     600,
+     400,
+     100
+    ],
+    [
+     0.001,
+     0.002,
+     0
+    ],
+    [
+     0.001,
+     0.002,
+     0
+    ],
+    {
+     "cashIndex": 2
+    }
+   ],
+   "expected": {
+    "status": "optimal",
+    "weights": [
+     957.3853839647959,
+     141.74071207539012,
+     0
+    ],
+    "directCost": 0.8739039598140157,
+    "objective": 62.95436762449867,
+    "budgetResidual": 0,
+    "cashBalance": 0
+   }
+  }
+ ]
+}

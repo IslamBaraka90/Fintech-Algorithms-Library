@@ -1,0 +1,128 @@
+{
+ "cases": [
+  {
+   "name": "canonical-three-asset",
+   "source": "tests/fixtures/a01-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     0.1,
+     0.2,
+     0.15
+    ]
+   ],
+   "expected": {
+    "normalizedInverseVolatilityScores": [
+     1,
+     0.5,
+     0.6666666666666666
+    ],
+    "weights": [
+     0.46153846153846156,
+     0.23076923076923078,
+     0.3076923076923077
+    ]
+   }
+  },
+  {
+   "name": "two-asset-anchor",
+   "source": "tests/fixtures/a01-core-fixtures.json",
+   "args": [
+    [
+     "low-vol",
+     "high-vol"
+    ],
+    [
+     0.1,
+     0.2
+    ]
+   ],
+   "expected": {
+    "normalizedInverseVolatilityScores": [
+     1,
+     0.5
+    ],
+    "weights": [
+     0.6666666666666666,
+     0.3333333333333333
+    ]
+   }
+  },
+  {
+   "name": "one-asset-core-boundary",
+   "source": "tests/fixtures/a01-core-fixtures.json",
+   "args": [
+    [
+     "only-asset"
+    ],
+    [
+     0.37
+    ]
+   ],
+   "expected": {
+    "normalizedInverseVolatilityScores": [
+     1
+    ],
+    "weights": [
+     1
+    ]
+   }
+  },
+  {
+   "name": "common-positive-scale-invariance",
+   "source": "tests/fixtures/a01-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     10,
+     20,
+     15
+    ]
+   ],
+   "expected": {
+    "normalizedInverseVolatilityScores": [
+     1,
+     0.5,
+     0.6666666666666666
+    ],
+    "weights": [
+     0.46153846153846156,
+     0.23076923076923078,
+     0.3076923076923077
+    ]
+   }
+  },
+  {
+   "name": "finite-denormal-range",
+   "source": "tests/fixtures/a01-core-fixtures.json",
+   "args": [
+    [
+     "tiny",
+     "twice-tiny"
+    ],
+    [
+     5e-324,
+     1e-323
+    ]
+   ],
+   "expected": {
+    "normalizedInverseVolatilityScores": [
+     1,
+     0.5
+    ],
+    "weights": [
+     0.6666666666666666,
+     0.3333333333333333
+    ]
+   }
+  }
+ ]
+}

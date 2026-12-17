@@ -1,0 +1,1258 @@
+{
+ "cases": [
+  {
+   "source": "datasets/shared-fixture.json",
+   "name": "v1.0-clone",
+   "args": [
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0",
+     "parent_version": null,
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    },
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0-clone",
+     "parent_version": "v1.0",
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    }
+   ],
+   "expected": {
+    "status": "unchanged",
+    "kinds": [],
+    "changeCount": 0
+   }
+  },
+  {
+   "source": "datasets/shared-fixture.json",
+   "name": "v1.1-add-sequence",
+   "args": [
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0",
+     "parent_version": null,
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    },
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.1",
+     "parent_version": "v1.0",
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      },
+      "sequence": {
+       "type": "integer",
+       "required": false,
+       "nullable": true,
+       "enum": null,
+       "unit": null,
+       "meaning": "Source sequence number"
+      }
+     }
+    }
+   ],
+   "expected": {
+    "status": "non_breaking",
+    "kinds": [
+     "field_added"
+    ],
+    "changeCount": 1
+   }
+  },
+  {
+   "source": "datasets/shared-fixture.json",
+   "name": "v1.2-remove-optional",
+   "args": [
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0",
+     "parent_version": null,
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    },
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.2",
+     "parent_version": "v1.0",
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      }
+     }
+    }
+   ],
+   "expected": {
+    "status": "review_required",
+    "kinds": [
+     "field_removed"
+    ],
+    "changeCount": 1
+   }
+  },
+  {
+   "source": "datasets/shared-fixture.json",
+   "name": "v2.0-remove-required",
+   "args": [
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0",
+     "parent_version": null,
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    },
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v2.0",
+     "parent_version": "v1.0",
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    }
+   ],
+   "expected": {
+    "status": "breaking",
+    "kinds": [
+     "field_removed"
+    ],
+    "changeCount": 1
+   }
+  },
+  {
+   "source": "datasets/shared-fixture.json",
+   "name": "v2.1-type-change",
+   "args": [
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0",
+     "parent_version": null,
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    },
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v2.1",
+     "parent_version": "v1.0",
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    }
+   ],
+   "expected": {
+    "status": "breaking",
+    "kinds": [
+     "type_changed"
+    ],
+    "changeCount": 1
+   }
+  },
+  {
+   "source": "datasets/shared-fixture.json",
+   "name": "v2.2-unit-change",
+   "args": [
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0",
+     "parent_version": null,
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    },
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v2.2",
+     "parent_version": "v1.0",
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "round lots",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    }
+   ],
+   "expected": {
+    "status": "breaking",
+    "kinds": [
+     "unit_changed"
+    ],
+    "changeCount": 1
+   }
+  },
+  {
+   "source": "datasets/shared-fixture.json",
+   "name": "v2.3-meaning-change",
+   "args": [
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0",
+     "parent_version": null,
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    },
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v2.3",
+     "parent_version": "v1.0",
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed notional value"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    }
+   ],
+   "expected": {
+    "status": "breaking",
+    "kinds": [
+     "meaning_changed"
+    ],
+    "changeCount": 1
+   }
+  },
+  {
+   "source": "datasets/shared-fixture.json",
+   "name": "v2.4-requiredness-change",
+   "args": [
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0",
+     "parent_version": null,
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    },
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v2.4",
+     "parent_version": "v1.0",
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": false,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    }
+   ],
+   "expected": {
+    "status": "breaking",
+    "kinds": [
+     "requiredness_changed"
+    ],
+    "changeCount": 1
+   }
+  },
+  {
+   "source": "datasets/shared-fixture.json",
+   "name": "v2.5-enum-addition",
+   "args": [
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0",
+     "parent_version": null,
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    },
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v2.5",
+     "parent_version": "v1.0",
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O",
+        "Z"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    }
+   ],
+   "expected": {
+    "status": "breaking",
+    "kinds": [
+     "enum_changed"
+    ],
+    "changeCount": 1
+   }
+  },
+  {
+   "source": "datasets/shared-fixture.json",
+   "name": "v2.6-enum-removal",
+   "args": [
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0",
+     "parent_version": null,
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    },
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v2.6",
+     "parent_version": "v1.0",
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " "
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    }
+   ],
+   "expected": {
+    "status": "review_required",
+    "kinds": [
+     "enum_changed"
+    ],
+    "changeCount": 1
+   }
+  },
+  {
+   "source": "datasets/shared-fixture.json",
+   "name": "v2.7-nullability-change",
+   "args": [
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0",
+     "parent_version": null,
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    },
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v2.7",
+     "parent_version": "v1.0",
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": true,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    }
+   ],
+   "expected": {
+    "status": "breaking",
+    "kinds": [
+     "nullability_changed"
+    ],
+    "changeCount": 1
+   }
+  },
+  {
+   "source": "datasets/shared-fixture.json",
+   "name": "v2.8-partial-spec",
+   "args": [
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0",
+     "parent_version": null,
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    },
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v2.8",
+     "parent_version": "v1.0",
+     "completeness": "partial",
+     "fields": {
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      }
+     }
+    }
+   ],
+   "expected": {
+    "status": "indeterminate",
+    "kinds": [
+     "spec_incomplete",
+     "field_presence_unknown",
+     "field_presence_unknown",
+     "field_presence_unknown"
+    ],
+    "changeCount": 4
+   }
+  },
+  {
+   "source": "datasets/shared-fixture.json",
+   "name": "v2.9-unknown-meaning",
+   "args": [
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v1.0",
+     "parent_version": null,
+     "completeness": "complete",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price"
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    },
+    {
+     "schema_id": "synthetic-trades",
+     "version": "v2.9",
+     "parent_version": "v1.0",
+     "completeness": "partial",
+     "fields": {
+      "symbol": {
+       "type": "string",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": null,
+       "meaning": "Instrument symbol under the declared venue symbology"
+      },
+      "price": {
+       "type": "number",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "USD per share",
+       "meaning": "Executed price",
+       "unknown_attributes": [
+        "meaning"
+       ]
+      },
+      "size": {
+       "type": "integer",
+       "required": true,
+       "nullable": false,
+       "enum": null,
+       "unit": "shares",
+       "meaning": "Executed quantity"
+      },
+      "sale_condition": {
+       "type": "string",
+       "required": false,
+       "nullable": true,
+       "enum": [
+        " ",
+        "O"
+       ],
+       "unit": null,
+       "meaning": "Synthetic sale-condition code"
+      }
+     }
+    }
+   ],
+   "expected": {
+    "status": "indeterminate",
+    "kinds": [
+     "spec_incomplete",
+     "attribute_unknown"
+    ],
+    "changeCount": 2
+   }
+  }
+ ]
+}

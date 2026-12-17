@@ -1,0 +1,247 @@
+{
+ "cases": [
+  {
+   "name": "quote age and heartbeat",
+   "source": "datasets/shared_fixture.json",
+   "args": [
+    [
+     {
+      "event_id": "E01",
+      "kind": "quote",
+      "source_event_ts": "2026-07-22T09:30:00.000Z",
+      "observed_ts": "2026-07-22T09:30:00.100Z",
+      "bid": 100,
+      "ask": 100.02,
+      "clock_sync_ok": true,
+      "session_id": "S1",
+      "session_state": "ACTIVE",
+      "activity_expected": true
+     },
+     {
+      "event_id": "E02",
+      "kind": "heartbeat",
+      "observed_ts": "2026-07-22T09:30:00.900Z",
+      "session_id": "S1",
+      "session_state": "ACTIVE",
+      "activity_expected": true
+     },
+     {
+      "event_id": "E03",
+      "kind": "check",
+      "observed_ts": "2026-07-22T09:30:01.200Z",
+      "session_id": "S1",
+      "session_state": "ACTIVE",
+      "activity_expected": true
+     },
+     {
+      "event_id": "E04",
+      "kind": "quote",
+      "source_event_ts": "2026-07-22T09:30:01.100Z",
+      "observed_ts": "2026-07-22T09:30:01.250Z",
+      "bid": 100,
+      "ask": 100.02,
+      "clock_sync_ok": true,
+      "session_id": "S1",
+      "session_state": "ACTIVE",
+      "activity_expected": true
+     },
+     {
+      "event_id": "E05",
+      "kind": "heartbeat",
+      "observed_ts": "2026-07-22T09:30:02.000Z",
+      "session_id": "S1",
+      "session_state": "ACTIVE",
+      "activity_expected": true
+     },
+     {
+      "event_id": "E06",
+      "kind": "check",
+      "observed_ts": "2026-07-22T09:30:02.450Z",
+      "session_id": "S1",
+      "session_state": "ACTIVE",
+      "activity_expected": true
+     },
+     {
+      "event_id": "E07",
+      "kind": "quote",
+      "source_event_ts": "2026-07-22T09:30:02.400Z",
+      "observed_ts": "2026-07-22T09:30:02.500Z",
+      "bid": 100,
+      "ask": 100.02,
+      "clock_sync_ok": true,
+      "session_id": "S1",
+      "session_state": "ACTIVE",
+      "activity_expected": true
+     },
+     {
+      "event_id": "E08",
+      "kind": "heartbeat",
+      "observed_ts": "2026-07-22T09:30:03.300Z",
+      "session_id": "S1",
+      "session_state": "ACTIVE",
+      "activity_expected": true
+     },
+     {
+      "event_id": "E09",
+      "kind": "check",
+      "observed_ts": "2026-07-22T09:30:03.500Z",
+      "session_id": "S1",
+      "session_state": "ACTIVE",
+      "activity_expected": true
+     },
+     {
+      "event_id": "E10",
+      "kind": "quote",
+      "source_event_ts": "2026-07-22T09:30:03.450Z",
+      "observed_ts": "2026-07-22T09:30:03.550Z",
+      "bid": 100.01,
+      "ask": 100.03,
+      "clock_sync_ok": true,
+      "session_id": "S1",
+      "session_state": "ACTIVE",
+      "activity_expected": true
+     },
+     {
+      "event_id": "E11",
+      "kind": "quote",
+      "source_event_ts": "2026-07-22T09:30:03.600Z",
+      "observed_ts": "2026-07-22T09:30:03.850Z",
+      "bid": 100.02,
+      "ask": 100.04,
+      "clock_sync_ok": true,
+      "session_id": "S1",
+      "session_state": "ACTIVE",
+      "activity_expected": true
+     },
+     {
+      "event_id": "E12",
+      "kind": "quote",
+      "source_event_ts": "2026-07-22T09:30:03.900Z",
+      "observed_ts": "2026-07-22T09:30:04.151Z",
+      "bid": 100.03,
+      "ask": 100.05,
+      "clock_sync_ok": true,
+      "session_id": "S1",
+      "session_state": "ACTIVE",
+      "activity_expected": true
+     }
+    ],
+    {
+     "max_source_event_age_ms": 1200,
+     "max_transport_age_ms": 250,
+     "unchanged_threshold_ms": 3000,
+     "heartbeat_timeout_ms": 1200
+    }
+   ],
+   "expected": [
+    {
+     "event_id": "E01",
+     "source_event_age_ms": 100,
+     "last_transport_age_ms": 100,
+     "unchanged_duration_ms": 0,
+     "heartbeat_age_ms": 0,
+     "reasons": []
+    },
+    {
+     "event_id": "E02",
+     "source_event_age_ms": 900,
+     "last_transport_age_ms": 100,
+     "unchanged_duration_ms": 800,
+     "heartbeat_age_ms": 0,
+     "reasons": []
+    },
+    {
+     "event_id": "E03",
+     "source_event_age_ms": 1200,
+     "last_transport_age_ms": 100,
+     "unchanged_duration_ms": 1100,
+     "heartbeat_age_ms": 300,
+     "reasons": []
+    },
+    {
+     "event_id": "E04",
+     "source_event_age_ms": 150,
+     "last_transport_age_ms": 150,
+     "unchanged_duration_ms": 1150,
+     "heartbeat_age_ms": 0,
+     "reasons": []
+    },
+    {
+     "event_id": "E05",
+     "source_event_age_ms": 900,
+     "last_transport_age_ms": 150,
+     "unchanged_duration_ms": 1900,
+     "heartbeat_age_ms": 0,
+     "reasons": []
+    },
+    {
+     "event_id": "E06",
+     "source_event_age_ms": 1350,
+     "last_transport_age_ms": 150,
+     "unchanged_duration_ms": 2350,
+     "heartbeat_age_ms": 450,
+     "reasons": [
+      "SOURCE_EVENT_AGE",
+      "BUSINESS_STALE"
+     ]
+    },
+    {
+     "event_id": "E07",
+     "source_event_age_ms": 100,
+     "last_transport_age_ms": 100,
+     "unchanged_duration_ms": 2400,
+     "heartbeat_age_ms": 0,
+     "reasons": []
+    },
+    {
+     "event_id": "E08",
+     "source_event_age_ms": 900,
+     "last_transport_age_ms": 100,
+     "unchanged_duration_ms": 3200,
+     "heartbeat_age_ms": 0,
+     "reasons": [
+      "UNCHANGED_DURATION",
+      "BUSINESS_STALE"
+     ]
+    },
+    {
+     "event_id": "E09",
+     "source_event_age_ms": 1100,
+     "last_transport_age_ms": 100,
+     "unchanged_duration_ms": 3400,
+     "heartbeat_age_ms": 200,
+     "reasons": [
+      "UNCHANGED_DURATION",
+      "BUSINESS_STALE"
+     ]
+    },
+    {
+     "event_id": "E10",
+     "source_event_age_ms": 100,
+     "last_transport_age_ms": 100,
+     "unchanged_duration_ms": 0,
+     "heartbeat_age_ms": 0,
+     "reasons": []
+    },
+    {
+     "event_id": "E11",
+     "source_event_age_ms": 250,
+     "last_transport_age_ms": 250,
+     "unchanged_duration_ms": 0,
+     "heartbeat_age_ms": 0,
+     "reasons": []
+    },
+    {
+     "event_id": "E12",
+     "source_event_age_ms": 251,
+     "last_transport_age_ms": 251,
+     "unchanged_duration_ms": 0,
+     "heartbeat_age_ms": 0,
+     "reasons": [
+      "TRANSPORT_AGE"
+     ]
+    }
+   ]
+  }
+ ]
+}

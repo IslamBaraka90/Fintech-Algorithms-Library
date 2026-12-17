@@ -1,0 +1,1231 @@
+{
+ "cases": [
+  {
+   "name": "toxicity-wave::100x10",
+   "source": "datasets/canonical-output.json",
+   "args": [
+    [
+     {
+      "id": "V001",
+      "event_time_ns": 0,
+      "buy_volume": 50,
+      "sell_volume": 50
+     },
+     {
+      "id": "V002",
+      "event_time_ns": 1000000,
+      "buy_volume": 54.59220119,
+      "sell_volume": 45.40779881
+     },
+     {
+      "id": "V003",
+      "event_time_ns": 2000000,
+      "buy_volume": 58.48528137,
+      "sell_volume": 41.51471863
+     },
+     {
+      "id": "V004",
+      "event_time_ns": 3000000,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561
+     },
+     {
+      "id": "V005",
+      "event_time_ns": 4000000,
+      "buy_volume": 62,
+      "sell_volume": 38
+     },
+     {
+      "id": "V006",
+      "event_time_ns": 5000000,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561
+     },
+     {
+      "id": "V007",
+      "event_time_ns": 6000000,
+      "buy_volume": 58.48528137,
+      "sell_volume": 41.51471863
+     },
+     {
+      "id": "V008",
+      "event_time_ns": 7000000,
+      "buy_volume": 54.59220119,
+      "sell_volume": 45.40779881
+     },
+     {
+      "id": "V009",
+      "event_time_ns": 8000000,
+      "buy_volume": 50,
+      "sell_volume": 50
+     },
+     {
+      "id": "V010",
+      "event_time_ns": 9000000,
+      "buy_volume": 45.40779881,
+      "sell_volume": 54.59220119
+     },
+     {
+      "id": "V011",
+      "event_time_ns": 10000000,
+      "buy_volume": 41.51471863,
+      "sell_volume": 58.48528137
+     },
+     {
+      "id": "V012",
+      "event_time_ns": 11000000,
+      "buy_volume": 38.91344561,
+      "sell_volume": 61.08655439
+     },
+     {
+      "id": "V013",
+      "event_time_ns": 12000000,
+      "buy_volume": 38,
+      "sell_volume": 62
+     },
+     {
+      "id": "V014",
+      "event_time_ns": 13000000,
+      "buy_volume": 38.91344561,
+      "sell_volume": 61.08655439
+     },
+     {
+      "id": "V015",
+      "event_time_ns": 14000000,
+      "buy_volume": 41.51471863,
+      "sell_volume": 58.48528137
+     },
+     {
+      "id": "V016",
+      "event_time_ns": 15000000,
+      "buy_volume": 45.40779881,
+      "sell_volume": 54.59220119
+     },
+     {
+      "id": "V017",
+      "event_time_ns": 16000000,
+      "buy_volume": 50,
+      "sell_volume": 50
+     },
+     {
+      "id": "V018",
+      "event_time_ns": 17000000,
+      "buy_volume": 54.59220119,
+      "sell_volume": 45.40779881
+     },
+     {
+      "id": "V019",
+      "event_time_ns": 18000000,
+      "buy_volume": 58.48528137,
+      "sell_volume": 41.51471863
+     },
+     {
+      "id": "V020",
+      "event_time_ns": 19000000,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561
+     },
+     {
+      "id": "V021",
+      "event_time_ns": 20000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V022",
+      "event_time_ns": 21000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V023",
+      "event_time_ns": 22000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V024",
+      "event_time_ns": 23000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V025",
+      "event_time_ns": 24000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V026",
+      "event_time_ns": 25000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V027",
+      "event_time_ns": 26000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V028",
+      "event_time_ns": 27000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V029",
+      "event_time_ns": 28000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V030",
+      "event_time_ns": 29000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V031",
+      "event_time_ns": 30000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V032",
+      "event_time_ns": 31000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V033",
+      "event_time_ns": 32000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V034",
+      "event_time_ns": 33000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V035",
+      "event_time_ns": 34000000,
+      "buy_volume": 93,
+      "sell_volume": 7
+     },
+     {
+      "id": "V036",
+      "event_time_ns": 35000000,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561
+     },
+     {
+      "id": "V037",
+      "event_time_ns": 36000000,
+      "buy_volume": 62,
+      "sell_volume": 38
+     },
+     {
+      "id": "V038",
+      "event_time_ns": 37000000,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561
+     },
+     {
+      "id": "V039",
+      "event_time_ns": 38000000,
+      "buy_volume": 58.48528137,
+      "sell_volume": 41.51471863
+     },
+     {
+      "id": "V040",
+      "event_time_ns": 39000000,
+      "buy_volume": 54.59220119,
+      "sell_volume": 45.40779881
+     },
+     {
+      "id": "V041",
+      "event_time_ns": 40000000,
+      "buy_volume": 50,
+      "sell_volume": 50
+     },
+     {
+      "id": "V042",
+      "event_time_ns": 41000000,
+      "buy_volume": 45.40779881,
+      "sell_volume": 54.59220119
+     },
+     {
+      "id": "V043",
+      "event_time_ns": 42000000,
+      "buy_volume": 41.51471863,
+      "sell_volume": 58.48528137
+     },
+     {
+      "id": "V044",
+      "event_time_ns": 43000000,
+      "buy_volume": 38.91344561,
+      "sell_volume": 61.08655439
+     },
+     {
+      "id": "V045",
+      "event_time_ns": 44000000,
+      "buy_volume": 38,
+      "sell_volume": 62
+     },
+     {
+      "id": "V046",
+      "event_time_ns": 45000000,
+      "buy_volume": 38.91344561,
+      "sell_volume": 61.08655439
+     },
+     {
+      "id": "V047",
+      "event_time_ns": 46000000,
+      "buy_volume": 41.51471863,
+      "sell_volume": 58.48528137
+     },
+     {
+      "id": "V048",
+      "event_time_ns": 47000000,
+      "buy_volume": 45.40779881,
+      "sell_volume": 54.59220119
+     },
+     {
+      "id": "V049",
+      "event_time_ns": 48000000,
+      "buy_volume": 50,
+      "sell_volume": 50
+     },
+     {
+      "id": "V050",
+      "event_time_ns": 49000000,
+      "buy_volume": 54.59220119,
+      "sell_volume": 45.40779881
+     },
+     {
+      "id": "V051",
+      "event_time_ns": 50000000,
+      "buy_volume": 58.48528137,
+      "sell_volume": 41.51471863
+     },
+     {
+      "id": "V052",
+      "event_time_ns": 51000000,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561
+     },
+     {
+      "id": "V053",
+      "event_time_ns": 52000000,
+      "buy_volume": 62,
+      "sell_volume": 38
+     },
+     {
+      "id": "V054",
+      "event_time_ns": 53000000,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561
+     },
+     {
+      "id": "V055",
+      "event_time_ns": 54000000,
+      "buy_volume": 58.48528137,
+      "sell_volume": 41.51471863
+     },
+     {
+      "id": "V056",
+      "event_time_ns": 55000000,
+      "buy_volume": 54.59220119,
+      "sell_volume": 45.40779881
+     },
+     {
+      "id": "V057",
+      "event_time_ns": 56000000,
+      "buy_volume": 50,
+      "sell_volume": 50
+     },
+     {
+      "id": "V058",
+      "event_time_ns": 57000000,
+      "buy_volume": 45.40779881,
+      "sell_volume": 54.59220119
+     },
+     {
+      "id": "V059",
+      "event_time_ns": 58000000,
+      "buy_volume": 41.51471863,
+      "sell_volume": 58.48528137
+     },
+     {
+      "id": "V060",
+      "event_time_ns": 59000000,
+      "buy_volume": 38.91344561,
+      "sell_volume": 61.08655439
+     }
+    ],
+    100,
+    10,
+    false
+   ],
+   "expected": {
+    "model": "volume-synchronized-probability-of-informed-trading",
+    "state": "estimated",
+    "bucket_volume": 100,
+    "window_buckets": 10,
+    "include_partial": false,
+    "input_event_count": 60,
+    "bucket_count": 60,
+    "dropped_partial_volume": 0,
+    "valid_vpin_count": 51,
+    "last_vpin": 0.1597998193,
+    "mean_vpin": 0.3604789898,
+    "max_vpin": 0.86,
+    "trace": [
+     {
+      "id": "V001",
+      "index": 0,
+      "buy_volume": 50,
+      "sell_volume": 50,
+      "total_volume": 100,
+      "absolute_imbalance": 0,
+      "imbalance_fraction": 0,
+      "source_event_index": 0,
+      "vpin": null,
+      "window_count": 1,
+      "side": "warm-up",
+      "reason": "insufficient-buckets"
+     },
+     {
+      "id": "V002",
+      "index": 1,
+      "buy_volume": 54.59220119,
+      "sell_volume": 45.40779881,
+      "total_volume": 100,
+      "absolute_imbalance": 9.18440238,
+      "imbalance_fraction": 0.0918440238,
+      "source_event_index": 1,
+      "vpin": null,
+      "window_count": 2,
+      "side": "warm-up",
+      "reason": "insufficient-buckets"
+     },
+     {
+      "id": "V003",
+      "index": 2,
+      "buy_volume": 58.48528137,
+      "sell_volume": 41.51471863,
+      "total_volume": 100,
+      "absolute_imbalance": 16.97056274,
+      "imbalance_fraction": 0.1697056274,
+      "source_event_index": 2,
+      "vpin": null,
+      "window_count": 3,
+      "side": "warm-up",
+      "reason": "insufficient-buckets"
+     },
+     {
+      "id": "V004",
+      "index": 3,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561,
+      "total_volume": 100,
+      "absolute_imbalance": 22.17310878,
+      "imbalance_fraction": 0.2217310878,
+      "source_event_index": 3,
+      "vpin": null,
+      "window_count": 4,
+      "side": "warm-up",
+      "reason": "insufficient-buckets"
+     },
+     {
+      "id": "V005",
+      "index": 4,
+      "buy_volume": 62,
+      "sell_volume": 38,
+      "total_volume": 100,
+      "absolute_imbalance": 24,
+      "imbalance_fraction": 0.24,
+      "source_event_index": 4,
+      "vpin": null,
+      "window_count": 5,
+      "side": "warm-up",
+      "reason": "insufficient-buckets"
+     },
+     {
+      "id": "V006",
+      "index": 5,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561,
+      "total_volume": 100,
+      "absolute_imbalance": 22.17310878,
+      "imbalance_fraction": 0.2217310878,
+      "source_event_index": 5,
+      "vpin": null,
+      "window_count": 6,
+      "side": "warm-up",
+      "reason": "insufficient-buckets"
+     },
+     {
+      "id": "V007",
+      "index": 6,
+      "buy_volume": 58.48528137,
+      "sell_volume": 41.51471863,
+      "total_volume": 100,
+      "absolute_imbalance": 16.97056274,
+      "imbalance_fraction": 0.1697056274,
+      "source_event_index": 6,
+      "vpin": null,
+      "window_count": 7,
+      "side": "warm-up",
+      "reason": "insufficient-buckets"
+     },
+     {
+      "id": "V008",
+      "index": 7,
+      "buy_volume": 54.59220119,
+      "sell_volume": 45.40779881,
+      "total_volume": 100,
+      "absolute_imbalance": 9.18440238,
+      "imbalance_fraction": 0.0918440238,
+      "source_event_index": 7,
+      "vpin": null,
+      "window_count": 8,
+      "side": "warm-up",
+      "reason": "insufficient-buckets"
+     },
+     {
+      "id": "V009",
+      "index": 8,
+      "buy_volume": 50,
+      "sell_volume": 50,
+      "total_volume": 100,
+      "absolute_imbalance": 0,
+      "imbalance_fraction": 0,
+      "source_event_index": 8,
+      "vpin": null,
+      "window_count": 9,
+      "side": "warm-up",
+      "reason": "insufficient-buckets"
+     },
+     {
+      "id": "V010",
+      "index": 9,
+      "buy_volume": 45.40779881,
+      "sell_volume": 54.59220119,
+      "total_volume": 100,
+      "absolute_imbalance": 9.18440238,
+      "imbalance_fraction": 0.0918440238,
+      "source_event_index": 9,
+      "vpin": 0.1298405502,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V011",
+      "index": 10,
+      "buy_volume": 41.51471863,
+      "sell_volume": 58.48528137,
+      "total_volume": 100,
+      "absolute_imbalance": 16.97056274,
+      "imbalance_fraction": 0.1697056274,
+      "source_event_index": 10,
+      "vpin": 0.1468111129,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V012",
+      "index": 11,
+      "buy_volume": 38.91344561,
+      "sell_volume": 61.08655439,
+      "total_volume": 100,
+      "absolute_imbalance": 22.17310878,
+      "imbalance_fraction": 0.2217310878,
+      "source_event_index": 11,
+      "vpin": 0.1597998193,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V013",
+      "index": 12,
+      "buy_volume": 38,
+      "sell_volume": 62,
+      "total_volume": 100,
+      "absolute_imbalance": 24,
+      "imbalance_fraction": 0.24,
+      "source_event_index": 12,
+      "vpin": 0.1668292566,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V014",
+      "index": 13,
+      "buy_volume": 38.91344561,
+      "sell_volume": 61.08655439,
+      "total_volume": 100,
+      "absolute_imbalance": 22.17310878,
+      "imbalance_fraction": 0.2217310878,
+      "source_event_index": 13,
+      "vpin": 0.1668292566,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V015",
+      "index": 14,
+      "buy_volume": 41.51471863,
+      "sell_volume": 58.48528137,
+      "total_volume": 100,
+      "absolute_imbalance": 16.97056274,
+      "imbalance_fraction": 0.1697056274,
+      "source_event_index": 14,
+      "vpin": 0.1597998193,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V016",
+      "index": 15,
+      "buy_volume": 45.40779881,
+      "sell_volume": 54.59220119,
+      "total_volume": 100,
+      "absolute_imbalance": 9.18440238,
+      "imbalance_fraction": 0.0918440238,
+      "source_event_index": 15,
+      "vpin": 0.1468111129,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V017",
+      "index": 16,
+      "buy_volume": 50,
+      "sell_volume": 50,
+      "total_volume": 100,
+      "absolute_imbalance": 0,
+      "imbalance_fraction": 0,
+      "source_event_index": 16,
+      "vpin": 0.1298405502,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V018",
+      "index": 17,
+      "buy_volume": 54.59220119,
+      "sell_volume": 45.40779881,
+      "total_volume": 100,
+      "absolute_imbalance": 9.18440238,
+      "imbalance_fraction": 0.0918440238,
+      "source_event_index": 17,
+      "vpin": 0.1298405502,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V019",
+      "index": 18,
+      "buy_volume": 58.48528137,
+      "sell_volume": 41.51471863,
+      "total_volume": 100,
+      "absolute_imbalance": 16.97056274,
+      "imbalance_fraction": 0.1697056274,
+      "source_event_index": 18,
+      "vpin": 0.1468111129,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V020",
+      "index": 19,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561,
+      "total_volume": 100,
+      "absolute_imbalance": 22.17310878,
+      "imbalance_fraction": 0.2217310878,
+      "source_event_index": 19,
+      "vpin": 0.1597998193,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V021",
+      "index": 20,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 20,
+      "vpin": 0.2288292566,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V022",
+      "index": 21,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 21,
+      "vpin": 0.2926561478,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V023",
+      "index": 22,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 22,
+      "vpin": 0.3546561478,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V024",
+      "index": 23,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 23,
+      "vpin": 0.418483039,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V025",
+      "index": 24,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 24,
+      "vpin": 0.4875124763,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V026",
+      "index": 25,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 25,
+      "vpin": 0.5643280739,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V027",
+      "index": 26,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 26,
+      "vpin": 0.6503280739,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V028",
+      "index": 27,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 27,
+      "vpin": 0.7271436715,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V029",
+      "index": 28,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 28,
+      "vpin": 0.7961731088,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V030",
+      "index": 29,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 29,
+      "vpin": 0.86,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V031",
+      "index": 30,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 30,
+      "vpin": 0.86,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V032",
+      "index": 31,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 31,
+      "vpin": 0.86,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V033",
+      "index": 32,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 32,
+      "vpin": 0.86,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V034",
+      "index": 33,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 33,
+      "vpin": 0.86,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V035",
+      "index": 34,
+      "buy_volume": 93,
+      "sell_volume": 7,
+      "total_volume": 100,
+      "absolute_imbalance": 86,
+      "imbalance_fraction": 0.86,
+      "source_event_index": 34,
+      "vpin": 0.86,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V036",
+      "index": 35,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561,
+      "total_volume": 100,
+      "absolute_imbalance": 22.17310878,
+      "imbalance_fraction": 0.2217310878,
+      "source_event_index": 35,
+      "vpin": 0.7961731088,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V037",
+      "index": 36,
+      "buy_volume": 62,
+      "sell_volume": 38,
+      "total_volume": 100,
+      "absolute_imbalance": 24,
+      "imbalance_fraction": 0.24,
+      "source_event_index": 36,
+      "vpin": 0.7341731088,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V038",
+      "index": 37,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561,
+      "total_volume": 100,
+      "absolute_imbalance": 22.17310878,
+      "imbalance_fraction": 0.2217310878,
+      "source_event_index": 37,
+      "vpin": 0.6703462176,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V039",
+      "index": 38,
+      "buy_volume": 58.48528137,
+      "sell_volume": 41.51471863,
+      "total_volume": 100,
+      "absolute_imbalance": 16.97056274,
+      "imbalance_fraction": 0.1697056274,
+      "source_event_index": 38,
+      "vpin": 0.6013167803,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V040",
+      "index": 39,
+      "buy_volume": 54.59220119,
+      "sell_volume": 45.40779881,
+      "total_volume": 100,
+      "absolute_imbalance": 9.18440238,
+      "imbalance_fraction": 0.0918440238,
+      "source_event_index": 39,
+      "vpin": 0.5245011827,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V041",
+      "index": 40,
+      "buy_volume": 50,
+      "sell_volume": 50,
+      "total_volume": 100,
+      "absolute_imbalance": 0,
+      "imbalance_fraction": 0,
+      "source_event_index": 40,
+      "vpin": 0.4385011827,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V042",
+      "index": 41,
+      "buy_volume": 45.40779881,
+      "sell_volume": 54.59220119,
+      "total_volume": 100,
+      "absolute_imbalance": 9.18440238,
+      "imbalance_fraction": 0.0918440238,
+      "source_event_index": 41,
+      "vpin": 0.3616855851,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V043",
+      "index": 42,
+      "buy_volume": 41.51471863,
+      "sell_volume": 58.48528137,
+      "total_volume": 100,
+      "absolute_imbalance": 16.97056274,
+      "imbalance_fraction": 0.1697056274,
+      "source_event_index": 42,
+      "vpin": 0.2926561478,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V044",
+      "index": 43,
+      "buy_volume": 38.91344561,
+      "sell_volume": 61.08655439,
+      "total_volume": 100,
+      "absolute_imbalance": 22.17310878,
+      "imbalance_fraction": 0.2217310878,
+      "source_event_index": 43,
+      "vpin": 0.2288292566,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V045",
+      "index": 44,
+      "buy_volume": 38,
+      "sell_volume": 62,
+      "total_volume": 100,
+      "absolute_imbalance": 24,
+      "imbalance_fraction": 0.24,
+      "source_event_index": 44,
+      "vpin": 0.1668292566,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V046",
+      "index": 45,
+      "buy_volume": 38.91344561,
+      "sell_volume": 61.08655439,
+      "total_volume": 100,
+      "absolute_imbalance": 22.17310878,
+      "imbalance_fraction": 0.2217310878,
+      "source_event_index": 45,
+      "vpin": 0.1668292566,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V047",
+      "index": 46,
+      "buy_volume": 41.51471863,
+      "sell_volume": 58.48528137,
+      "total_volume": 100,
+      "absolute_imbalance": 16.97056274,
+      "imbalance_fraction": 0.1697056274,
+      "source_event_index": 46,
+      "vpin": 0.1597998193,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V048",
+      "index": 47,
+      "buy_volume": 45.40779881,
+      "sell_volume": 54.59220119,
+      "total_volume": 100,
+      "absolute_imbalance": 9.18440238,
+      "imbalance_fraction": 0.0918440238,
+      "source_event_index": 47,
+      "vpin": 0.1468111129,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V049",
+      "index": 48,
+      "buy_volume": 50,
+      "sell_volume": 50,
+      "total_volume": 100,
+      "absolute_imbalance": 0,
+      "imbalance_fraction": 0,
+      "source_event_index": 48,
+      "vpin": 0.1298405502,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V050",
+      "index": 49,
+      "buy_volume": 54.59220119,
+      "sell_volume": 45.40779881,
+      "total_volume": 100,
+      "absolute_imbalance": 9.18440238,
+      "imbalance_fraction": 0.0918440238,
+      "source_event_index": 49,
+      "vpin": 0.1298405502,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V051",
+      "index": 50,
+      "buy_volume": 58.48528137,
+      "sell_volume": 41.51471863,
+      "total_volume": 100,
+      "absolute_imbalance": 16.97056274,
+      "imbalance_fraction": 0.1697056274,
+      "source_event_index": 50,
+      "vpin": 0.1468111129,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V052",
+      "index": 51,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561,
+      "total_volume": 100,
+      "absolute_imbalance": 22.17310878,
+      "imbalance_fraction": 0.2217310878,
+      "source_event_index": 51,
+      "vpin": 0.1597998193,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V053",
+      "index": 52,
+      "buy_volume": 62,
+      "sell_volume": 38,
+      "total_volume": 100,
+      "absolute_imbalance": 24,
+      "imbalance_fraction": 0.24,
+      "source_event_index": 52,
+      "vpin": 0.1668292566,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V054",
+      "index": 53,
+      "buy_volume": 61.08655439,
+      "sell_volume": 38.91344561,
+      "total_volume": 100,
+      "absolute_imbalance": 22.17310878,
+      "imbalance_fraction": 0.2217310878,
+      "source_event_index": 53,
+      "vpin": 0.1668292566,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V055",
+      "index": 54,
+      "buy_volume": 58.48528137,
+      "sell_volume": 41.51471863,
+      "total_volume": 100,
+      "absolute_imbalance": 16.97056274,
+      "imbalance_fraction": 0.1697056274,
+      "source_event_index": 54,
+      "vpin": 0.1597998193,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V056",
+      "index": 55,
+      "buy_volume": 54.59220119,
+      "sell_volume": 45.40779881,
+      "total_volume": 100,
+      "absolute_imbalance": 9.18440238,
+      "imbalance_fraction": 0.0918440238,
+      "source_event_index": 55,
+      "vpin": 0.1468111129,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V057",
+      "index": 56,
+      "buy_volume": 50,
+      "sell_volume": 50,
+      "total_volume": 100,
+      "absolute_imbalance": 0,
+      "imbalance_fraction": 0,
+      "source_event_index": 56,
+      "vpin": 0.1298405502,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V058",
+      "index": 57,
+      "buy_volume": 45.40779881,
+      "sell_volume": 54.59220119,
+      "total_volume": 100,
+      "absolute_imbalance": 9.18440238,
+      "imbalance_fraction": 0.0918440238,
+      "source_event_index": 57,
+      "vpin": 0.1298405502,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V059",
+      "index": 58,
+      "buy_volume": 41.51471863,
+      "sell_volume": 58.48528137,
+      "total_volume": 100,
+      "absolute_imbalance": 16.97056274,
+      "imbalance_fraction": 0.1697056274,
+      "source_event_index": 58,
+      "vpin": 0.1468111129,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     },
+     {
+      "id": "V060",
+      "index": 59,
+      "buy_volume": 38.91344561,
+      "sell_volume": 61.08655439,
+      "total_volume": 100,
+      "absolute_imbalance": 22.17310878,
+      "imbalance_fraction": 0.2217310878,
+      "source_event_index": 59,
+      "vpin": 0.1597998193,
+      "window_count": 10,
+      "side": "ready",
+      "reason": "rolling-volume-imbalance"
+     }
+    ]
+   }
+  }
+ ]
+}

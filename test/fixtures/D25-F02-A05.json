@@ -1,0 +1,1274 @@
+{
+ "cases": [
+  {
+   "name": "insurance-needed/full-recovery",
+   "source": "datasets/canonical-output.json",
+   "args": [
+    {
+     "debt_value": 10000,
+     "collateral_sale_proceeds": 7000,
+     "protocol_reserve": 1000,
+     "insurance_fund": 2500,
+     "backstop_capacity": 1000
+    },
+    {
+     "collateral_recovery_rate": 1,
+     "backstop_enabled": true
+    }
+   ],
+   "expected": {
+    "debt_value": 10000,
+    "effective_collateral_proceeds": 7000,
+    "total_buffer_capacity": 4500,
+    "covered_debt": 10000,
+    "uncovered_bad_debt": 0,
+    "coverage_fraction": 1,
+    "backstop_enabled": true,
+    "ledger": [
+     {
+      "layer": "collateral-recovery",
+      "available_capacity": 7000,
+      "absorbed": 7000,
+      "remaining_debt": 3000,
+      "cumulative_absorbed": 7000
+     },
+     {
+      "layer": "protocol-reserve",
+      "available_capacity": 1000,
+      "absorbed": 1000,
+      "remaining_debt": 2000,
+      "cumulative_absorbed": 8000
+     },
+     {
+      "layer": "insurance-fund",
+      "available_capacity": 2500,
+      "absorbed": 2000,
+      "remaining_debt": 0,
+      "cumulative_absorbed": 10000
+     },
+     {
+      "layer": "backstop",
+      "available_capacity": 1000,
+      "absorbed": 0,
+      "remaining_debt": 0,
+      "cumulative_absorbed": 10000
+     },
+     {
+      "layer": "uncovered-bad-debt",
+      "available_capacity": null,
+      "absorbed": 0,
+      "remaining_debt": 0,
+      "cumulative_absorbed": 10000
+     }
+    ],
+    "trace": [
+     {
+      "collateral_proceeds_multiplier": 0,
+      "covered_debt": 4500,
+      "uncovered_bad_debt": 5500
+     },
+     {
+      "collateral_proceeds_multiplier": 0.005,
+      "covered_debt": 4535,
+      "uncovered_bad_debt": 5465
+     },
+     {
+      "collateral_proceeds_multiplier": 0.01,
+      "covered_debt": 4570,
+      "uncovered_bad_debt": 5430
+     },
+     {
+      "collateral_proceeds_multiplier": 0.015,
+      "covered_debt": 4605,
+      "uncovered_bad_debt": 5395
+     },
+     {
+      "collateral_proceeds_multiplier": 0.02,
+      "covered_debt": 4640,
+      "uncovered_bad_debt": 5360
+     },
+     {
+      "collateral_proceeds_multiplier": 0.025,
+      "covered_debt": 4675,
+      "uncovered_bad_debt": 5325
+     },
+     {
+      "collateral_proceeds_multiplier": 0.03,
+      "covered_debt": 4710,
+      "uncovered_bad_debt": 5290
+     },
+     {
+      "collateral_proceeds_multiplier": 0.035,
+      "covered_debt": 4745,
+      "uncovered_bad_debt": 5255
+     },
+     {
+      "collateral_proceeds_multiplier": 0.04,
+      "covered_debt": 4780,
+      "uncovered_bad_debt": 5220
+     },
+     {
+      "collateral_proceeds_multiplier": 0.045,
+      "covered_debt": 4815,
+      "uncovered_bad_debt": 5185
+     },
+     {
+      "collateral_proceeds_multiplier": 0.05,
+      "covered_debt": 4850,
+      "uncovered_bad_debt": 5150
+     },
+     {
+      "collateral_proceeds_multiplier": 0.055,
+      "covered_debt": 4885,
+      "uncovered_bad_debt": 5115
+     },
+     {
+      "collateral_proceeds_multiplier": 0.06,
+      "covered_debt": 4920,
+      "uncovered_bad_debt": 5080
+     },
+     {
+      "collateral_proceeds_multiplier": 0.065,
+      "covered_debt": 4955,
+      "uncovered_bad_debt": 5045
+     },
+     {
+      "collateral_proceeds_multiplier": 0.07,
+      "covered_debt": 4990,
+      "uncovered_bad_debt": 5010
+     },
+     {
+      "collateral_proceeds_multiplier": 0.075,
+      "covered_debt": 5025,
+      "uncovered_bad_debt": 4975
+     },
+     {
+      "collateral_proceeds_multiplier": 0.08,
+      "covered_debt": 5060,
+      "uncovered_bad_debt": 4940
+     },
+     {
+      "collateral_proceeds_multiplier": 0.085,
+      "covered_debt": 5095,
+      "uncovered_bad_debt": 4905
+     },
+     {
+      "collateral_proceeds_multiplier": 0.09,
+      "covered_debt": 5130,
+      "uncovered_bad_debt": 4870
+     },
+     {
+      "collateral_proceeds_multiplier": 0.095,
+      "covered_debt": 5165,
+      "uncovered_bad_debt": 4835
+     },
+     {
+      "collateral_proceeds_multiplier": 0.1,
+      "covered_debt": 5200,
+      "uncovered_bad_debt": 4800
+     },
+     {
+      "collateral_proceeds_multiplier": 0.105,
+      "covered_debt": 5235,
+      "uncovered_bad_debt": 4765
+     },
+     {
+      "collateral_proceeds_multiplier": 0.11,
+      "covered_debt": 5270,
+      "uncovered_bad_debt": 4730
+     },
+     {
+      "collateral_proceeds_multiplier": 0.115,
+      "covered_debt": 5305,
+      "uncovered_bad_debt": 4695
+     },
+     {
+      "collateral_proceeds_multiplier": 0.12,
+      "covered_debt": 5340,
+      "uncovered_bad_debt": 4660
+     },
+     {
+      "collateral_proceeds_multiplier": 0.125,
+      "covered_debt": 5375,
+      "uncovered_bad_debt": 4625
+     },
+     {
+      "collateral_proceeds_multiplier": 0.13,
+      "covered_debt": 5410,
+      "uncovered_bad_debt": 4590
+     },
+     {
+      "collateral_proceeds_multiplier": 0.135,
+      "covered_debt": 5445,
+      "uncovered_bad_debt": 4555
+     },
+     {
+      "collateral_proceeds_multiplier": 0.14,
+      "covered_debt": 5480,
+      "uncovered_bad_debt": 4520
+     },
+     {
+      "collateral_proceeds_multiplier": 0.145,
+      "covered_debt": 5515,
+      "uncovered_bad_debt": 4485
+     },
+     {
+      "collateral_proceeds_multiplier": 0.15,
+      "covered_debt": 5550,
+      "uncovered_bad_debt": 4450
+     },
+     {
+      "collateral_proceeds_multiplier": 0.155,
+      "covered_debt": 5585,
+      "uncovered_bad_debt": 4415
+     },
+     {
+      "collateral_proceeds_multiplier": 0.16,
+      "covered_debt": 5620,
+      "uncovered_bad_debt": 4380
+     },
+     {
+      "collateral_proceeds_multiplier": 0.165,
+      "covered_debt": 5655,
+      "uncovered_bad_debt": 4345
+     },
+     {
+      "collateral_proceeds_multiplier": 0.17,
+      "covered_debt": 5690,
+      "uncovered_bad_debt": 4310
+     },
+     {
+      "collateral_proceeds_multiplier": 0.175,
+      "covered_debt": 5725,
+      "uncovered_bad_debt": 4275
+     },
+     {
+      "collateral_proceeds_multiplier": 0.18,
+      "covered_debt": 5760,
+      "uncovered_bad_debt": 4240
+     },
+     {
+      "collateral_proceeds_multiplier": 0.185,
+      "covered_debt": 5795,
+      "uncovered_bad_debt": 4205
+     },
+     {
+      "collateral_proceeds_multiplier": 0.19,
+      "covered_debt": 5830,
+      "uncovered_bad_debt": 4170
+     },
+     {
+      "collateral_proceeds_multiplier": 0.195,
+      "covered_debt": 5865,
+      "uncovered_bad_debt": 4135
+     },
+     {
+      "collateral_proceeds_multiplier": 0.2,
+      "covered_debt": 5900,
+      "uncovered_bad_debt": 4100
+     },
+     {
+      "collateral_proceeds_multiplier": 0.205,
+      "covered_debt": 5935,
+      "uncovered_bad_debt": 4065
+     },
+     {
+      "collateral_proceeds_multiplier": 0.21,
+      "covered_debt": 5970,
+      "uncovered_bad_debt": 4030
+     },
+     {
+      "collateral_proceeds_multiplier": 0.215,
+      "covered_debt": 6005,
+      "uncovered_bad_debt": 3995
+     },
+     {
+      "collateral_proceeds_multiplier": 0.22,
+      "covered_debt": 6040,
+      "uncovered_bad_debt": 3960
+     },
+     {
+      "collateral_proceeds_multiplier": 0.225,
+      "covered_debt": 6075,
+      "uncovered_bad_debt": 3925
+     },
+     {
+      "collateral_proceeds_multiplier": 0.23,
+      "covered_debt": 6110,
+      "uncovered_bad_debt": 3890
+     },
+     {
+      "collateral_proceeds_multiplier": 0.235,
+      "covered_debt": 6145,
+      "uncovered_bad_debt": 3855
+     },
+     {
+      "collateral_proceeds_multiplier": 0.24,
+      "covered_debt": 6180,
+      "uncovered_bad_debt": 3820
+     },
+     {
+      "collateral_proceeds_multiplier": 0.245,
+      "covered_debt": 6215,
+      "uncovered_bad_debt": 3785
+     },
+     {
+      "collateral_proceeds_multiplier": 0.25,
+      "covered_debt": 6250,
+      "uncovered_bad_debt": 3750
+     },
+     {
+      "collateral_proceeds_multiplier": 0.255,
+      "covered_debt": 6285,
+      "uncovered_bad_debt": 3715
+     },
+     {
+      "collateral_proceeds_multiplier": 0.26,
+      "covered_debt": 6320,
+      "uncovered_bad_debt": 3680
+     },
+     {
+      "collateral_proceeds_multiplier": 0.265,
+      "covered_debt": 6355,
+      "uncovered_bad_debt": 3645
+     },
+     {
+      "collateral_proceeds_multiplier": 0.27,
+      "covered_debt": 6390,
+      "uncovered_bad_debt": 3610
+     },
+     {
+      "collateral_proceeds_multiplier": 0.275,
+      "covered_debt": 6425,
+      "uncovered_bad_debt": 3575
+     },
+     {
+      "collateral_proceeds_multiplier": 0.28,
+      "covered_debt": 6460,
+      "uncovered_bad_debt": 3540
+     },
+     {
+      "collateral_proceeds_multiplier": 0.285,
+      "covered_debt": 6495,
+      "uncovered_bad_debt": 3505
+     },
+     {
+      "collateral_proceeds_multiplier": 0.29,
+      "covered_debt": 6530,
+      "uncovered_bad_debt": 3470
+     },
+     {
+      "collateral_proceeds_multiplier": 0.295,
+      "covered_debt": 6565,
+      "uncovered_bad_debt": 3435
+     },
+     {
+      "collateral_proceeds_multiplier": 0.3,
+      "covered_debt": 6600,
+      "uncovered_bad_debt": 3400
+     },
+     {
+      "collateral_proceeds_multiplier": 0.305,
+      "covered_debt": 6635,
+      "uncovered_bad_debt": 3365
+     },
+     {
+      "collateral_proceeds_multiplier": 0.31,
+      "covered_debt": 6670,
+      "uncovered_bad_debt": 3330
+     },
+     {
+      "collateral_proceeds_multiplier": 0.315,
+      "covered_debt": 6705,
+      "uncovered_bad_debt": 3295
+     },
+     {
+      "collateral_proceeds_multiplier": 0.32,
+      "covered_debt": 6740,
+      "uncovered_bad_debt": 3260
+     },
+     {
+      "collateral_proceeds_multiplier": 0.325,
+      "covered_debt": 6775,
+      "uncovered_bad_debt": 3225
+     },
+     {
+      "collateral_proceeds_multiplier": 0.33,
+      "covered_debt": 6810,
+      "uncovered_bad_debt": 3190
+     },
+     {
+      "collateral_proceeds_multiplier": 0.335,
+      "covered_debt": 6845,
+      "uncovered_bad_debt": 3155
+     },
+     {
+      "collateral_proceeds_multiplier": 0.34,
+      "covered_debt": 6880,
+      "uncovered_bad_debt": 3120
+     },
+     {
+      "collateral_proceeds_multiplier": 0.345,
+      "covered_debt": 6915,
+      "uncovered_bad_debt": 3085
+     },
+     {
+      "collateral_proceeds_multiplier": 0.35,
+      "covered_debt": 6950,
+      "uncovered_bad_debt": 3050
+     },
+     {
+      "collateral_proceeds_multiplier": 0.355,
+      "covered_debt": 6985,
+      "uncovered_bad_debt": 3015
+     },
+     {
+      "collateral_proceeds_multiplier": 0.36,
+      "covered_debt": 7020,
+      "uncovered_bad_debt": 2980
+     },
+     {
+      "collateral_proceeds_multiplier": 0.365,
+      "covered_debt": 7055,
+      "uncovered_bad_debt": 2945
+     },
+     {
+      "collateral_proceeds_multiplier": 0.37,
+      "covered_debt": 7090,
+      "uncovered_bad_debt": 2910
+     },
+     {
+      "collateral_proceeds_multiplier": 0.375,
+      "covered_debt": 7125,
+      "uncovered_bad_debt": 2875
+     },
+     {
+      "collateral_proceeds_multiplier": 0.38,
+      "covered_debt": 7160,
+      "uncovered_bad_debt": 2840
+     },
+     {
+      "collateral_proceeds_multiplier": 0.385,
+      "covered_debt": 7195,
+      "uncovered_bad_debt": 2805
+     },
+     {
+      "collateral_proceeds_multiplier": 0.39,
+      "covered_debt": 7230,
+      "uncovered_bad_debt": 2770
+     },
+     {
+      "collateral_proceeds_multiplier": 0.395,
+      "covered_debt": 7265,
+      "uncovered_bad_debt": 2735
+     },
+     {
+      "collateral_proceeds_multiplier": 0.4,
+      "covered_debt": 7300,
+      "uncovered_bad_debt": 2700
+     },
+     {
+      "collateral_proceeds_multiplier": 0.405,
+      "covered_debt": 7335,
+      "uncovered_bad_debt": 2665
+     },
+     {
+      "collateral_proceeds_multiplier": 0.41,
+      "covered_debt": 7370,
+      "uncovered_bad_debt": 2630
+     },
+     {
+      "collateral_proceeds_multiplier": 0.415,
+      "covered_debt": 7405,
+      "uncovered_bad_debt": 2595
+     },
+     {
+      "collateral_proceeds_multiplier": 0.42,
+      "covered_debt": 7440,
+      "uncovered_bad_debt": 2560
+     },
+     {
+      "collateral_proceeds_multiplier": 0.425,
+      "covered_debt": 7475,
+      "uncovered_bad_debt": 2525
+     },
+     {
+      "collateral_proceeds_multiplier": 0.43,
+      "covered_debt": 7510,
+      "uncovered_bad_debt": 2490
+     },
+     {
+      "collateral_proceeds_multiplier": 0.435,
+      "covered_debt": 7545,
+      "uncovered_bad_debt": 2455
+     },
+     {
+      "collateral_proceeds_multiplier": 0.44,
+      "covered_debt": 7580,
+      "uncovered_bad_debt": 2420
+     },
+     {
+      "collateral_proceeds_multiplier": 0.445,
+      "covered_debt": 7615,
+      "uncovered_bad_debt": 2385
+     },
+     {
+      "collateral_proceeds_multiplier": 0.45,
+      "covered_debt": 7650,
+      "uncovered_bad_debt": 2350
+     },
+     {
+      "collateral_proceeds_multiplier": 0.455,
+      "covered_debt": 7685,
+      "uncovered_bad_debt": 2315
+     },
+     {
+      "collateral_proceeds_multiplier": 0.46,
+      "covered_debt": 7720,
+      "uncovered_bad_debt": 2280
+     },
+     {
+      "collateral_proceeds_multiplier": 0.465,
+      "covered_debt": 7755,
+      "uncovered_bad_debt": 2245
+     },
+     {
+      "collateral_proceeds_multiplier": 0.47,
+      "covered_debt": 7790,
+      "uncovered_bad_debt": 2210
+     },
+     {
+      "collateral_proceeds_multiplier": 0.475,
+      "covered_debt": 7825,
+      "uncovered_bad_debt": 2175
+     },
+     {
+      "collateral_proceeds_multiplier": 0.48,
+      "covered_debt": 7860,
+      "uncovered_bad_debt": 2140
+     },
+     {
+      "collateral_proceeds_multiplier": 0.485,
+      "covered_debt": 7895,
+      "uncovered_bad_debt": 2105
+     },
+     {
+      "collateral_proceeds_multiplier": 0.49,
+      "covered_debt": 7930,
+      "uncovered_bad_debt": 2070
+     },
+     {
+      "collateral_proceeds_multiplier": 0.495,
+      "covered_debt": 7965,
+      "uncovered_bad_debt": 2035
+     },
+     {
+      "collateral_proceeds_multiplier": 0.5,
+      "covered_debt": 8000,
+      "uncovered_bad_debt": 2000
+     },
+     {
+      "collateral_proceeds_multiplier": 0.505,
+      "covered_debt": 8035,
+      "uncovered_bad_debt": 1965
+     },
+     {
+      "collateral_proceeds_multiplier": 0.51,
+      "covered_debt": 8070,
+      "uncovered_bad_debt": 1930
+     },
+     {
+      "collateral_proceeds_multiplier": 0.515,
+      "covered_debt": 8105,
+      "uncovered_bad_debt": 1895
+     },
+     {
+      "collateral_proceeds_multiplier": 0.52,
+      "covered_debt": 8140,
+      "uncovered_bad_debt": 1860
+     },
+     {
+      "collateral_proceeds_multiplier": 0.525,
+      "covered_debt": 8175,
+      "uncovered_bad_debt": 1825
+     },
+     {
+      "collateral_proceeds_multiplier": 0.53,
+      "covered_debt": 8210,
+      "uncovered_bad_debt": 1790
+     },
+     {
+      "collateral_proceeds_multiplier": 0.535,
+      "covered_debt": 8245,
+      "uncovered_bad_debt": 1755
+     },
+     {
+      "collateral_proceeds_multiplier": 0.54,
+      "covered_debt": 8280,
+      "uncovered_bad_debt": 1720
+     },
+     {
+      "collateral_proceeds_multiplier": 0.545,
+      "covered_debt": 8315,
+      "uncovered_bad_debt": 1685
+     },
+     {
+      "collateral_proceeds_multiplier": 0.55,
+      "covered_debt": 8350,
+      "uncovered_bad_debt": 1650
+     },
+     {
+      "collateral_proceeds_multiplier": 0.555,
+      "covered_debt": 8385,
+      "uncovered_bad_debt": 1615
+     },
+     {
+      "collateral_proceeds_multiplier": 0.56,
+      "covered_debt": 8420,
+      "uncovered_bad_debt": 1580
+     },
+     {
+      "collateral_proceeds_multiplier": 0.565,
+      "covered_debt": 8455,
+      "uncovered_bad_debt": 1545
+     },
+     {
+      "collateral_proceeds_multiplier": 0.57,
+      "covered_debt": 8490,
+      "uncovered_bad_debt": 1510
+     },
+     {
+      "collateral_proceeds_multiplier": 0.575,
+      "covered_debt": 8525,
+      "uncovered_bad_debt": 1475
+     },
+     {
+      "collateral_proceeds_multiplier": 0.58,
+      "covered_debt": 8560,
+      "uncovered_bad_debt": 1440
+     },
+     {
+      "collateral_proceeds_multiplier": 0.585,
+      "covered_debt": 8595,
+      "uncovered_bad_debt": 1405
+     },
+     {
+      "collateral_proceeds_multiplier": 0.59,
+      "covered_debt": 8630,
+      "uncovered_bad_debt": 1370
+     },
+     {
+      "collateral_proceeds_multiplier": 0.595,
+      "covered_debt": 8665,
+      "uncovered_bad_debt": 1335
+     },
+     {
+      "collateral_proceeds_multiplier": 0.6,
+      "covered_debt": 8700,
+      "uncovered_bad_debt": 1300
+     },
+     {
+      "collateral_proceeds_multiplier": 0.605,
+      "covered_debt": 8735,
+      "uncovered_bad_debt": 1265
+     },
+     {
+      "collateral_proceeds_multiplier": 0.61,
+      "covered_debt": 8770,
+      "uncovered_bad_debt": 1230
+     },
+     {
+      "collateral_proceeds_multiplier": 0.615,
+      "covered_debt": 8805,
+      "uncovered_bad_debt": 1195
+     },
+     {
+      "collateral_proceeds_multiplier": 0.62,
+      "covered_debt": 8840,
+      "uncovered_bad_debt": 1160
+     },
+     {
+      "collateral_proceeds_multiplier": 0.625,
+      "covered_debt": 8875,
+      "uncovered_bad_debt": 1125
+     },
+     {
+      "collateral_proceeds_multiplier": 0.63,
+      "covered_debt": 8910,
+      "uncovered_bad_debt": 1090
+     },
+     {
+      "collateral_proceeds_multiplier": 0.635,
+      "covered_debt": 8945,
+      "uncovered_bad_debt": 1055
+     },
+     {
+      "collateral_proceeds_multiplier": 0.64,
+      "covered_debt": 8980,
+      "uncovered_bad_debt": 1020
+     },
+     {
+      "collateral_proceeds_multiplier": 0.645,
+      "covered_debt": 9015,
+      "uncovered_bad_debt": 985
+     },
+     {
+      "collateral_proceeds_multiplier": 0.65,
+      "covered_debt": 9050,
+      "uncovered_bad_debt": 950
+     },
+     {
+      "collateral_proceeds_multiplier": 0.655,
+      "covered_debt": 9085,
+      "uncovered_bad_debt": 915
+     },
+     {
+      "collateral_proceeds_multiplier": 0.66,
+      "covered_debt": 9120,
+      "uncovered_bad_debt": 880
+     },
+     {
+      "collateral_proceeds_multiplier": 0.665,
+      "covered_debt": 9155,
+      "uncovered_bad_debt": 845
+     },
+     {
+      "collateral_proceeds_multiplier": 0.67,
+      "covered_debt": 9190,
+      "uncovered_bad_debt": 810
+     },
+     {
+      "collateral_proceeds_multiplier": 0.675,
+      "covered_debt": 9225,
+      "uncovered_bad_debt": 775
+     },
+     {
+      "collateral_proceeds_multiplier": 0.68,
+      "covered_debt": 9260,
+      "uncovered_bad_debt": 740
+     },
+     {
+      "collateral_proceeds_multiplier": 0.685,
+      "covered_debt": 9295,
+      "uncovered_bad_debt": 705
+     },
+     {
+      "collateral_proceeds_multiplier": 0.69,
+      "covered_debt": 9330,
+      "uncovered_bad_debt": 670
+     },
+     {
+      "collateral_proceeds_multiplier": 0.695,
+      "covered_debt": 9365,
+      "uncovered_bad_debt": 635
+     },
+     {
+      "collateral_proceeds_multiplier": 0.7,
+      "covered_debt": 9400,
+      "uncovered_bad_debt": 600
+     },
+     {
+      "collateral_proceeds_multiplier": 0.705,
+      "covered_debt": 9435,
+      "uncovered_bad_debt": 565
+     },
+     {
+      "collateral_proceeds_multiplier": 0.71,
+      "covered_debt": 9470,
+      "uncovered_bad_debt": 530
+     },
+     {
+      "collateral_proceeds_multiplier": 0.715,
+      "covered_debt": 9505,
+      "uncovered_bad_debt": 495
+     },
+     {
+      "collateral_proceeds_multiplier": 0.72,
+      "covered_debt": 9540,
+      "uncovered_bad_debt": 460
+     },
+     {
+      "collateral_proceeds_multiplier": 0.725,
+      "covered_debt": 9575,
+      "uncovered_bad_debt": 425
+     },
+     {
+      "collateral_proceeds_multiplier": 0.73,
+      "covered_debt": 9610,
+      "uncovered_bad_debt": 390
+     },
+     {
+      "collateral_proceeds_multiplier": 0.735,
+      "covered_debt": 9645,
+      "uncovered_bad_debt": 355
+     },
+     {
+      "collateral_proceeds_multiplier": 0.74,
+      "covered_debt": 9680,
+      "uncovered_bad_debt": 320
+     },
+     {
+      "collateral_proceeds_multiplier": 0.745,
+      "covered_debt": 9715,
+      "uncovered_bad_debt": 285
+     },
+     {
+      "collateral_proceeds_multiplier": 0.75,
+      "covered_debt": 9750,
+      "uncovered_bad_debt": 250
+     },
+     {
+      "collateral_proceeds_multiplier": 0.755,
+      "covered_debt": 9785,
+      "uncovered_bad_debt": 215
+     },
+     {
+      "collateral_proceeds_multiplier": 0.76,
+      "covered_debt": 9820,
+      "uncovered_bad_debt": 180
+     },
+     {
+      "collateral_proceeds_multiplier": 0.765,
+      "covered_debt": 9855,
+      "uncovered_bad_debt": 145
+     },
+     {
+      "collateral_proceeds_multiplier": 0.77,
+      "covered_debt": 9890,
+      "uncovered_bad_debt": 110
+     },
+     {
+      "collateral_proceeds_multiplier": 0.775,
+      "covered_debt": 9925,
+      "uncovered_bad_debt": 75
+     },
+     {
+      "collateral_proceeds_multiplier": 0.78,
+      "covered_debt": 9960,
+      "uncovered_bad_debt": 40
+     },
+     {
+      "collateral_proceeds_multiplier": 0.785,
+      "covered_debt": 9995,
+      "uncovered_bad_debt": 5
+     },
+     {
+      "collateral_proceeds_multiplier": 0.79,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.795,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.8,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.805,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.81,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.815,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.82,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.825,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.83,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.835,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.84,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.845,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.85,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.855,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.86,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.865,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.87,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.875,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.88,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.885,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.89,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.895,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.9,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.905,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.91,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.915,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.92,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.925,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.93,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.935,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.94,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.945,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.95,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.955,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.96,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.965,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.97,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.975,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.98,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.985,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.99,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 0.995,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.005,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.01,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.015,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.02,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.025,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.03,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.035,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.04,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.045,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.05,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.055,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.06,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.065,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.07,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.075,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.08,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.085,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.09,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.095,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.1,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.105,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.11,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.115,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.12,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.125,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.13,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.135,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.14,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.145,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.15,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.155,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.16,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.165,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.17,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.175,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.18,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.185,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.19,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.195,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     },
+     {
+      "collateral_proceeds_multiplier": 1.2,
+      "covered_debt": 10000,
+      "uncovered_bad_debt": 0
+     }
+    ]
+   }
+  }
+ ]
+}

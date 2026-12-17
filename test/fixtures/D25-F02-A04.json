@@ -1,0 +1,1252 @@
+{
+ "cases": [
+  {
+   "name": "healthy-single/snapshot",
+   "source": "datasets/canonical-output.json",
+   "args": [
+    {
+     "collateral": [
+      {
+       "asset": "WETH",
+       "quantity": 2,
+       "price": 2000,
+       "liquidation_threshold": 0.8,
+       "eligible": true
+      }
+     ],
+     "debts": [
+      {
+       "asset": "USDC",
+       "quantity": 2500,
+       "price": 1
+      }
+     ],
+     "selected_asset": "WETH"
+    },
+    {
+     "debt_multiplier": 1,
+     "threshold_shift": 0
+    }
+   ],
+   "expected": {
+    "selected_asset": "WETH",
+    "selected_quantity": 2,
+    "current_selected_price": 2000,
+    "effective_selected_liquidation_threshold": 0.8,
+    "total_debt_value": 2500,
+    "other_adjusted_collateral_value": 0,
+    "liquidation_price": 1562.5,
+    "distance_to_liquidation_fraction": 0.21875,
+    "current_health_factor": 1.28,
+    "reason": "finite break-even price",
+    "trace": [
+     {
+      "price_multiplier": 0.4,
+      "selected_price": 800,
+      "health_factor": 0.512
+     },
+     {
+      "price_multiplier": 0.4041666667,
+      "selected_price": 808.3333333333,
+      "health_factor": 0.5173333333
+     },
+     {
+      "price_multiplier": 0.4083333333,
+      "selected_price": 816.6666666667,
+      "health_factor": 0.5226666667
+     },
+     {
+      "price_multiplier": 0.4125,
+      "selected_price": 825,
+      "health_factor": 0.528
+     },
+     {
+      "price_multiplier": 0.4166666667,
+      "selected_price": 833.3333333333,
+      "health_factor": 0.5333333333
+     },
+     {
+      "price_multiplier": 0.4208333333,
+      "selected_price": 841.6666666667,
+      "health_factor": 0.5386666667
+     },
+     {
+      "price_multiplier": 0.425,
+      "selected_price": 850,
+      "health_factor": 0.544
+     },
+     {
+      "price_multiplier": 0.4291666667,
+      "selected_price": 858.3333333333,
+      "health_factor": 0.5493333333
+     },
+     {
+      "price_multiplier": 0.4333333333,
+      "selected_price": 866.6666666667,
+      "health_factor": 0.5546666667
+     },
+     {
+      "price_multiplier": 0.4375,
+      "selected_price": 875,
+      "health_factor": 0.56
+     },
+     {
+      "price_multiplier": 0.4416666667,
+      "selected_price": 883.3333333333,
+      "health_factor": 0.5653333333
+     },
+     {
+      "price_multiplier": 0.4458333333,
+      "selected_price": 891.6666666667,
+      "health_factor": 0.5706666667
+     },
+     {
+      "price_multiplier": 0.45,
+      "selected_price": 900,
+      "health_factor": 0.576
+     },
+     {
+      "price_multiplier": 0.4541666667,
+      "selected_price": 908.3333333333,
+      "health_factor": 0.5813333333
+     },
+     {
+      "price_multiplier": 0.4583333333,
+      "selected_price": 916.6666666667,
+      "health_factor": 0.5866666667
+     },
+     {
+      "price_multiplier": 0.4625,
+      "selected_price": 925,
+      "health_factor": 0.592
+     },
+     {
+      "price_multiplier": 0.4666666667,
+      "selected_price": 933.3333333333,
+      "health_factor": 0.5973333333
+     },
+     {
+      "price_multiplier": 0.4708333333,
+      "selected_price": 941.6666666667,
+      "health_factor": 0.6026666667
+     },
+     {
+      "price_multiplier": 0.475,
+      "selected_price": 950,
+      "health_factor": 0.608
+     },
+     {
+      "price_multiplier": 0.4791666667,
+      "selected_price": 958.3333333333,
+      "health_factor": 0.6133333333
+     },
+     {
+      "price_multiplier": 0.4833333333,
+      "selected_price": 966.6666666667,
+      "health_factor": 0.6186666667
+     },
+     {
+      "price_multiplier": 0.4875,
+      "selected_price": 975,
+      "health_factor": 0.624
+     },
+     {
+      "price_multiplier": 0.4916666667,
+      "selected_price": 983.3333333333,
+      "health_factor": 0.6293333333
+     },
+     {
+      "price_multiplier": 0.4958333333,
+      "selected_price": 991.6666666667,
+      "health_factor": 0.6346666667
+     },
+     {
+      "price_multiplier": 0.5,
+      "selected_price": 1000,
+      "health_factor": 0.64
+     },
+     {
+      "price_multiplier": 0.5041666667,
+      "selected_price": 1008.3333333333,
+      "health_factor": 0.6453333333
+     },
+     {
+      "price_multiplier": 0.5083333333,
+      "selected_price": 1016.6666666667,
+      "health_factor": 0.6506666667
+     },
+     {
+      "price_multiplier": 0.5125,
+      "selected_price": 1025,
+      "health_factor": 0.656
+     },
+     {
+      "price_multiplier": 0.5166666667,
+      "selected_price": 1033.3333333333,
+      "health_factor": 0.6613333333
+     },
+     {
+      "price_multiplier": 0.5208333333,
+      "selected_price": 1041.6666666667,
+      "health_factor": 0.6666666667
+     },
+     {
+      "price_multiplier": 0.525,
+      "selected_price": 1050,
+      "health_factor": 0.672
+     },
+     {
+      "price_multiplier": 0.5291666667,
+      "selected_price": 1058.3333333333,
+      "health_factor": 0.6773333333
+     },
+     {
+      "price_multiplier": 0.5333333333,
+      "selected_price": 1066.6666666667,
+      "health_factor": 0.6826666667
+     },
+     {
+      "price_multiplier": 0.5375,
+      "selected_price": 1075,
+      "health_factor": 0.688
+     },
+     {
+      "price_multiplier": 0.5416666667,
+      "selected_price": 1083.3333333333,
+      "health_factor": 0.6933333333
+     },
+     {
+      "price_multiplier": 0.5458333333,
+      "selected_price": 1091.6666666667,
+      "health_factor": 0.6986666667
+     },
+     {
+      "price_multiplier": 0.55,
+      "selected_price": 1100,
+      "health_factor": 0.704
+     },
+     {
+      "price_multiplier": 0.5541666667,
+      "selected_price": 1108.3333333333,
+      "health_factor": 0.7093333333
+     },
+     {
+      "price_multiplier": 0.5583333333,
+      "selected_price": 1116.6666666667,
+      "health_factor": 0.7146666667
+     },
+     {
+      "price_multiplier": 0.5625,
+      "selected_price": 1125,
+      "health_factor": 0.72
+     },
+     {
+      "price_multiplier": 0.5666666667,
+      "selected_price": 1133.3333333333,
+      "health_factor": 0.7253333333
+     },
+     {
+      "price_multiplier": 0.5708333333,
+      "selected_price": 1141.6666666667,
+      "health_factor": 0.7306666667
+     },
+     {
+      "price_multiplier": 0.575,
+      "selected_price": 1150,
+      "health_factor": 0.736
+     },
+     {
+      "price_multiplier": 0.5791666667,
+      "selected_price": 1158.3333333333,
+      "health_factor": 0.7413333333
+     },
+     {
+      "price_multiplier": 0.5833333333,
+      "selected_price": 1166.6666666667,
+      "health_factor": 0.7466666667
+     },
+     {
+      "price_multiplier": 0.5875,
+      "selected_price": 1175,
+      "health_factor": 0.752
+     },
+     {
+      "price_multiplier": 0.5916666667,
+      "selected_price": 1183.3333333333,
+      "health_factor": 0.7573333333
+     },
+     {
+      "price_multiplier": 0.5958333333,
+      "selected_price": 1191.6666666667,
+      "health_factor": 0.7626666667
+     },
+     {
+      "price_multiplier": 0.6,
+      "selected_price": 1200,
+      "health_factor": 0.768
+     },
+     {
+      "price_multiplier": 0.6041666667,
+      "selected_price": 1208.3333333333,
+      "health_factor": 0.7733333333
+     },
+     {
+      "price_multiplier": 0.6083333333,
+      "selected_price": 1216.6666666667,
+      "health_factor": 0.7786666667
+     },
+     {
+      "price_multiplier": 0.6125,
+      "selected_price": 1225,
+      "health_factor": 0.784
+     },
+     {
+      "price_multiplier": 0.6166666667,
+      "selected_price": 1233.3333333333,
+      "health_factor": 0.7893333333
+     },
+     {
+      "price_multiplier": 0.6208333333,
+      "selected_price": 1241.6666666667,
+      "health_factor": 0.7946666667
+     },
+     {
+      "price_multiplier": 0.625,
+      "selected_price": 1250,
+      "health_factor": 0.8
+     },
+     {
+      "price_multiplier": 0.6291666667,
+      "selected_price": 1258.3333333333,
+      "health_factor": 0.8053333333
+     },
+     {
+      "price_multiplier": 0.6333333333,
+      "selected_price": 1266.6666666667,
+      "health_factor": 0.8106666667
+     },
+     {
+      "price_multiplier": 0.6375,
+      "selected_price": 1275,
+      "health_factor": 0.816
+     },
+     {
+      "price_multiplier": 0.6416666667,
+      "selected_price": 1283.3333333333,
+      "health_factor": 0.8213333333
+     },
+     {
+      "price_multiplier": 0.6458333333,
+      "selected_price": 1291.6666666667,
+      "health_factor": 0.8266666667
+     },
+     {
+      "price_multiplier": 0.65,
+      "selected_price": 1300,
+      "health_factor": 0.832
+     },
+     {
+      "price_multiplier": 0.6541666667,
+      "selected_price": 1308.3333333333,
+      "health_factor": 0.8373333333
+     },
+     {
+      "price_multiplier": 0.6583333333,
+      "selected_price": 1316.6666666667,
+      "health_factor": 0.8426666667
+     },
+     {
+      "price_multiplier": 0.6625,
+      "selected_price": 1325,
+      "health_factor": 0.848
+     },
+     {
+      "price_multiplier": 0.6666666667,
+      "selected_price": 1333.3333333333,
+      "health_factor": 0.8533333333
+     },
+     {
+      "price_multiplier": 0.6708333333,
+      "selected_price": 1341.6666666667,
+      "health_factor": 0.8586666667
+     },
+     {
+      "price_multiplier": 0.675,
+      "selected_price": 1350,
+      "health_factor": 0.864
+     },
+     {
+      "price_multiplier": 0.6791666667,
+      "selected_price": 1358.3333333333,
+      "health_factor": 0.8693333333
+     },
+     {
+      "price_multiplier": 0.6833333333,
+      "selected_price": 1366.6666666667,
+      "health_factor": 0.8746666667
+     },
+     {
+      "price_multiplier": 0.6875,
+      "selected_price": 1375,
+      "health_factor": 0.88
+     },
+     {
+      "price_multiplier": 0.6916666667,
+      "selected_price": 1383.3333333333,
+      "health_factor": 0.8853333333
+     },
+     {
+      "price_multiplier": 0.6958333333,
+      "selected_price": 1391.6666666667,
+      "health_factor": 0.8906666667
+     },
+     {
+      "price_multiplier": 0.7,
+      "selected_price": 1400,
+      "health_factor": 0.896
+     },
+     {
+      "price_multiplier": 0.7041666667,
+      "selected_price": 1408.3333333333,
+      "health_factor": 0.9013333333
+     },
+     {
+      "price_multiplier": 0.7083333333,
+      "selected_price": 1416.6666666667,
+      "health_factor": 0.9066666667
+     },
+     {
+      "price_multiplier": 0.7125,
+      "selected_price": 1425,
+      "health_factor": 0.912
+     },
+     {
+      "price_multiplier": 0.7166666667,
+      "selected_price": 1433.3333333333,
+      "health_factor": 0.9173333333
+     },
+     {
+      "price_multiplier": 0.7208333333,
+      "selected_price": 1441.6666666667,
+      "health_factor": 0.9226666667
+     },
+     {
+      "price_multiplier": 0.725,
+      "selected_price": 1450,
+      "health_factor": 0.928
+     },
+     {
+      "price_multiplier": 0.7291666667,
+      "selected_price": 1458.3333333333,
+      "health_factor": 0.9333333333
+     },
+     {
+      "price_multiplier": 0.7333333333,
+      "selected_price": 1466.6666666667,
+      "health_factor": 0.9386666667
+     },
+     {
+      "price_multiplier": 0.7375,
+      "selected_price": 1475,
+      "health_factor": 0.944
+     },
+     {
+      "price_multiplier": 0.7416666667,
+      "selected_price": 1483.3333333333,
+      "health_factor": 0.9493333333
+     },
+     {
+      "price_multiplier": 0.7458333333,
+      "selected_price": 1491.6666666667,
+      "health_factor": 0.9546666667
+     },
+     {
+      "price_multiplier": 0.75,
+      "selected_price": 1500,
+      "health_factor": 0.96
+     },
+     {
+      "price_multiplier": 0.7541666667,
+      "selected_price": 1508.3333333333,
+      "health_factor": 0.9653333333
+     },
+     {
+      "price_multiplier": 0.7583333333,
+      "selected_price": 1516.6666666667,
+      "health_factor": 0.9706666667
+     },
+     {
+      "price_multiplier": 0.7625,
+      "selected_price": 1525,
+      "health_factor": 0.976
+     },
+     {
+      "price_multiplier": 0.7666666667,
+      "selected_price": 1533.3333333333,
+      "health_factor": 0.9813333333
+     },
+     {
+      "price_multiplier": 0.7708333333,
+      "selected_price": 1541.6666666667,
+      "health_factor": 0.9866666667
+     },
+     {
+      "price_multiplier": 0.775,
+      "selected_price": 1550,
+      "health_factor": 0.992
+     },
+     {
+      "price_multiplier": 0.7791666667,
+      "selected_price": 1558.3333333333,
+      "health_factor": 0.9973333333
+     },
+     {
+      "price_multiplier": 0.7833333333,
+      "selected_price": 1566.6666666667,
+      "health_factor": 1.0026666667
+     },
+     {
+      "price_multiplier": 0.7875,
+      "selected_price": 1575,
+      "health_factor": 1.008
+     },
+     {
+      "price_multiplier": 0.7916666667,
+      "selected_price": 1583.3333333333,
+      "health_factor": 1.0133333333
+     },
+     {
+      "price_multiplier": 0.7958333333,
+      "selected_price": 1591.6666666667,
+      "health_factor": 1.0186666667
+     },
+     {
+      "price_multiplier": 0.8,
+      "selected_price": 1600,
+      "health_factor": 1.024
+     },
+     {
+      "price_multiplier": 0.8041666667,
+      "selected_price": 1608.3333333333,
+      "health_factor": 1.0293333333
+     },
+     {
+      "price_multiplier": 0.8083333333,
+      "selected_price": 1616.6666666667,
+      "health_factor": 1.0346666667
+     },
+     {
+      "price_multiplier": 0.8125,
+      "selected_price": 1625,
+      "health_factor": 1.04
+     },
+     {
+      "price_multiplier": 0.8166666667,
+      "selected_price": 1633.3333333333,
+      "health_factor": 1.0453333333
+     },
+     {
+      "price_multiplier": 0.8208333333,
+      "selected_price": 1641.6666666667,
+      "health_factor": 1.0506666667
+     },
+     {
+      "price_multiplier": 0.825,
+      "selected_price": 1650,
+      "health_factor": 1.056
+     },
+     {
+      "price_multiplier": 0.8291666667,
+      "selected_price": 1658.3333333333,
+      "health_factor": 1.0613333333
+     },
+     {
+      "price_multiplier": 0.8333333333,
+      "selected_price": 1666.6666666667,
+      "health_factor": 1.0666666667
+     },
+     {
+      "price_multiplier": 0.8375,
+      "selected_price": 1675,
+      "health_factor": 1.072
+     },
+     {
+      "price_multiplier": 0.8416666667,
+      "selected_price": 1683.3333333333,
+      "health_factor": 1.0773333333
+     },
+     {
+      "price_multiplier": 0.8458333333,
+      "selected_price": 1691.6666666667,
+      "health_factor": 1.0826666667
+     },
+     {
+      "price_multiplier": 0.85,
+      "selected_price": 1700,
+      "health_factor": 1.088
+     },
+     {
+      "price_multiplier": 0.8541666667,
+      "selected_price": 1708.3333333333,
+      "health_factor": 1.0933333333
+     },
+     {
+      "price_multiplier": 0.8583333333,
+      "selected_price": 1716.6666666667,
+      "health_factor": 1.0986666667
+     },
+     {
+      "price_multiplier": 0.8625,
+      "selected_price": 1725,
+      "health_factor": 1.104
+     },
+     {
+      "price_multiplier": 0.8666666667,
+      "selected_price": 1733.3333333333,
+      "health_factor": 1.1093333333
+     },
+     {
+      "price_multiplier": 0.8708333333,
+      "selected_price": 1741.6666666667,
+      "health_factor": 1.1146666667
+     },
+     {
+      "price_multiplier": 0.875,
+      "selected_price": 1750,
+      "health_factor": 1.12
+     },
+     {
+      "price_multiplier": 0.8791666667,
+      "selected_price": 1758.3333333333,
+      "health_factor": 1.1253333333
+     },
+     {
+      "price_multiplier": 0.8833333333,
+      "selected_price": 1766.6666666667,
+      "health_factor": 1.1306666667
+     },
+     {
+      "price_multiplier": 0.8875,
+      "selected_price": 1775,
+      "health_factor": 1.136
+     },
+     {
+      "price_multiplier": 0.8916666667,
+      "selected_price": 1783.3333333333,
+      "health_factor": 1.1413333333
+     },
+     {
+      "price_multiplier": 0.8958333333,
+      "selected_price": 1791.6666666667,
+      "health_factor": 1.1466666667
+     },
+     {
+      "price_multiplier": 0.9,
+      "selected_price": 1800,
+      "health_factor": 1.152
+     },
+     {
+      "price_multiplier": 0.9041666667,
+      "selected_price": 1808.3333333333,
+      "health_factor": 1.1573333333
+     },
+     {
+      "price_multiplier": 0.9083333333,
+      "selected_price": 1816.6666666667,
+      "health_factor": 1.1626666667
+     },
+     {
+      "price_multiplier": 0.9125,
+      "selected_price": 1825,
+      "health_factor": 1.168
+     },
+     {
+      "price_multiplier": 0.9166666667,
+      "selected_price": 1833.3333333333,
+      "health_factor": 1.1733333333
+     },
+     {
+      "price_multiplier": 0.9208333333,
+      "selected_price": 1841.6666666667,
+      "health_factor": 1.1786666667
+     },
+     {
+      "price_multiplier": 0.925,
+      "selected_price": 1850,
+      "health_factor": 1.184
+     },
+     {
+      "price_multiplier": 0.9291666667,
+      "selected_price": 1858.3333333333,
+      "health_factor": 1.1893333333
+     },
+     {
+      "price_multiplier": 0.9333333333,
+      "selected_price": 1866.6666666667,
+      "health_factor": 1.1946666667
+     },
+     {
+      "price_multiplier": 0.9375,
+      "selected_price": 1875,
+      "health_factor": 1.2
+     },
+     {
+      "price_multiplier": 0.9416666667,
+      "selected_price": 1883.3333333333,
+      "health_factor": 1.2053333333
+     },
+     {
+      "price_multiplier": 0.9458333333,
+      "selected_price": 1891.6666666667,
+      "health_factor": 1.2106666667
+     },
+     {
+      "price_multiplier": 0.95,
+      "selected_price": 1900,
+      "health_factor": 1.216
+     },
+     {
+      "price_multiplier": 0.9541666667,
+      "selected_price": 1908.3333333333,
+      "health_factor": 1.2213333333
+     },
+     {
+      "price_multiplier": 0.9583333333,
+      "selected_price": 1916.6666666667,
+      "health_factor": 1.2266666667
+     },
+     {
+      "price_multiplier": 0.9625,
+      "selected_price": 1925,
+      "health_factor": 1.232
+     },
+     {
+      "price_multiplier": 0.9666666667,
+      "selected_price": 1933.3333333333,
+      "health_factor": 1.2373333333
+     },
+     {
+      "price_multiplier": 0.9708333333,
+      "selected_price": 1941.6666666667,
+      "health_factor": 1.2426666667
+     },
+     {
+      "price_multiplier": 0.975,
+      "selected_price": 1950,
+      "health_factor": 1.248
+     },
+     {
+      "price_multiplier": 0.9791666667,
+      "selected_price": 1958.3333333333,
+      "health_factor": 1.2533333333
+     },
+     {
+      "price_multiplier": 0.9833333333,
+      "selected_price": 1966.6666666667,
+      "health_factor": 1.2586666667
+     },
+     {
+      "price_multiplier": 0.9875,
+      "selected_price": 1975,
+      "health_factor": 1.264
+     },
+     {
+      "price_multiplier": 0.9916666667,
+      "selected_price": 1983.3333333333,
+      "health_factor": 1.2693333333
+     },
+     {
+      "price_multiplier": 0.9958333333,
+      "selected_price": 1991.6666666667,
+      "health_factor": 1.2746666667
+     },
+     {
+      "price_multiplier": 1,
+      "selected_price": 2000,
+      "health_factor": 1.28
+     },
+     {
+      "price_multiplier": 1.0041666667,
+      "selected_price": 2008.3333333333,
+      "health_factor": 1.2853333333
+     },
+     {
+      "price_multiplier": 1.0083333333,
+      "selected_price": 2016.6666666667,
+      "health_factor": 1.2906666667
+     },
+     {
+      "price_multiplier": 1.0125,
+      "selected_price": 2025,
+      "health_factor": 1.296
+     },
+     {
+      "price_multiplier": 1.0166666667,
+      "selected_price": 2033.3333333333,
+      "health_factor": 1.3013333333
+     },
+     {
+      "price_multiplier": 1.0208333333,
+      "selected_price": 2041.6666666667,
+      "health_factor": 1.3066666667
+     },
+     {
+      "price_multiplier": 1.025,
+      "selected_price": 2050,
+      "health_factor": 1.312
+     },
+     {
+      "price_multiplier": 1.0291666667,
+      "selected_price": 2058.3333333333,
+      "health_factor": 1.3173333333
+     },
+     {
+      "price_multiplier": 1.0333333333,
+      "selected_price": 2066.6666666667,
+      "health_factor": 1.3226666667
+     },
+     {
+      "price_multiplier": 1.0375,
+      "selected_price": 2075,
+      "health_factor": 1.328
+     },
+     {
+      "price_multiplier": 1.0416666667,
+      "selected_price": 2083.3333333333,
+      "health_factor": 1.3333333333
+     },
+     {
+      "price_multiplier": 1.0458333333,
+      "selected_price": 2091.6666666667,
+      "health_factor": 1.3386666667
+     },
+     {
+      "price_multiplier": 1.05,
+      "selected_price": 2100,
+      "health_factor": 1.344
+     },
+     {
+      "price_multiplier": 1.0541666667,
+      "selected_price": 2108.3333333333,
+      "health_factor": 1.3493333333
+     },
+     {
+      "price_multiplier": 1.0583333333,
+      "selected_price": 2116.6666666667,
+      "health_factor": 1.3546666667
+     },
+     {
+      "price_multiplier": 1.0625,
+      "selected_price": 2125,
+      "health_factor": 1.36
+     },
+     {
+      "price_multiplier": 1.0666666667,
+      "selected_price": 2133.3333333333,
+      "health_factor": 1.3653333333
+     },
+     {
+      "price_multiplier": 1.0708333333,
+      "selected_price": 2141.6666666667,
+      "health_factor": 1.3706666667
+     },
+     {
+      "price_multiplier": 1.075,
+      "selected_price": 2150,
+      "health_factor": 1.376
+     },
+     {
+      "price_multiplier": 1.0791666667,
+      "selected_price": 2158.3333333333,
+      "health_factor": 1.3813333333
+     },
+     {
+      "price_multiplier": 1.0833333333,
+      "selected_price": 2166.6666666667,
+      "health_factor": 1.3866666667
+     },
+     {
+      "price_multiplier": 1.0875,
+      "selected_price": 2175,
+      "health_factor": 1.392
+     },
+     {
+      "price_multiplier": 1.0916666667,
+      "selected_price": 2183.3333333333,
+      "health_factor": 1.3973333333
+     },
+     {
+      "price_multiplier": 1.0958333333,
+      "selected_price": 2191.6666666667,
+      "health_factor": 1.4026666667
+     },
+     {
+      "price_multiplier": 1.1,
+      "selected_price": 2200,
+      "health_factor": 1.408
+     },
+     {
+      "price_multiplier": 1.1041666667,
+      "selected_price": 2208.3333333333,
+      "health_factor": 1.4133333333
+     },
+     {
+      "price_multiplier": 1.1083333333,
+      "selected_price": 2216.6666666667,
+      "health_factor": 1.4186666667
+     },
+     {
+      "price_multiplier": 1.1125,
+      "selected_price": 2225,
+      "health_factor": 1.424
+     },
+     {
+      "price_multiplier": 1.1166666667,
+      "selected_price": 2233.3333333333,
+      "health_factor": 1.4293333333
+     },
+     {
+      "price_multiplier": 1.1208333333,
+      "selected_price": 2241.6666666667,
+      "health_factor": 1.4346666667
+     },
+     {
+      "price_multiplier": 1.125,
+      "selected_price": 2250,
+      "health_factor": 1.44
+     },
+     {
+      "price_multiplier": 1.1291666667,
+      "selected_price": 2258.3333333333,
+      "health_factor": 1.4453333333
+     },
+     {
+      "price_multiplier": 1.1333333333,
+      "selected_price": 2266.6666666667,
+      "health_factor": 1.4506666667
+     },
+     {
+      "price_multiplier": 1.1375,
+      "selected_price": 2275,
+      "health_factor": 1.456
+     },
+     {
+      "price_multiplier": 1.1416666667,
+      "selected_price": 2283.3333333333,
+      "health_factor": 1.4613333333
+     },
+     {
+      "price_multiplier": 1.1458333333,
+      "selected_price": 2291.6666666667,
+      "health_factor": 1.4666666667
+     },
+     {
+      "price_multiplier": 1.15,
+      "selected_price": 2300,
+      "health_factor": 1.472
+     },
+     {
+      "price_multiplier": 1.1541666667,
+      "selected_price": 2308.3333333333,
+      "health_factor": 1.4773333333
+     },
+     {
+      "price_multiplier": 1.1583333333,
+      "selected_price": 2316.6666666667,
+      "health_factor": 1.4826666667
+     },
+     {
+      "price_multiplier": 1.1625,
+      "selected_price": 2325,
+      "health_factor": 1.488
+     },
+     {
+      "price_multiplier": 1.1666666667,
+      "selected_price": 2333.3333333333,
+      "health_factor": 1.4933333333
+     },
+     {
+      "price_multiplier": 1.1708333333,
+      "selected_price": 2341.6666666667,
+      "health_factor": 1.4986666667
+     },
+     {
+      "price_multiplier": 1.175,
+      "selected_price": 2350,
+      "health_factor": 1.504
+     },
+     {
+      "price_multiplier": 1.1791666667,
+      "selected_price": 2358.3333333333,
+      "health_factor": 1.5093333333
+     },
+     {
+      "price_multiplier": 1.1833333333,
+      "selected_price": 2366.6666666667,
+      "health_factor": 1.5146666667
+     },
+     {
+      "price_multiplier": 1.1875,
+      "selected_price": 2375,
+      "health_factor": 1.52
+     },
+     {
+      "price_multiplier": 1.1916666667,
+      "selected_price": 2383.3333333333,
+      "health_factor": 1.5253333333
+     },
+     {
+      "price_multiplier": 1.1958333333,
+      "selected_price": 2391.6666666667,
+      "health_factor": 1.5306666667
+     },
+     {
+      "price_multiplier": 1.2,
+      "selected_price": 2400,
+      "health_factor": 1.536
+     },
+     {
+      "price_multiplier": 1.2041666667,
+      "selected_price": 2408.3333333333,
+      "health_factor": 1.5413333333
+     },
+     {
+      "price_multiplier": 1.2083333333,
+      "selected_price": 2416.6666666667,
+      "health_factor": 1.5466666667
+     },
+     {
+      "price_multiplier": 1.2125,
+      "selected_price": 2425,
+      "health_factor": 1.552
+     },
+     {
+      "price_multiplier": 1.2166666667,
+      "selected_price": 2433.3333333333,
+      "health_factor": 1.5573333333
+     },
+     {
+      "price_multiplier": 1.2208333333,
+      "selected_price": 2441.6666666667,
+      "health_factor": 1.5626666667
+     },
+     {
+      "price_multiplier": 1.225,
+      "selected_price": 2450,
+      "health_factor": 1.568
+     },
+     {
+      "price_multiplier": 1.2291666667,
+      "selected_price": 2458.3333333333,
+      "health_factor": 1.5733333333
+     },
+     {
+      "price_multiplier": 1.2333333333,
+      "selected_price": 2466.6666666667,
+      "health_factor": 1.5786666667
+     },
+     {
+      "price_multiplier": 1.2375,
+      "selected_price": 2475,
+      "health_factor": 1.584
+     },
+     {
+      "price_multiplier": 1.2416666667,
+      "selected_price": 2483.3333333333,
+      "health_factor": 1.5893333333
+     },
+     {
+      "price_multiplier": 1.2458333333,
+      "selected_price": 2491.6666666667,
+      "health_factor": 1.5946666667
+     },
+     {
+      "price_multiplier": 1.25,
+      "selected_price": 2500,
+      "health_factor": 1.6
+     },
+     {
+      "price_multiplier": 1.2541666667,
+      "selected_price": 2508.3333333333,
+      "health_factor": 1.6053333333
+     },
+     {
+      "price_multiplier": 1.2583333333,
+      "selected_price": 2516.6666666667,
+      "health_factor": 1.6106666667
+     },
+     {
+      "price_multiplier": 1.2625,
+      "selected_price": 2525,
+      "health_factor": 1.616
+     },
+     {
+      "price_multiplier": 1.2666666667,
+      "selected_price": 2533.3333333333,
+      "health_factor": 1.6213333333
+     },
+     {
+      "price_multiplier": 1.2708333333,
+      "selected_price": 2541.6666666667,
+      "health_factor": 1.6266666667
+     },
+     {
+      "price_multiplier": 1.275,
+      "selected_price": 2550,
+      "health_factor": 1.632
+     },
+     {
+      "price_multiplier": 1.2791666667,
+      "selected_price": 2558.3333333333,
+      "health_factor": 1.6373333333
+     },
+     {
+      "price_multiplier": 1.2833333333,
+      "selected_price": 2566.6666666667,
+      "health_factor": 1.6426666667
+     },
+     {
+      "price_multiplier": 1.2875,
+      "selected_price": 2575,
+      "health_factor": 1.648
+     },
+     {
+      "price_multiplier": 1.2916666667,
+      "selected_price": 2583.3333333333,
+      "health_factor": 1.6533333333
+     },
+     {
+      "price_multiplier": 1.2958333333,
+      "selected_price": 2591.6666666667,
+      "health_factor": 1.6586666667
+     },
+     {
+      "price_multiplier": 1.3,
+      "selected_price": 2600,
+      "health_factor": 1.664
+     },
+     {
+      "price_multiplier": 1.3041666667,
+      "selected_price": 2608.3333333333,
+      "health_factor": 1.6693333333
+     },
+     {
+      "price_multiplier": 1.3083333333,
+      "selected_price": 2616.6666666667,
+      "health_factor": 1.6746666667
+     },
+     {
+      "price_multiplier": 1.3125,
+      "selected_price": 2625,
+      "health_factor": 1.68
+     },
+     {
+      "price_multiplier": 1.3166666667,
+      "selected_price": 2633.3333333333,
+      "health_factor": 1.6853333333
+     },
+     {
+      "price_multiplier": 1.3208333333,
+      "selected_price": 2641.6666666667,
+      "health_factor": 1.6906666667
+     },
+     {
+      "price_multiplier": 1.325,
+      "selected_price": 2650,
+      "health_factor": 1.696
+     },
+     {
+      "price_multiplier": 1.3291666667,
+      "selected_price": 2658.3333333333,
+      "health_factor": 1.7013333333
+     },
+     {
+      "price_multiplier": 1.3333333333,
+      "selected_price": 2666.6666666667,
+      "health_factor": 1.7066666667
+     },
+     {
+      "price_multiplier": 1.3375,
+      "selected_price": 2675,
+      "health_factor": 1.712
+     },
+     {
+      "price_multiplier": 1.3416666667,
+      "selected_price": 2683.3333333333,
+      "health_factor": 1.7173333333
+     },
+     {
+      "price_multiplier": 1.3458333333,
+      "selected_price": 2691.6666666667,
+      "health_factor": 1.7226666667
+     },
+     {
+      "price_multiplier": 1.35,
+      "selected_price": 2700,
+      "health_factor": 1.728
+     },
+     {
+      "price_multiplier": 1.3541666667,
+      "selected_price": 2708.3333333333,
+      "health_factor": 1.7333333333
+     },
+     {
+      "price_multiplier": 1.3583333333,
+      "selected_price": 2716.6666666667,
+      "health_factor": 1.7386666667
+     },
+     {
+      "price_multiplier": 1.3625,
+      "selected_price": 2725,
+      "health_factor": 1.744
+     },
+     {
+      "price_multiplier": 1.3666666667,
+      "selected_price": 2733.3333333333,
+      "health_factor": 1.7493333333
+     },
+     {
+      "price_multiplier": 1.3708333333,
+      "selected_price": 2741.6666666667,
+      "health_factor": 1.7546666667
+     },
+     {
+      "price_multiplier": 1.375,
+      "selected_price": 2750,
+      "health_factor": 1.76
+     },
+     {
+      "price_multiplier": 1.3791666667,
+      "selected_price": 2758.3333333333,
+      "health_factor": 1.7653333333
+     },
+     {
+      "price_multiplier": 1.3833333333,
+      "selected_price": 2766.6666666667,
+      "health_factor": 1.7706666667
+     },
+     {
+      "price_multiplier": 1.3875,
+      "selected_price": 2775,
+      "health_factor": 1.776
+     },
+     {
+      "price_multiplier": 1.3916666667,
+      "selected_price": 2783.3333333333,
+      "health_factor": 1.7813333333
+     },
+     {
+      "price_multiplier": 1.3958333333,
+      "selected_price": 2791.6666666667,
+      "health_factor": 1.7866666667
+     },
+     {
+      "price_multiplier": 1.4,
+      "selected_price": 2800,
+      "health_factor": 1.792
+     }
+    ]
+   }
+  }
+ ]
+}

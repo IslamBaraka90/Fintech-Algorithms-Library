@@ -5,35 +5,24 @@
 | | |
 |---|---|
 | Topics | **776** · 22 domains · 101 families |
-| Verified arithmetic | **682 / 776** replayed and asserted on every build |
+| Reference checks | **776 / 776** replayed on every build |
 | `api:` contracts | **776 / 776** |
 | Worked examples | **776 / 776**, every one executed |
 | Build | `tsc` clean |
-| Tests | **1,470 pass, 0 fail** |
-| Release | [0.13.3](CHANGELOG.md) |
+| Tests | **1,710 pass, 0 fail** |
+| Release | [0.13.4](CHANGELOG.md) |
 
 All 776 topics in the release manifest resolve through the package.
-The 59 additions include 30 factor investing topics, one payment simulation
-and 28 banking ledger topics. All 59 have Python reference results.
+All 94 formerly contract-only topics now have reference cases. They include
+20 portfolio construction algorithms with 76 cases. The suite also verifies
+the breadth separation field using the scale in the input fixture.
 
 ## What is actually left
 
-**Verification, the honest gap.** 94 topics ship no expected values, so nothing
-asserts their arithmetic. They split into two different problems. In `D01-F02`,
-`F03` and `F04` the only oracle is assertion code inside the catalog's own tests
-rather than data that can be copied, so closing those needs numbers authored
-against a published source. D14 is the opposite case and the cheaper one: all 20
-topics have expected numbers already, sitting in each topic's `tests/fixtures/`
-in two or three shapes the conformance harness does not read. Teaching it those
-shapes, or moving them to `datasets/` in one the generator already knows, buys
-20 topics without authoring a single figure.
-
-**Say what `verified` means, everywhere it appears.** The expected values are
-computed in the catalog by a Python implementation written alongside the
-TypeScript. That is cross-language parity — it catches transcription and
-generation errors, and would not catch both implementations sharing a
-misreading. The README, the skill and this repository now word it that way;
-anything written elsewhere should match.
+**Independent checks.** Extend the existing reference cases with independent
+benchmarks and more adverse inputs. Current coverage measures agreement on
+specific cases. It cannot rule out shared assumptions or guarantee every
+field for every possible input.
 
 **`D00` typing.** The foundations engine takes and returns `Record<string, any>`.
 Its 120 contracts describe the keys each topic really reads, which is honest, but
@@ -48,7 +37,7 @@ and both are fixed by their fixtures. It is a documented split rather than a bug
 but it is the kind of thing that should be resolved in a major version rather
 than left to surprise people.
 
-**Package size.** 17 MB unpacked across roughly 5,400 files, because `src/` ships
+**Package size.** About 28 MB unpacked across roughly 8,000 files, because `src/` ships
 alongside `dist/`. That is what makes declaration maps resolve to real sources.
 Worth an explicit decision at some point rather than drift.
 

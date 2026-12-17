@@ -1,0 +1,83 @@
+{
+ "cases": [
+  {
+   "name": "four-source median",
+   "source": "datasets/operational-scenarios.json",
+   "args": [
+    {
+     "as_of": "2026-07-13T13:30:01.000Z",
+     "quotes": [
+      {
+       "source_id": "A",
+       "price": 100,
+       "owner_id": "OWNER-A",
+       "event_time": "2026-07-13T13:30:01.000Z",
+       "instrument_id": "SYNTH-USD",
+       "currency": "USD",
+       "price_type": "last_trade",
+       "adjustment": "unadjusted",
+       "session": "regular"
+      },
+      {
+       "source_id": "B",
+       "price": 100.01,
+       "owner_id": "OWNER-B",
+       "event_time": "2026-07-13T13:30:01.000Z",
+       "instrument_id": "SYNTH-USD",
+       "currency": "USD",
+       "price_type": "last_trade",
+       "adjustment": "unadjusted",
+       "session": "regular"
+      },
+      {
+       "source_id": "C",
+       "price": 100.02,
+       "owner_id": "OWNER-C",
+       "event_time": "2026-07-13T13:30:01.000Z",
+       "instrument_id": "SYNTH-USD",
+       "currency": "USD",
+       "price_type": "last_trade",
+       "adjustment": "unadjusted",
+       "session": "regular"
+      },
+      {
+       "source_id": "D",
+       "price": 100.01,
+       "owner_id": "OWNER-D",
+       "event_time": "2026-07-13T13:30:01.000Z",
+       "instrument_id": "SYNTH-USD",
+       "currency": "USD",
+       "price_type": "last_trade",
+       "adjustment": "unadjusted",
+       "session": "regular"
+      }
+     ]
+    },
+    {
+     "minimum_independent_sources": 3,
+     "z_threshold": 3.5,
+     "absolute_tolerance": 0.03,
+     "maximum_tolerance": 0.15,
+     "max_age_ms": 500,
+     "expected_contract": {
+      "instrument_id": "SYNTH-USD",
+      "currency": "USD",
+      "price_type": "last_trade",
+      "adjustment": "unadjusted",
+      "session": "regular"
+     }
+    }
+   ],
+   "expected": {
+    "status": "consensus",
+    "consensus_price": 100.01,
+    "inliers": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   }
+  }
+ ]
+}

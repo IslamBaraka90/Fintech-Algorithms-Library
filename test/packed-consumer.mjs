@@ -13,6 +13,7 @@ assert.equal(pkg.version, docs.package.version);
 assert.deepEqual(pkg.dependencies ?? {}, {});
 assert.ok(topics.length > 0);
 assert.equal(topics.length, docs.counts.topics);
+assert.equal(docs.counts.verified, topics.length);
 assert.deepEqual(Object.keys(pkg.exports).sort(),
   [".", "./package.json", ...docs.topics.map(t => "./" + t.path)].sort());
 assert.equal(require(pkg.name + "/package.json").version, pkg.version);
@@ -39,6 +40,7 @@ let examples = 0;
 let asynchronous = 0;
 for (const { id, import: { subpath, entry }, api, verification, example } of docs.topics) {
   assert.ok(api && example, id);
+  assert.equal(verification.tier, "verified", id);
   const esm = await import(subpath);
   const cjs = require(subpath);
   const run = await runner(id);

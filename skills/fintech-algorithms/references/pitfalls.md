@@ -188,19 +188,13 @@ are wrong rather than absent.
 
 ## 13. State the verification tier
 
-682 topics are `verified`: the arithmetic is replayed and asserted on every build
-against values the catalog computed with a Python implementation written
-alongside the TypeScript — cross-language parity, not an independent third-party
-figure. 94 are `contract`: signature and shape are checked against the compiled
-code, but nothing asserts the numbers.
+All 776 topics in 0.13.4 have `verified` status. The suite checks reference
+outcomes, including numeric values, exact EPS strings and classification
+decisions. A checked case may cover only some fields of an output. Read the
+fixture before claiming a specific example or field was checked. Agreement
+with another implementation can still reflect a shared modeling assumption.
 
-Both guarantee the signature. Only `verified` guarantees the arithmetic against
-a published figure.
-
-> "This is the `contract` tier — the call and the shape are reliable, but the
-> arithmetic is not cross-checked against an independent published figure."
-
-That sentence is useful and honest. Omitting it overstates what was checked.
+Earlier versions may show `contract`. That tier covers the interface only.
 
 ---
 

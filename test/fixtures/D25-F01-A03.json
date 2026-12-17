@@ -1,0 +1,199 @@
+{
+ "cases": [
+  {
+   "name": "balanced-small",
+   "source": "datasets/expected-output.json",
+   "args": [
+    [
+     1000,
+     1000
+    ],
+    10,
+    100,
+    0.0004
+   ],
+   "expected": {
+    "model": "stableswap",
+    "balancesBefore": [
+     1000,
+     1000
+    ],
+    "balancesAfter": [
+     1010,
+     990.004497337927
+    ],
+    "inputIndex": 0,
+    "outputIndex": 1,
+    "amountIn": 10,
+    "grossAmountOut": 9.999502463058,
+    "feeAmountOut": 0.003999800985,
+    "amountOut": 9.995502662073,
+    "executionPriceOutputPerInput": 0.999550266207,
+    "priceImpactFromPegFraction": 0.000049753694,
+    "DBefore": 2000,
+    "DAfterFeeRetained": 2000.004000000989,
+    "DIterations": 1,
+    "yIterations": 7,
+    "amplification": 100,
+    "Ann": 400,
+    "state": "near-peg"
+   }
+  },
+  {
+   "name": "balanced-large",
+   "source": "datasets/expected-output.json",
+   "args": [
+    [
+     1000,
+     1000
+    ],
+    250,
+    100,
+    0.0004
+   ],
+   "expected": {
+    "model": "stableswap",
+    "balancesBefore": [
+     1000,
+     1000
+    ],
+    "balancesAfter": [
+     1250,
+     750.43084833851
+    ],
+    "inputIndex": 0,
+    "outputIndex": 1,
+    "amountIn": 250,
+    "grossAmountOut": 249.669019269198,
+    "feeAmountOut": 0.099867607708,
+    "amountOut": 249.56915166149,
+    "executionPriceOutputPerInput": 0.998276606646,
+    "priceImpactFromPegFraction": 0.001323922923,
+    "DBefore": 2000,
+    "DAfterFeeRetained": 2000.100027325686,
+    "DIterations": 1,
+    "yIterations": 7,
+    "amplification": 100,
+    "Ann": 400,
+    "state": "near-peg"
+   }
+  },
+  {
+   "name": "imbalanced",
+   "source": "datasets/expected-output.json",
+   "args": [
+    [
+     1500,
+     700
+    ],
+    50,
+    100,
+    0.0004
+   ],
+   "expected": {
+    "model": "stableswap",
+    "balancesBefore": [
+     1500,
+     700
+    ],
+    "balancesAfter": [
+     1550,
+     650.284271959449
+    ],
+    "inputIndex": 0,
+    "outputIndex": 1,
+    "amountIn": 50,
+    "grossAmountOut": 49.735622289467,
+    "feeAmountOut": 0.019894248916,
+    "amountOut": 49.715728040551,
+    "executionPriceOutputPerInput": 0.994314560811,
+    "priceImpactFromPegFraction": 0.005287554211,
+    "DBefore": 2199.167018920156,
+    "DAfterFeeRetained": 2199.186985222889,
+    "DIterations": 3,
+    "yIterations": 8,
+    "amplification": 100,
+    "Ann": 400,
+    "state": "off-peg"
+   }
+  },
+  {
+   "name": "weighted-80-20",
+   "source": "datasets/expected-output.json",
+   "args": [
+    [
+     800,
+     200
+    ],
+    40,
+    30,
+    0.0004
+   ],
+   "expected": {
+    "model": "stableswap",
+    "balancesBefore": [
+     800,
+     200
+    ],
+    "balancesAfter": [
+     840,
+     162.250859076735
+    ],
+    "inputIndex": 0,
+    "outputIndex": 1,
+    "amountIn": 40,
+    "grossAmountOut": 37.764246621914,
+    "feeAmountOut": 0.015105698649,
+    "amountOut": 37.749140923265,
+    "executionPriceOutputPerInput": 0.943728523082,
+    "priceImpactFromPegFraction": 0.055893834452,
+    "DBefore": 995.451465722753,
+    "DAfterFeeRetained": 995.467384621566,
+    "DIterations": 3,
+    "yIterations": 9,
+    "amplification": 30,
+    "Ann": 120,
+    "state": "off-peg"
+   }
+  },
+  {
+   "name": "shallow-near-edge",
+   "source": "datasets/expected-output.json",
+   "args": [
+    [
+     100,
+     100
+    ],
+    70,
+    20,
+    0.001
+   ],
+   "expected": {
+    "model": "stableswap",
+    "balancesBefore": [
+     100,
+     100
+    ],
+    "balancesAfter": [
+     170,
+     32.151528239865
+    ],
+    "inputIndex": 0,
+    "outputIndex": 1,
+    "amountIn": 70,
+    "grossAmountOut": 67.916388148283,
+    "feeAmountOut": 0.067916388148,
+    "amountOut": 67.848471760135,
+    "executionPriceOutputPerInput": 0.969263882288,
+    "priceImpactFromPegFraction": 0.029765883596,
+    "DBefore": 200,
+    "DAfterFeeRetained": 200.073474319985,
+    "DIterations": 1,
+    "yIterations": 9,
+    "amplification": 20,
+    "Ann": 80,
+    "state": "near-peg"
+   }
+  }
+ ]
+}

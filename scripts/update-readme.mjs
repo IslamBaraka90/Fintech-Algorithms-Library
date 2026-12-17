@@ -108,25 +108,21 @@ const shapesBlock = [
 ].join("\n");
 
 const coverageBlock = [
-  `The package ships **${rows.length} topics**. Tests compare results with reference values for **${manifest.topics.filter(t => t.fixture).length}**.`,
+  `The package ships **${rows.length} topics**. Tests compare results with reference values for **${manifest.topics.filter(t => t.fixture && t.convention !== "none").length}**.`,
   `The index below excludes ${rows.length - documented.length} shared foundations topics.`,
   ``,
-  `**${verified} of ${documented.length} topics** have their arithmetic replayed and asserted on every build`,
+  `**${verified} of ${documented.length} indexed topics** have results checked on every build`,
   `(${conventions.A ?? 0} via \`{ input, expected }\`, ${conventions.D ?? 0} via a separate input and expected-output`,
   `pair, ${conventions.B ?? 0} via row fixtures, ${conventions.C ?? 0} via bar/checkpoint fixtures,`,
-  `${conventions.E ?? 0} via native-port fixtures, ${conventions.F ?? 0} via scenario lists and`,
-  `${conventions.G ?? 0} via ordered Python reference calls).`,
+  `${conventions.E ?? 0} via native-port fixtures, ${conventions.F ?? 0} via scenario lists,`,
+  `${conventions.G ?? 0} via Python calls and ${conventions.H ?? 0} via named reference cases).`,
   ``,
-  `Worth being precise about what that proves. The expected values come from the`,
-  `catalog, computed by a Python implementation written alongside the TypeScript`,
-  `rather than derived from it — so this is a cross-language parity check, not an`,
-  `independent third-party figure. It catches transcription and generation errors,`,
-  `which is the failure mode that has actually occurred here. It would not catch`,
-  `both implementations sharing a misreading of the source material.`,
-  ``,
-  `The remaining ${conventions.none ?? 0} load and expose a callable entry point, but ship no machine-readable`,
-  `expected values, so nothing asserts their numbers. That gap is stated per topic`,
-  `rather than averaged away.`,
+  `The reference values come from catalog fixtures, worked calculations and`,
+  `Python implementations. For validators and classifiers the suite checks`,
+  `decisions, counts and related calculations such as session lengths and`,
+  `latency percentiles. The suite can catch implementation or packaging errors.`,
+  `A shared error in the underlying assumptions can still escape these checks.`,
+  ...(conventions.none ? [`${conventions.none} indexed topics have contract checks only.`] : []),
 ].join("\n");
 
 /** Base URL of the reference site. */

@@ -1,0 +1,144 @@
+{
+ "cases": [
+  {
+   "name": "canonical-two-asset-boundary-optimum",
+   "source": "tests/fixtures/a01-turnover-fixtures.json",
+   "args": [
+    [
+     0.1,
+     0.04
+    ],
+    [
+     [
+      0.04,
+      0
+     ],
+     [
+      0,
+      0.01
+     ]
+    ],
+    1,
+    [
+     0.6,
+     0.4
+    ],
+    0.1
+   ],
+   "expected": {
+    "weights": [
+     0.7,
+     0.3
+    ],
+    "objective": 0.0615,
+    "directTurnover": 0.1,
+    "status": "optimal"
+   }
+  },
+  {
+   "name": "zero-turnover-parity",
+   "source": "tests/fixtures/a01-turnover-fixtures.json",
+   "args": [
+    [
+     0.1,
+     0.04
+    ],
+    [
+     [
+      0.04,
+      0
+     ],
+     [
+      0,
+      0.01
+     ]
+    ],
+    1,
+    [
+     0.6,
+     0.4
+    ],
+    0
+   ],
+   "expected": {
+    "weights": [
+     0.6,
+     0.4
+    ],
+    "objective": 0.06,
+    "directTurnover": 0,
+    "status": "optimal"
+   }
+  },
+  {
+   "name": "equal-risk-covariance-boundary-probe",
+   "source": "tests/fixtures/a01-turnover-fixtures.json",
+   "args": [
+    [
+     0.1,
+     0.05
+    ],
+    [
+     [
+      0.04,
+      0
+     ],
+     [
+      0,
+      0.04
+     ]
+    ],
+    1,
+    [
+     0.6,
+     0.4
+    ],
+    0.1
+   ],
+   "expected": {
+    "weights": [
+     0.7,
+     0.3
+    ],
+    "objective": 0.0618,
+    "directTurnover": 0.1,
+    "status": "optimal"
+   }
+  },
+  {
+   "name": "tiny-linear-objective-scale",
+   "source": "tests/fixtures/a01-turnover-fixtures.json",
+   "args": [
+    [
+     1e-10,
+     0
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    0,
+    [
+     0.5,
+     0.5
+    ],
+    0.5
+   ],
+   "expected": {
+    "weights": [
+     1,
+     0
+    ],
+    "objective": 1e-10,
+    "directTurnover": 0.5,
+    "status": "optimal"
+   }
+  }
+ ]
+}

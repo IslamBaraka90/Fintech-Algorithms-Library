@@ -1,0 +1,66 @@
+{
+ "cases": [
+  {
+   "source": "datasets/interval_cases.json",
+   "name": "L1/R1",
+   "args": [
+    {
+     "return_id": "L1",
+     "instrument": "LEFT",
+     "partition": "session-1",
+     "event_start": "2026-01-05T14:30:00.000Z",
+     "event_end": "2026-01-05T14:30:04.000Z",
+     "available_at": "2026-01-05T14:30:04.200Z",
+     "return_value": 0.004
+    },
+    {
+     "return_id": "R1",
+     "instrument": "RIGHT",
+     "partition": "session-1",
+     "event_start": "2026-01-05T14:30:01.000Z",
+     "event_end": "2026-01-05T14:30:03.000Z",
+     "available_at": "2026-01-05T14:30:03.300Z",
+     "return_value": 0.003
+    },
+    "2026-01-05T14:30:10.500Z"
+   ],
+   "expected": {
+    "event_overlap_ms": 2000,
+    "left_overlap_fraction": 0.5,
+    "right_overlap_fraction": 1,
+    "jointly_available_at_evaluation": true
+   }
+  },
+  {
+   "source": "datasets/interval_cases.json",
+   "name": "L1/R2",
+   "args": [
+    {
+     "return_id": "L1",
+     "instrument": "LEFT",
+     "partition": "session-1",
+     "event_start": "2026-01-05T14:30:00.000Z",
+     "event_end": "2026-01-05T14:30:04.000Z",
+     "available_at": "2026-01-05T14:30:04.200Z",
+     "return_value": 0.004
+    },
+    {
+     "return_id": "R2",
+     "instrument": "RIGHT",
+     "partition": "session-1",
+     "event_start": "2026-01-05T14:30:03.000Z",
+     "event_end": "2026-01-05T14:30:05.000Z",
+     "available_at": "2026-01-05T14:30:05.250Z",
+     "return_value": -0.002
+    },
+    "2026-01-05T14:30:10.500Z"
+   ],
+   "expected": {
+    "event_overlap_ms": 1000,
+    "left_overlap_fraction": 0.25,
+    "right_overlap_fraction": 0.5,
+    "jointly_available_at_evaluation": true
+   }
+  }
+ ]
+}

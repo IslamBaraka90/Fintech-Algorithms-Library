@@ -2,7 +2,7 @@
 name: fintech-algorithms
 description: Compute market-data, trading and quantitative analytics with the `fintech-algorithms` npm package — 776 TypeScript algorithms covering statistics and financial-mathematics foundations (mean, median, percentiles, standard deviation, correlation, regression, distributions, z-scores, log returns, volatility, drawdown, Sharpe, value at risk), technical indicators (RSI, MACD, moving averages, Bollinger Bands, ATR, OBV, Stochastic), candlestick and chart patterns, market breadth, bar construction from tick data, OHLC validation and cleaning, corporate actions, index and benchmark construction, market microstructure, matching engines, execution and TCA, statistical time series, credit risk and probability of default, classifier and score validation (ROC, AUC, Brier, calibration), on-chain metrics and EPS analytics, volatility and covariance estimation (GARCH, realized variance, Ledoit-Wolf shrinkage), portfolio construction (Markowitz mean-variance, minimum variance, risk parity, Black-Litterman, Kelly), factor investing, payment simulation and banking ledger reconciliation. Use when asked to analyse a price series, compute a statistic or summary, compute or explain an indicator, detect a candlestick or chart pattern, build bars from ticks, validate or clean market data, score or validate a model, wire up a market-data provider, or when writing code that needs any of these calculations to be correct rather than approximated.
 metadata:
-  version: 0.13.3
+  version: 0.13.4
 ---
 
 # fintech-algorithms
@@ -27,12 +27,12 @@ Four rules. Breaking any one produces output that looks right and is wrong.
    across the library: `bollingerBands` returns `percent_b`, `macd` rows return
    `fastEma`. Read the captured example output for that topic. See
    `references/pitfalls.md`.
-3. **State the verification tier** on any numeric claim. `verified` (682 topics)
-   means the arithmetic is replayed and asserted on every build against expected
-   values the catalog computed with a Python implementation written alongside
-   the TypeScript — cross-language parity, not an independent third-party
-   figure. Say it that way if asked. `contract` (94 topics) means the signature
-   and shape are checked but nothing asserts the numbers.
+3. **State the verification tier** on any numeric claim. All 776 topics in
+   0.13.4 are `verified` against catalog cases, worked calculations or Python
+   reference results. Classifier checks cover decisions and counts. The
+   displayed example can differ from the tested case. Verification establishes
+   agreement on the tested inputs and does not independently validate a model.
+   Older versions may show `contract` for topics with only interface checks.
 4. **Analysis, not advice.** These functions compute quantities. An indicator
    crossing is an observation about a series — not a prediction, not a signal,
    and never a recommendation for a specific person's money. Report what was

@@ -1,0 +1,1468 @@
+{
+ "cases": [
+  {
+   "name": "alternating-depth::top",
+   "source": "datasets/canonical-output.json",
+   "args": [
+    [
+     {
+      "id": "Q001",
+      "event_time_ns": 0,
+      "bid_sizes": [
+       600,
+       900,
+       1100
+      ],
+      "ask_sizes": [
+       600,
+       900,
+       1100
+      ]
+     },
+     {
+      "id": "Q002",
+      "event_time_ns": 1000000,
+      "bid_sizes": [
+       680.3444,
+       862.918,
+       1124.7214
+      ],
+      "ask_sizes": [
+       519.6556,
+       937.082,
+       1075.2786
+      ]
+     },
+     {
+      "id": "Q003",
+      "event_time_ns": 2000000,
+      "bid_sizes": [
+       752.8242,
+       829.4658,
+       1147.0228
+      ],
+      "ask_sizes": [
+       447.1758,
+       970.5342,
+       1052.9772
+      ]
+     },
+     {
+      "id": "Q004",
+      "event_time_ns": 3000000,
+      "bid_sizes": [
+       810.3444,
+       802.918,
+       1164.7214
+      ],
+      "ask_sizes": [
+       389.6556,
+       997.082,
+       1035.2786
+      ]
+     },
+     {
+      "id": "Q005",
+      "event_time_ns": 4000000,
+      "bid_sizes": [
+       847.2747,
+       785.8732,
+       1176.0845
+      ],
+      "ask_sizes": [
+       352.7253,
+       1014.1268,
+       1023.9155
+      ]
+     },
+     {
+      "id": "Q006",
+      "event_time_ns": 5000000,
+      "bid_sizes": [
+       860,
+       780,
+       1180
+      ],
+      "ask_sizes": [
+       340,
+       1020,
+       1020
+      ]
+     },
+     {
+      "id": "Q007",
+      "event_time_ns": 6000000,
+      "bid_sizes": [
+       847.2747,
+       785.8732,
+       1176.0845
+      ],
+      "ask_sizes": [
+       352.7253,
+       1014.1268,
+       1023.9155
+      ]
+     },
+     {
+      "id": "Q008",
+      "event_time_ns": 7000000,
+      "bid_sizes": [
+       810.3444,
+       802.918,
+       1164.7214
+      ],
+      "ask_sizes": [
+       389.6556,
+       997.082,
+       1035.2786
+      ]
+     },
+     {
+      "id": "Q009",
+      "event_time_ns": 8000000,
+      "bid_sizes": [
+       752.8242,
+       829.4658,
+       1147.0228
+      ],
+      "ask_sizes": [
+       447.1758,
+       970.5342,
+       1052.9772
+      ]
+     },
+     {
+      "id": "Q010",
+      "event_time_ns": 9000000,
+      "bid_sizes": [
+       680.3444,
+       862.918,
+       1124.7214
+      ],
+      "ask_sizes": [
+       519.6556,
+       937.082,
+       1075.2786
+      ]
+     },
+     {
+      "id": "Q011",
+      "event_time_ns": 10000000,
+      "bid_sizes": [
+       600,
+       900,
+       1100
+      ],
+      "ask_sizes": [
+       600,
+       900,
+       1100
+      ]
+     },
+     {
+      "id": "Q012",
+      "event_time_ns": 11000000,
+      "bid_sizes": [
+       519.6556,
+       937.082,
+       1075.2786
+      ],
+      "ask_sizes": [
+       680.3444,
+       862.918,
+       1124.7214
+      ]
+     },
+     {
+      "id": "Q013",
+      "event_time_ns": 12000000,
+      "bid_sizes": [
+       447.1758,
+       970.5342,
+       1052.9772
+      ],
+      "ask_sizes": [
+       752.8242,
+       829.4658,
+       1147.0228
+      ]
+     },
+     {
+      "id": "Q014",
+      "event_time_ns": 13000000,
+      "bid_sizes": [
+       389.6556,
+       997.082,
+       1035.2786
+      ],
+      "ask_sizes": [
+       810.3444,
+       802.918,
+       1164.7214
+      ]
+     },
+     {
+      "id": "Q015",
+      "event_time_ns": 14000000,
+      "bid_sizes": [
+       352.7253,
+       1014.1268,
+       1023.9155
+      ],
+      "ask_sizes": [
+       847.2747,
+       785.8732,
+       1176.0845
+      ]
+     },
+     {
+      "id": "Q016",
+      "event_time_ns": 15000000,
+      "bid_sizes": [
+       340,
+       1020,
+       1020
+      ],
+      "ask_sizes": [
+       860,
+       780,
+       1180
+      ]
+     },
+     {
+      "id": "Q017",
+      "event_time_ns": 16000000,
+      "bid_sizes": [
+       352.7253,
+       1014.1268,
+       1023.9155
+      ],
+      "ask_sizes": [
+       847.2747,
+       785.8732,
+       1176.0845
+      ]
+     },
+     {
+      "id": "Q018",
+      "event_time_ns": 17000000,
+      "bid_sizes": [
+       389.6556,
+       997.082,
+       1035.2786
+      ],
+      "ask_sizes": [
+       810.3444,
+       802.918,
+       1164.7214
+      ]
+     },
+     {
+      "id": "Q019",
+      "event_time_ns": 18000000,
+      "bid_sizes": [
+       447.1758,
+       970.5342,
+       1052.9772
+      ],
+      "ask_sizes": [
+       752.8242,
+       829.4658,
+       1147.0228
+      ]
+     },
+     {
+      "id": "Q020",
+      "event_time_ns": 19000000,
+      "bid_sizes": [
+       519.6556,
+       937.082,
+       1075.2786
+      ],
+      "ask_sizes": [
+       680.3444,
+       862.918,
+       1124.7214
+      ]
+     },
+     {
+      "id": "Q021",
+      "event_time_ns": 20000000,
+      "bid_sizes": [
+       600,
+       900,
+       1100
+      ],
+      "ask_sizes": [
+       600,
+       900,
+       1100
+      ]
+     },
+     {
+      "id": "Q022",
+      "event_time_ns": 21000000,
+      "bid_sizes": [
+       680.3444,
+       862.918,
+       1124.7214
+      ],
+      "ask_sizes": [
+       519.6556,
+       937.082,
+       1075.2786
+      ]
+     },
+     {
+      "id": "Q023",
+      "event_time_ns": 22000000,
+      "bid_sizes": [
+       752.8242,
+       829.4658,
+       1147.0228
+      ],
+      "ask_sizes": [
+       447.1758,
+       970.5342,
+       1052.9772
+      ]
+     },
+     {
+      "id": "Q024",
+      "event_time_ns": 23000000,
+      "bid_sizes": [
+       810.3444,
+       802.918,
+       1164.7214
+      ],
+      "ask_sizes": [
+       389.6556,
+       997.082,
+       1035.2786
+      ]
+     },
+     {
+      "id": "Q025",
+      "event_time_ns": 24000000,
+      "bid_sizes": [
+       847.2747,
+       785.8732,
+       1176.0845
+      ],
+      "ask_sizes": [
+       352.7253,
+       1014.1268,
+       1023.9155
+      ]
+     },
+     {
+      "id": "Q026",
+      "event_time_ns": 25000000,
+      "bid_sizes": [
+       860,
+       780,
+       1180
+      ],
+      "ask_sizes": [
+       340,
+       1020,
+       1020
+      ]
+     },
+     {
+      "id": "Q027",
+      "event_time_ns": 26000000,
+      "bid_sizes": [
+       847.2747,
+       785.8732,
+       1176.0845
+      ],
+      "ask_sizes": [
+       352.7253,
+       1014.1268,
+       1023.9155
+      ]
+     },
+     {
+      "id": "Q028",
+      "event_time_ns": 27000000,
+      "bid_sizes": [
+       810.3444,
+       802.918,
+       1164.7214
+      ],
+      "ask_sizes": [
+       389.6556,
+       997.082,
+       1035.2786
+      ]
+     },
+     {
+      "id": "Q029",
+      "event_time_ns": 28000000,
+      "bid_sizes": [
+       752.8242,
+       829.4658,
+       1147.0228
+      ],
+      "ask_sizes": [
+       447.1758,
+       970.5342,
+       1052.9772
+      ]
+     },
+     {
+      "id": "Q030",
+      "event_time_ns": 29000000,
+      "bid_sizes": [
+       680.3444,
+       862.918,
+       1124.7214
+      ],
+      "ask_sizes": [
+       519.6556,
+       937.082,
+       1075.2786
+      ]
+     },
+     {
+      "id": "Q031",
+      "event_time_ns": 30000000,
+      "bid_sizes": [
+       600,
+       900,
+       1100
+      ],
+      "ask_sizes": [
+       600,
+       900,
+       1100
+      ]
+     },
+     {
+      "id": "Q032",
+      "event_time_ns": 31000000,
+      "bid_sizes": [
+       519.6556,
+       937.082,
+       1075.2786
+      ],
+      "ask_sizes": [
+       680.3444,
+       862.918,
+       1124.7214
+      ]
+     },
+     {
+      "id": "Q033",
+      "event_time_ns": 32000000,
+      "bid_sizes": [
+       447.1758,
+       970.5342,
+       1052.9772
+      ],
+      "ask_sizes": [
+       752.8242,
+       829.4658,
+       1147.0228
+      ]
+     },
+     {
+      "id": "Q034",
+      "event_time_ns": 33000000,
+      "bid_sizes": [
+       389.6556,
+       997.082,
+       1035.2786
+      ],
+      "ask_sizes": [
+       810.3444,
+       802.918,
+       1164.7214
+      ]
+     },
+     {
+      "id": "Q035",
+      "event_time_ns": 34000000,
+      "bid_sizes": [
+       352.7253,
+       1014.1268,
+       1023.9155
+      ],
+      "ask_sizes": [
+       847.2747,
+       785.8732,
+       1176.0845
+      ]
+     },
+     {
+      "id": "Q036",
+      "event_time_ns": 35000000,
+      "bid_sizes": [
+       340,
+       1020,
+       1020
+      ],
+      "ask_sizes": [
+       860,
+       780,
+       1180
+      ]
+     },
+     {
+      "id": "Q037",
+      "event_time_ns": 36000000,
+      "bid_sizes": [
+       352.7253,
+       1014.1268,
+       1023.9155
+      ],
+      "ask_sizes": [
+       847.2747,
+       785.8732,
+       1176.0845
+      ]
+     },
+     {
+      "id": "Q038",
+      "event_time_ns": 37000000,
+      "bid_sizes": [
+       389.6556,
+       997.082,
+       1035.2786
+      ],
+      "ask_sizes": [
+       810.3444,
+       802.918,
+       1164.7214
+      ]
+     },
+     {
+      "id": "Q039",
+      "event_time_ns": 38000000,
+      "bid_sizes": [
+       447.1758,
+       970.5342,
+       1052.9772
+      ],
+      "ask_sizes": [
+       752.8242,
+       829.4658,
+       1147.0228
+      ]
+     },
+     {
+      "id": "Q040",
+      "event_time_ns": 39000000,
+      "bid_sizes": [
+       519.6556,
+       937.082,
+       1075.2786
+      ],
+      "ask_sizes": [
+       680.3444,
+       862.918,
+       1124.7214
+      ]
+     },
+     {
+      "id": "Q041",
+      "event_time_ns": 40000000,
+      "bid_sizes": [
+       600,
+       900,
+       1100
+      ],
+      "ask_sizes": [
+       600,
+       900,
+       1100
+      ]
+     },
+     {
+      "id": "Q042",
+      "event_time_ns": 41000000,
+      "bid_sizes": [
+       680.3444,
+       862.918,
+       1124.7214
+      ],
+      "ask_sizes": [
+       519.6556,
+       937.082,
+       1075.2786
+      ]
+     },
+     {
+      "id": "Q043",
+      "event_time_ns": 42000000,
+      "bid_sizes": [
+       752.8242,
+       829.4658,
+       1147.0228
+      ],
+      "ask_sizes": [
+       447.1758,
+       970.5342,
+       1052.9772
+      ]
+     },
+     {
+      "id": "Q044",
+      "event_time_ns": 43000000,
+      "bid_sizes": [
+       810.3444,
+       802.918,
+       1164.7214
+      ],
+      "ask_sizes": [
+       389.6556,
+       997.082,
+       1035.2786
+      ]
+     },
+     {
+      "id": "Q045",
+      "event_time_ns": 44000000,
+      "bid_sizes": [
+       847.2747,
+       785.8732,
+       1176.0845
+      ],
+      "ask_sizes": [
+       352.7253,
+       1014.1268,
+       1023.9155
+      ]
+     },
+     {
+      "id": "Q046",
+      "event_time_ns": 45000000,
+      "bid_sizes": [
+       860,
+       780,
+       1180
+      ],
+      "ask_sizes": [
+       340,
+       1020,
+       1020
+      ]
+     },
+     {
+      "id": "Q047",
+      "event_time_ns": 46000000,
+      "bid_sizes": [
+       847.2747,
+       785.8732,
+       1176.0845
+      ],
+      "ask_sizes": [
+       352.7253,
+       1014.1268,
+       1023.9155
+      ]
+     },
+     {
+      "id": "Q048",
+      "event_time_ns": 47000000,
+      "bid_sizes": [
+       810.3444,
+       802.918,
+       1164.7214
+      ],
+      "ask_sizes": [
+       389.6556,
+       997.082,
+       1035.2786
+      ]
+     },
+     {
+      "id": "Q049",
+      "event_time_ns": 48000000,
+      "bid_sizes": [
+       752.8242,
+       829.4658,
+       1147.0228
+      ],
+      "ask_sizes": [
+       447.1758,
+       970.5342,
+       1052.9772
+      ]
+     },
+     {
+      "id": "Q050",
+      "event_time_ns": 49000000,
+      "bid_sizes": [
+       680.3444,
+       862.918,
+       1124.7214
+      ],
+      "ask_sizes": [
+       519.6556,
+       937.082,
+       1075.2786
+      ]
+     },
+     {
+      "id": "Q051",
+      "event_time_ns": 50000000,
+      "bid_sizes": [
+       600,
+       900,
+       1100
+      ],
+      "ask_sizes": [
+       600,
+       900,
+       1100
+      ]
+     },
+     {
+      "id": "Q052",
+      "event_time_ns": 51000000,
+      "bid_sizes": [
+       519.6556,
+       937.082,
+       1075.2786
+      ],
+      "ask_sizes": [
+       680.3444,
+       862.918,
+       1124.7214
+      ]
+     },
+     {
+      "id": "Q053",
+      "event_time_ns": 52000000,
+      "bid_sizes": [
+       447.1758,
+       970.5342,
+       1052.9772
+      ],
+      "ask_sizes": [
+       752.8242,
+       829.4658,
+       1147.0228
+      ]
+     },
+     {
+      "id": "Q054",
+      "event_time_ns": 53000000,
+      "bid_sizes": [
+       389.6556,
+       997.082,
+       1035.2786
+      ],
+      "ask_sizes": [
+       810.3444,
+       802.918,
+       1164.7214
+      ]
+     },
+     {
+      "id": "Q055",
+      "event_time_ns": 54000000,
+      "bid_sizes": [
+       352.7253,
+       1014.1268,
+       1023.9155
+      ],
+      "ask_sizes": [
+       847.2747,
+       785.8732,
+       1176.0845
+      ]
+     },
+     {
+      "id": "Q056",
+      "event_time_ns": 55000000,
+      "bid_sizes": [
+       340,
+       1020,
+       1020
+      ],
+      "ask_sizes": [
+       860,
+       780,
+       1180
+      ]
+     },
+     {
+      "id": "Q057",
+      "event_time_ns": 56000000,
+      "bid_sizes": [
+       352.7253,
+       1014.1268,
+       1023.9155
+      ],
+      "ask_sizes": [
+       847.2747,
+       785.8732,
+       1176.0845
+      ]
+     },
+     {
+      "id": "Q058",
+      "event_time_ns": 57000000,
+      "bid_sizes": [
+       389.6556,
+       997.082,
+       1035.2786
+      ],
+      "ask_sizes": [
+       810.3444,
+       802.918,
+       1164.7214
+      ]
+     },
+     {
+      "id": "Q059",
+      "event_time_ns": 58000000,
+      "bid_sizes": [
+       447.1758,
+       970.5342,
+       1052.9772
+      ],
+      "ask_sizes": [
+       752.8242,
+       829.4658,
+       1147.0228
+      ]
+     },
+     {
+      "id": "Q060",
+      "event_time_ns": 59000000,
+      "bid_sizes": [
+       519.6556,
+       937.082,
+       1075.2786
+      ],
+      "ask_sizes": [
+       680.3444,
+       862.918,
+       1124.7214
+      ]
+     }
+    ],
+    1,
+    1
+   ],
+   "expected": {
+    "model": "signed-queue-imbalance",
+    "state": "estimated",
+    "levels": 1,
+    "decay": 1,
+    "observation_count": 60,
+    "valid_count": 60,
+    "unknown_count": 0,
+    "mean_imbalance": 0,
+    "last_imbalance": -0.1339073333,
+    "max_absolute_imbalance": 0.4333333333,
+    "trace": [
+     {
+      "id": "Q001",
+      "index": 0,
+      "bid_depth": 600,
+      "ask_depth": 600,
+      "total_depth": 1200,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q002",
+      "index": 1,
+      "bid_depth": 680.3444,
+      "ask_depth": 519.6556,
+      "total_depth": 1200,
+      "imbalance": 0.1339073333,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q003",
+      "index": 2,
+      "bid_depth": 752.8242,
+      "ask_depth": 447.1758,
+      "total_depth": 1200,
+      "imbalance": 0.254707,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q004",
+      "index": 3,
+      "bid_depth": 810.3444,
+      "ask_depth": 389.6556,
+      "total_depth": 1200,
+      "imbalance": 0.350574,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q005",
+      "index": 4,
+      "bid_depth": 847.2747,
+      "ask_depth": 352.7253,
+      "total_depth": 1200,
+      "imbalance": 0.4121245,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q006",
+      "index": 5,
+      "bid_depth": 860,
+      "ask_depth": 340,
+      "total_depth": 1200,
+      "imbalance": 0.4333333333,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q007",
+      "index": 6,
+      "bid_depth": 847.2747,
+      "ask_depth": 352.7253,
+      "total_depth": 1200,
+      "imbalance": 0.4121245,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q008",
+      "index": 7,
+      "bid_depth": 810.3444,
+      "ask_depth": 389.6556,
+      "total_depth": 1200,
+      "imbalance": 0.350574,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q009",
+      "index": 8,
+      "bid_depth": 752.8242,
+      "ask_depth": 447.1758,
+      "total_depth": 1200,
+      "imbalance": 0.254707,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q010",
+      "index": 9,
+      "bid_depth": 680.3444,
+      "ask_depth": 519.6556,
+      "total_depth": 1200,
+      "imbalance": 0.1339073333,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q011",
+      "index": 10,
+      "bid_depth": 600,
+      "ask_depth": 600,
+      "total_depth": 1200,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q012",
+      "index": 11,
+      "bid_depth": 519.6556,
+      "ask_depth": 680.3444,
+      "total_depth": 1200,
+      "imbalance": -0.1339073333,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q013",
+      "index": 12,
+      "bid_depth": 447.1758,
+      "ask_depth": 752.8242,
+      "total_depth": 1200,
+      "imbalance": -0.254707,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q014",
+      "index": 13,
+      "bid_depth": 389.6556,
+      "ask_depth": 810.3444,
+      "total_depth": 1200,
+      "imbalance": -0.350574,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q015",
+      "index": 14,
+      "bid_depth": 352.7253,
+      "ask_depth": 847.2747,
+      "total_depth": 1200,
+      "imbalance": -0.4121245,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q016",
+      "index": 15,
+      "bid_depth": 340,
+      "ask_depth": 860,
+      "total_depth": 1200,
+      "imbalance": -0.4333333333,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q017",
+      "index": 16,
+      "bid_depth": 352.7253,
+      "ask_depth": 847.2747,
+      "total_depth": 1200,
+      "imbalance": -0.4121245,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q018",
+      "index": 17,
+      "bid_depth": 389.6556,
+      "ask_depth": 810.3444,
+      "total_depth": 1200,
+      "imbalance": -0.350574,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q019",
+      "index": 18,
+      "bid_depth": 447.1758,
+      "ask_depth": 752.8242,
+      "total_depth": 1200,
+      "imbalance": -0.254707,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q020",
+      "index": 19,
+      "bid_depth": 519.6556,
+      "ask_depth": 680.3444,
+      "total_depth": 1200,
+      "imbalance": -0.1339073333,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q021",
+      "index": 20,
+      "bid_depth": 600,
+      "ask_depth": 600,
+      "total_depth": 1200,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q022",
+      "index": 21,
+      "bid_depth": 680.3444,
+      "ask_depth": 519.6556,
+      "total_depth": 1200,
+      "imbalance": 0.1339073333,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q023",
+      "index": 22,
+      "bid_depth": 752.8242,
+      "ask_depth": 447.1758,
+      "total_depth": 1200,
+      "imbalance": 0.254707,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q024",
+      "index": 23,
+      "bid_depth": 810.3444,
+      "ask_depth": 389.6556,
+      "total_depth": 1200,
+      "imbalance": 0.350574,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q025",
+      "index": 24,
+      "bid_depth": 847.2747,
+      "ask_depth": 352.7253,
+      "total_depth": 1200,
+      "imbalance": 0.4121245,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q026",
+      "index": 25,
+      "bid_depth": 860,
+      "ask_depth": 340,
+      "total_depth": 1200,
+      "imbalance": 0.4333333333,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q027",
+      "index": 26,
+      "bid_depth": 847.2747,
+      "ask_depth": 352.7253,
+      "total_depth": 1200,
+      "imbalance": 0.4121245,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q028",
+      "index": 27,
+      "bid_depth": 810.3444,
+      "ask_depth": 389.6556,
+      "total_depth": 1200,
+      "imbalance": 0.350574,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q029",
+      "index": 28,
+      "bid_depth": 752.8242,
+      "ask_depth": 447.1758,
+      "total_depth": 1200,
+      "imbalance": 0.254707,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q030",
+      "index": 29,
+      "bid_depth": 680.3444,
+      "ask_depth": 519.6556,
+      "total_depth": 1200,
+      "imbalance": 0.1339073333,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q031",
+      "index": 30,
+      "bid_depth": 600,
+      "ask_depth": 600,
+      "total_depth": 1200,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q032",
+      "index": 31,
+      "bid_depth": 519.6556,
+      "ask_depth": 680.3444,
+      "total_depth": 1200,
+      "imbalance": -0.1339073333,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q033",
+      "index": 32,
+      "bid_depth": 447.1758,
+      "ask_depth": 752.8242,
+      "total_depth": 1200,
+      "imbalance": -0.254707,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q034",
+      "index": 33,
+      "bid_depth": 389.6556,
+      "ask_depth": 810.3444,
+      "total_depth": 1200,
+      "imbalance": -0.350574,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q035",
+      "index": 34,
+      "bid_depth": 352.7253,
+      "ask_depth": 847.2747,
+      "total_depth": 1200,
+      "imbalance": -0.4121245,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q036",
+      "index": 35,
+      "bid_depth": 340,
+      "ask_depth": 860,
+      "total_depth": 1200,
+      "imbalance": -0.4333333333,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q037",
+      "index": 36,
+      "bid_depth": 352.7253,
+      "ask_depth": 847.2747,
+      "total_depth": 1200,
+      "imbalance": -0.4121245,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q038",
+      "index": 37,
+      "bid_depth": 389.6556,
+      "ask_depth": 810.3444,
+      "total_depth": 1200,
+      "imbalance": -0.350574,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q039",
+      "index": 38,
+      "bid_depth": 447.1758,
+      "ask_depth": 752.8242,
+      "total_depth": 1200,
+      "imbalance": -0.254707,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q040",
+      "index": 39,
+      "bid_depth": 519.6556,
+      "ask_depth": 680.3444,
+      "total_depth": 1200,
+      "imbalance": -0.1339073333,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q041",
+      "index": 40,
+      "bid_depth": 600,
+      "ask_depth": 600,
+      "total_depth": 1200,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q042",
+      "index": 41,
+      "bid_depth": 680.3444,
+      "ask_depth": 519.6556,
+      "total_depth": 1200,
+      "imbalance": 0.1339073333,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q043",
+      "index": 42,
+      "bid_depth": 752.8242,
+      "ask_depth": 447.1758,
+      "total_depth": 1200,
+      "imbalance": 0.254707,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q044",
+      "index": 43,
+      "bid_depth": 810.3444,
+      "ask_depth": 389.6556,
+      "total_depth": 1200,
+      "imbalance": 0.350574,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q045",
+      "index": 44,
+      "bid_depth": 847.2747,
+      "ask_depth": 352.7253,
+      "total_depth": 1200,
+      "imbalance": 0.4121245,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q046",
+      "index": 45,
+      "bid_depth": 860,
+      "ask_depth": 340,
+      "total_depth": 1200,
+      "imbalance": 0.4333333333,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q047",
+      "index": 46,
+      "bid_depth": 847.2747,
+      "ask_depth": 352.7253,
+      "total_depth": 1200,
+      "imbalance": 0.4121245,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q048",
+      "index": 47,
+      "bid_depth": 810.3444,
+      "ask_depth": 389.6556,
+      "total_depth": 1200,
+      "imbalance": 0.350574,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q049",
+      "index": 48,
+      "bid_depth": 752.8242,
+      "ask_depth": 447.1758,
+      "total_depth": 1200,
+      "imbalance": 0.254707,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q050",
+      "index": 49,
+      "bid_depth": 680.3444,
+      "ask_depth": 519.6556,
+      "total_depth": 1200,
+      "imbalance": 0.1339073333,
+      "side": "bid-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q051",
+      "index": 50,
+      "bid_depth": 600,
+      "ask_depth": 600,
+      "total_depth": 1200,
+      "imbalance": 0,
+      "side": "balanced",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q052",
+      "index": 51,
+      "bid_depth": 519.6556,
+      "ask_depth": 680.3444,
+      "total_depth": 1200,
+      "imbalance": -0.1339073333,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q053",
+      "index": 52,
+      "bid_depth": 447.1758,
+      "ask_depth": 752.8242,
+      "total_depth": 1200,
+      "imbalance": -0.254707,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q054",
+      "index": 53,
+      "bid_depth": 389.6556,
+      "ask_depth": 810.3444,
+      "total_depth": 1200,
+      "imbalance": -0.350574,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q055",
+      "index": 54,
+      "bid_depth": 352.7253,
+      "ask_depth": 847.2747,
+      "total_depth": 1200,
+      "imbalance": -0.4121245,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q056",
+      "index": 55,
+      "bid_depth": 340,
+      "ask_depth": 860,
+      "total_depth": 1200,
+      "imbalance": -0.4333333333,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q057",
+      "index": 56,
+      "bid_depth": 352.7253,
+      "ask_depth": 847.2747,
+      "total_depth": 1200,
+      "imbalance": -0.4121245,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q058",
+      "index": 57,
+      "bid_depth": 389.6556,
+      "ask_depth": 810.3444,
+      "total_depth": 1200,
+      "imbalance": -0.350574,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q059",
+      "index": 58,
+      "bid_depth": 447.1758,
+      "ask_depth": 752.8242,
+      "total_depth": 1200,
+      "imbalance": -0.254707,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     },
+     {
+      "id": "Q060",
+      "index": 59,
+      "bid_depth": 519.6556,
+      "ask_depth": 680.3444,
+      "total_depth": 1200,
+      "imbalance": -0.1339073333,
+      "side": "ask-heavy",
+      "reason": "normalized-depth"
+     }
+    ]
+   }
+  }
+ ]
+}

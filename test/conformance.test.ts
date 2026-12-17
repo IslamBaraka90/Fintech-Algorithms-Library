@@ -2,12 +2,8 @@
  * Conformance — every topic that ships machine-checkable numbers in the
  * edufintech catalog must reproduce them.
  *
- * These are the same values the published article walks the reader through and
- * the same values the standalone per-algorithm repo asserts, so a green run
- * means the package, the article and the repo agree on the arithmetic.
- *
- * The catalog stores results in several shapes. `scripts/sync.mjs` copies
- * each fixture verbatim and records which one applies in `_manifest.json`:
+ * The catalog stores results in several shapes. `scripts/sync.mjs` copies or
+ * binds those reference cases and identifies their format in `_manifest.json`:
  *
  *   A  { input, expected }                      — call entry(input), compare fields
  *   B  { rows, expected: { status, value } }    — call entry(rows | rows.at(-1), ...params)
@@ -20,9 +16,10 @@
  *                                                 warm-up, causality and boundaries
  *   F  scenario lists
  *   G  ordered arguments with Python results (including async calls)
+ *   H  named reference cases with ordered arguments and expected fields
  *
- * Fixtures are never edited here. Tests run straight off `src/` via Node's
- * type-stripping — no build required.
+ * By default these tests run against src/ via Node's type-stripping. Set
+ * FINTECH_TEST_INSTALLED=1 to exercise the package's public subpaths.
  */
 
 import { test, describe } from "node:test";
@@ -39,7 +36,7 @@ interface ManifestTopic {
   entry: string;
   archetype: string;
   fixture: string | null;
-  convention: "A" | "B" | "C" | "D" | "E" | "F" | "G" | "none";
+  convention: "A" | "B" | "C" | "D" | "E" | "F" | "G" | "H" | "none";
   entryParams: string[];
   fixtureKeys: string[];
 }
@@ -49,25 +46,16 @@ const manifest = JSON.parse(readFileSync(join(HERE, "_manifest.json"), "utf8")) 
   topics: ManifestTopic[];
 };
 
-/**
- * Fields a catalog fixture states in different units from the implementation.
- * Excluded here rather than "corrected" on either side, because the catalog's
- * own test does not assert them and the right unit is an editorial decision.
- *
- * D04-F04-A06: the fixture writes `breadth_separation: -0.13` (per unit) while
- * the implementation returns -130 (scaled by `breadth_scale: 1000`). The
- * catalog's own suite asserts only `status` and `confirmation_date`.
- */
-const KNOWN_FIXTURE_DISCREPANCIES: Record<string, string[]> = {
-  "D04-F04-A06": ["breadth_separation"],
-};
-
 const runnable = manifest.topics.filter((t) => t.fixture && t.convention !== "none");
 const loadFixture = (t: ManifestTopic) =>
   JSON.parse(readFileSync(join(HERE, "fixtures", t.fixture as string), "utf8")) as Record<string, unknown>;
 
+const loadModule = (t: ManifestTopic) => process.env.FINTECH_TEST_INSTALLED === "1"
+  ? import(`fintech-algorithms/${t.path}`)
+  : import(`../src/${t.path}/index.ts`);
+
 const loadEntry = async (t: ManifestTopic) => {
-  const mod = (await import(`../src/${t.path}/index.ts`)) as Record<string, unknown>;
+  const mod = (await loadModule(t)) as Record<string, unknown>;
   const fn = mod.run ?? mod[t.entry];
   assert.equal(typeof fn, "function", `${t.id} exposes no callable entry (${t.entry})`);
   return fn as (...args: unknown[]) => unknown;
@@ -260,9 +248,113 @@ function conventionDArgs(topic: ManifestTopic, input: unknown): unknown[] {
   return args;
 }
 
+// A reference can state a subset of the result fields. Compare entire arrays
+// in order, including their length, and require every asserted field to exist.
+// Missing values, NaN and infinities must never pass a tolerance check.
+function checkReference(actual: unknown, expected: unknown, label: string): number {
+  if (typeof expected === "number") {
+    assert.ok(typeof actual === "number" && Number.isFinite(actual) && Number.isFinite(expected), label);
+    // The scale regressions include nonzero risks as small as 2e-17.
+    const tolerance = expected !== 0 && Math.abs(expected) < 1e-9 && label.startsWith("D14-")
+      ? 1e-8 * Math.abs(expected) : 1e-10 + 1e-8 * Math.abs(expected);
+    assert.ok(Math.abs(actual - expected) <= tolerance, `${label}: expected ${expected}, got ${actual}`);
+    return 1;
+  }
+  if (expected === null || typeof expected !== "object") {
+    assert.deepStrictEqual(actual, expected, label);
+    // EPS results encode exact decimal and rational values as strings.
+    // Compare them verbatim so rounding and the sign cannot change.
+    return typeof expected === "string" && /^-?\d+(?:[./]\d+)?$/.test(expected) ? 1 : 0;
+  }
+  assert.ok(actual !== null && typeof actual === "object", label);
+  assert.equal(Array.isArray(actual), Array.isArray(expected), label);
+  if (Array.isArray(expected)) assert.equal((actual as unknown[]).length, expected.length, label);
+  let numbers = 0;
+  for (const [key, value] of Object.entries(expected)) {
+    const path = label + "." + key;
+    assert.ok(Object.hasOwn(actual, key), "missing " + path);
+    numbers += checkReference((actual as Record<string, unknown>)[key], value, path);
+  }
+  return numbers;
+}
+
+// Four market-data entries validate or classify rather than returning a
+// numeric metric directly. Exercise run() itself and the related counts or
+// calculations. The session grid and latency monitor are public siblings.
+async function referenceResult(topic: ManifestTopic, args: unknown[]) {
+  const run = await loadEntry(topic);
+  if (topic.id === "D01-F03-A04") {
+    const {sessionGrid} = await loadModule(topic);
+    const calendar = args[0] as { sessions: { session_date: string; close: string; open: string }[] };
+    assert.equal(run(calendar), undefined);
+    const invalid = structuredClone(calendar);
+    invalid.sessions[0].close = invalid.sessions[0].open;
+    assert.throws(() => run(invalid), "zero-length session accepted");
+    return calendar.sessions.map(({session_date}) => {
+      const rows: {bar_open: string; bar_close: string}[] = sessionGrid(calendar, session_date, 30);
+      const minutes = rows.reduce((sum, row, i) => {
+        if (i) assert.equal(row.bar_open, rows[i - 1].bar_close);
+        const width = (Date.parse(row.bar_close) - Date.parse(row.bar_open)) / 60_000;
+        assert.equal(width, 30);
+        return sum + width;
+      }, 0);
+      return {count: rows.length, minutes, open: rows[0].bar_open, close: rows.at(-1)?.bar_close};
+    });
+  }
+  if (topic.id === "D01-F04-A01") {
+    const counts: Record<string, number> = {};
+    const labels = (args[0] as unknown[]).map(row => {
+      const {classification} = run(row) as {classification: string};
+      counts[classification] = (counts[classification] ?? 0) + 1;
+      return classification;
+    });
+    return {counts, labels};
+  }
+  if (topic.id === "D01-F04-A02") {
+    const {monitor} = await loadModule(topic);
+    const [profile, events, thresholds] = args as [unknown, unknown[], {warning: number; critical: number}];
+    return {profile: run(profile), summary: monitor(events, profile, thresholds.warning, thresholds.critical)};
+  }
+  if (topic.id === "D01-F04-A04") {
+    const {status, changes} = run(...args) as {status: string; changes: {kind: string}[]};
+    return {status, kinds: changes.map(change => change.kind), changeCount: changes.length};
+  }
+  return run(...args);
+}
+
 describe("conformance: catalog worked examples", () => {
-  test("the catalog still ships fixtures to check", () => {
-    assert.ok(runnable.length > 0, "no runnable fixtures found — did scripts/sync.mjs run?");
+  test("every topic has a runnable reference fixture", () => {
+    assert.ok(manifest.topicCount > 0);
+    assert.equal(manifest.topics.length, manifest.topicCount);
+    const supported = new Set(["A", "B", "C", "D", "E", "F", "G", "H"]);
+    const missing = manifest.topics.filter(t => !t.fixture || !supported.has(t.convention));
+    assert.deepEqual(missing.map(t => t.id), [], "topics without a supported reference fixture");
+  });
+
+  test("the result comparator rejects numerical drift, invalid values and missing fields", () => {
+    assert.throws(() => checkReference(0, 2e-17, "D14-scale"));
+    assert.throws(() => checkReference([0.5, 0.49], [0.5, 0.5], "weights"));
+    assert.throws(() => checkReference({price: NaN}, {price: 2}, "quote"));
+    assert.throws(() => checkReference({}, {price: 2}, "quote"));
+    assert.throws(() => checkReference("2.1", "2.10", "eps"));
+    assert.throws(() => checkReference([2], [2, 3], "series"));
+  });
+
+  describe("H · catalog reference cases", () => {
+    for (const topic of runnable.filter(t => t.convention === "H")) {
+      const {cases} = loadFixture(topic) as {cases: {name: string; source: string; args: unknown[]; expected: unknown}[]};
+      assert.ok(cases.length > 0, topic.id);
+      for (const {name, source, args, expected} of cases) {
+        test(`${topic.id} — ${name}`, async () => {
+          assert.ok(name && source && Array.isArray(args) && args.length, topic.id);
+          const input = structuredClone(args);
+          const actual = await referenceResult(topic, input);
+          assert.deepStrictEqual(input, args, "mutated input");
+          const numbers = checkReference(actual, expected, topic.id + "." + name);
+          assert.ok(numbers > 0, "reference case did not compare a number");
+        });
+      }
+    }
   });
 
   describe("G · Python reference calls", () => {
@@ -453,8 +545,10 @@ describe("conformance: catalog worked examples", () => {
         const run = await loadEntry(topic);
         const params = fixture.parameters ?? {};
 
-        // Bind declared parameters after the first (the rows argument) by name.
-        const extras = topic.entryParams.slice(1).map((name) => params[name] ?? params[name.replace(/_/g, "")]);
+        // Match both sides: e.g. breadth_scale must reach breadthScale,
+        // or the detector silently uses 1 instead of the supplied 1000.
+        const supplied = new Map(Object.entries(params).map(([k, v]) => [flattenedName(k), v]));
+        const extras = topic.entryParams.slice(1).map(name => supplied.get(flattenedName(name)));
         while (extras.length && extras.at(-1) === undefined) extras.pop();
 
         const attempts: Array<() => unknown> = [
@@ -486,9 +580,7 @@ describe("conformance: catalog worked examples", () => {
         ) as Array<Record<string, unknown>> | undefined;
         const lookup = (field: string) => (field in actual ? actual[field] : detail?.[0]?.[field]);
 
-        const skip = KNOWN_FIXTURE_DISCREPANCIES[topic.id] ?? [];
         for (const [field, want] of Object.entries(fixture.expected)) {
-          if (skip.includes(field)) continue;
           closeEnough(lookup(field), want, `${topic.id}: field \`${field}\``);
         }
       });

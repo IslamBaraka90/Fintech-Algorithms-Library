@@ -1,0 +1,1264 @@
+{
+ "cases": [
+  {
+   "name": "healthy-single/current-oracle",
+   "source": "datasets/canonical-output.json",
+   "args": [
+    {
+     "collateral": [
+      {
+       "asset": "WETH",
+       "quantity": 2,
+       "price": 2000,
+       "liquidation_threshold": 0.8,
+       "eligible": true
+      }
+     ],
+     "debts": [
+      {
+       "asset": "USDC",
+       "quantity": 2500,
+       "price": 1
+      }
+     ],
+     "selected_asset": "WETH"
+    },
+    {
+     "collateral_price_multiplier": 1,
+     "debt_price_multiplier": 1
+    }
+   ],
+   "expected": {
+    "total_collateral_value": 4000,
+    "threshold_adjusted_collateral_value": 3200,
+    "total_debt_value": 2500,
+    "weighted_average_liquidation_threshold": 0.8,
+    "health_factor": 1.28,
+    "buffer_value": 700,
+    "state": "above-threshold",
+    "collateral_ledger": [
+     {
+      "asset": "WETH",
+      "value": 4000,
+      "threshold": 0.8,
+      "eligible": true,
+      "adjusted_contribution": 3200
+     }
+    ],
+    "debt_ledger": [
+     {
+      "asset": "USDC",
+      "value": 2500
+     }
+    ],
+    "trace": [
+     {
+      "collateral_price_multiplier": 0.4,
+      "health_factor": 0.512,
+      "adjusted_collateral_value": 1280
+     },
+     {
+      "collateral_price_multiplier": 0.4041666667,
+      "health_factor": 0.5173333333,
+      "adjusted_collateral_value": 1293.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.4083333333,
+      "health_factor": 0.5226666667,
+      "adjusted_collateral_value": 1306.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.4125,
+      "health_factor": 0.528,
+      "adjusted_collateral_value": 1320
+     },
+     {
+      "collateral_price_multiplier": 0.4166666667,
+      "health_factor": 0.5333333333,
+      "adjusted_collateral_value": 1333.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.4208333333,
+      "health_factor": 0.5386666667,
+      "adjusted_collateral_value": 1346.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.425,
+      "health_factor": 0.544,
+      "adjusted_collateral_value": 1360
+     },
+     {
+      "collateral_price_multiplier": 0.4291666667,
+      "health_factor": 0.5493333333,
+      "adjusted_collateral_value": 1373.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.4333333333,
+      "health_factor": 0.5546666667,
+      "adjusted_collateral_value": 1386.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.4375,
+      "health_factor": 0.56,
+      "adjusted_collateral_value": 1400
+     },
+     {
+      "collateral_price_multiplier": 0.4416666667,
+      "health_factor": 0.5653333333,
+      "adjusted_collateral_value": 1413.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.4458333333,
+      "health_factor": 0.5706666667,
+      "adjusted_collateral_value": 1426.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.45,
+      "health_factor": 0.576,
+      "adjusted_collateral_value": 1440
+     },
+     {
+      "collateral_price_multiplier": 0.4541666667,
+      "health_factor": 0.5813333333,
+      "adjusted_collateral_value": 1453.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.4583333333,
+      "health_factor": 0.5866666667,
+      "adjusted_collateral_value": 1466.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.4625,
+      "health_factor": 0.592,
+      "adjusted_collateral_value": 1480
+     },
+     {
+      "collateral_price_multiplier": 0.4666666667,
+      "health_factor": 0.5973333333,
+      "adjusted_collateral_value": 1493.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.4708333333,
+      "health_factor": 0.6026666667,
+      "adjusted_collateral_value": 1506.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.475,
+      "health_factor": 0.608,
+      "adjusted_collateral_value": 1520
+     },
+     {
+      "collateral_price_multiplier": 0.4791666667,
+      "health_factor": 0.6133333333,
+      "adjusted_collateral_value": 1533.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.4833333333,
+      "health_factor": 0.6186666667,
+      "adjusted_collateral_value": 1546.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.4875,
+      "health_factor": 0.624,
+      "adjusted_collateral_value": 1560
+     },
+     {
+      "collateral_price_multiplier": 0.4916666667,
+      "health_factor": 0.6293333333,
+      "adjusted_collateral_value": 1573.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.4958333333,
+      "health_factor": 0.6346666667,
+      "adjusted_collateral_value": 1586.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.5,
+      "health_factor": 0.64,
+      "adjusted_collateral_value": 1600
+     },
+     {
+      "collateral_price_multiplier": 0.5041666667,
+      "health_factor": 0.6453333333,
+      "adjusted_collateral_value": 1613.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.5083333333,
+      "health_factor": 0.6506666667,
+      "adjusted_collateral_value": 1626.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.5125,
+      "health_factor": 0.656,
+      "adjusted_collateral_value": 1640
+     },
+     {
+      "collateral_price_multiplier": 0.5166666667,
+      "health_factor": 0.6613333333,
+      "adjusted_collateral_value": 1653.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.5208333333,
+      "health_factor": 0.6666666667,
+      "adjusted_collateral_value": 1666.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.525,
+      "health_factor": 0.672,
+      "adjusted_collateral_value": 1680
+     },
+     {
+      "collateral_price_multiplier": 0.5291666667,
+      "health_factor": 0.6773333333,
+      "adjusted_collateral_value": 1693.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.5333333333,
+      "health_factor": 0.6826666667,
+      "adjusted_collateral_value": 1706.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.5375,
+      "health_factor": 0.688,
+      "adjusted_collateral_value": 1720
+     },
+     {
+      "collateral_price_multiplier": 0.5416666667,
+      "health_factor": 0.6933333333,
+      "adjusted_collateral_value": 1733.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.5458333333,
+      "health_factor": 0.6986666667,
+      "adjusted_collateral_value": 1746.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.55,
+      "health_factor": 0.704,
+      "adjusted_collateral_value": 1760
+     },
+     {
+      "collateral_price_multiplier": 0.5541666667,
+      "health_factor": 0.7093333333,
+      "adjusted_collateral_value": 1773.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.5583333333,
+      "health_factor": 0.7146666667,
+      "adjusted_collateral_value": 1786.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.5625,
+      "health_factor": 0.72,
+      "adjusted_collateral_value": 1800
+     },
+     {
+      "collateral_price_multiplier": 0.5666666667,
+      "health_factor": 0.7253333333,
+      "adjusted_collateral_value": 1813.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.5708333333,
+      "health_factor": 0.7306666667,
+      "adjusted_collateral_value": 1826.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.575,
+      "health_factor": 0.736,
+      "adjusted_collateral_value": 1840
+     },
+     {
+      "collateral_price_multiplier": 0.5791666667,
+      "health_factor": 0.7413333333,
+      "adjusted_collateral_value": 1853.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.5833333333,
+      "health_factor": 0.7466666667,
+      "adjusted_collateral_value": 1866.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.5875,
+      "health_factor": 0.752,
+      "adjusted_collateral_value": 1880
+     },
+     {
+      "collateral_price_multiplier": 0.5916666667,
+      "health_factor": 0.7573333333,
+      "adjusted_collateral_value": 1893.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.5958333333,
+      "health_factor": 0.7626666667,
+      "adjusted_collateral_value": 1906.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.6,
+      "health_factor": 0.768,
+      "adjusted_collateral_value": 1920
+     },
+     {
+      "collateral_price_multiplier": 0.6041666667,
+      "health_factor": 0.7733333333,
+      "adjusted_collateral_value": 1933.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.6083333333,
+      "health_factor": 0.7786666667,
+      "adjusted_collateral_value": 1946.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.6125,
+      "health_factor": 0.784,
+      "adjusted_collateral_value": 1960
+     },
+     {
+      "collateral_price_multiplier": 0.6166666667,
+      "health_factor": 0.7893333333,
+      "adjusted_collateral_value": 1973.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.6208333333,
+      "health_factor": 0.7946666667,
+      "adjusted_collateral_value": 1986.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.625,
+      "health_factor": 0.8,
+      "adjusted_collateral_value": 2000
+     },
+     {
+      "collateral_price_multiplier": 0.6291666667,
+      "health_factor": 0.8053333333,
+      "adjusted_collateral_value": 2013.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.6333333333,
+      "health_factor": 0.8106666667,
+      "adjusted_collateral_value": 2026.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.6375,
+      "health_factor": 0.816,
+      "adjusted_collateral_value": 2040
+     },
+     {
+      "collateral_price_multiplier": 0.6416666667,
+      "health_factor": 0.8213333333,
+      "adjusted_collateral_value": 2053.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.6458333333,
+      "health_factor": 0.8266666667,
+      "adjusted_collateral_value": 2066.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.65,
+      "health_factor": 0.832,
+      "adjusted_collateral_value": 2080
+     },
+     {
+      "collateral_price_multiplier": 0.6541666667,
+      "health_factor": 0.8373333333,
+      "adjusted_collateral_value": 2093.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.6583333333,
+      "health_factor": 0.8426666667,
+      "adjusted_collateral_value": 2106.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.6625,
+      "health_factor": 0.848,
+      "adjusted_collateral_value": 2120
+     },
+     {
+      "collateral_price_multiplier": 0.6666666667,
+      "health_factor": 0.8533333333,
+      "adjusted_collateral_value": 2133.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.6708333333,
+      "health_factor": 0.8586666667,
+      "adjusted_collateral_value": 2146.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.675,
+      "health_factor": 0.864,
+      "adjusted_collateral_value": 2160
+     },
+     {
+      "collateral_price_multiplier": 0.6791666667,
+      "health_factor": 0.8693333333,
+      "adjusted_collateral_value": 2173.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.6833333333,
+      "health_factor": 0.8746666667,
+      "adjusted_collateral_value": 2186.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.6875,
+      "health_factor": 0.88,
+      "adjusted_collateral_value": 2200
+     },
+     {
+      "collateral_price_multiplier": 0.6916666667,
+      "health_factor": 0.8853333333,
+      "adjusted_collateral_value": 2213.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.6958333333,
+      "health_factor": 0.8906666667,
+      "adjusted_collateral_value": 2226.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.7,
+      "health_factor": 0.896,
+      "adjusted_collateral_value": 2240
+     },
+     {
+      "collateral_price_multiplier": 0.7041666667,
+      "health_factor": 0.9013333333,
+      "adjusted_collateral_value": 2253.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.7083333333,
+      "health_factor": 0.9066666667,
+      "adjusted_collateral_value": 2266.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.7125,
+      "health_factor": 0.912,
+      "adjusted_collateral_value": 2280
+     },
+     {
+      "collateral_price_multiplier": 0.7166666667,
+      "health_factor": 0.9173333333,
+      "adjusted_collateral_value": 2293.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.7208333333,
+      "health_factor": 0.9226666667,
+      "adjusted_collateral_value": 2306.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.725,
+      "health_factor": 0.928,
+      "adjusted_collateral_value": 2320
+     },
+     {
+      "collateral_price_multiplier": 0.7291666667,
+      "health_factor": 0.9333333333,
+      "adjusted_collateral_value": 2333.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.7333333333,
+      "health_factor": 0.9386666667,
+      "adjusted_collateral_value": 2346.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.7375,
+      "health_factor": 0.944,
+      "adjusted_collateral_value": 2360
+     },
+     {
+      "collateral_price_multiplier": 0.7416666667,
+      "health_factor": 0.9493333333,
+      "adjusted_collateral_value": 2373.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.7458333333,
+      "health_factor": 0.9546666667,
+      "adjusted_collateral_value": 2386.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.75,
+      "health_factor": 0.96,
+      "adjusted_collateral_value": 2400
+     },
+     {
+      "collateral_price_multiplier": 0.7541666667,
+      "health_factor": 0.9653333333,
+      "adjusted_collateral_value": 2413.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.7583333333,
+      "health_factor": 0.9706666667,
+      "adjusted_collateral_value": 2426.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.7625,
+      "health_factor": 0.976,
+      "adjusted_collateral_value": 2440
+     },
+     {
+      "collateral_price_multiplier": 0.7666666667,
+      "health_factor": 0.9813333333,
+      "adjusted_collateral_value": 2453.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.7708333333,
+      "health_factor": 0.9866666667,
+      "adjusted_collateral_value": 2466.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.775,
+      "health_factor": 0.992,
+      "adjusted_collateral_value": 2480
+     },
+     {
+      "collateral_price_multiplier": 0.7791666667,
+      "health_factor": 0.9973333333,
+      "adjusted_collateral_value": 2493.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.7833333333,
+      "health_factor": 1.0026666667,
+      "adjusted_collateral_value": 2506.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.7875,
+      "health_factor": 1.008,
+      "adjusted_collateral_value": 2520
+     },
+     {
+      "collateral_price_multiplier": 0.7916666667,
+      "health_factor": 1.0133333333,
+      "adjusted_collateral_value": 2533.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.7958333333,
+      "health_factor": 1.0186666667,
+      "adjusted_collateral_value": 2546.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.8,
+      "health_factor": 1.024,
+      "adjusted_collateral_value": 2560
+     },
+     {
+      "collateral_price_multiplier": 0.8041666667,
+      "health_factor": 1.0293333333,
+      "adjusted_collateral_value": 2573.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.8083333333,
+      "health_factor": 1.0346666667,
+      "adjusted_collateral_value": 2586.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.8125,
+      "health_factor": 1.04,
+      "adjusted_collateral_value": 2600
+     },
+     {
+      "collateral_price_multiplier": 0.8166666667,
+      "health_factor": 1.0453333333,
+      "adjusted_collateral_value": 2613.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.8208333333,
+      "health_factor": 1.0506666667,
+      "adjusted_collateral_value": 2626.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.825,
+      "health_factor": 1.056,
+      "adjusted_collateral_value": 2640
+     },
+     {
+      "collateral_price_multiplier": 0.8291666667,
+      "health_factor": 1.0613333333,
+      "adjusted_collateral_value": 2653.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.8333333333,
+      "health_factor": 1.0666666667,
+      "adjusted_collateral_value": 2666.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.8375,
+      "health_factor": 1.072,
+      "adjusted_collateral_value": 2680
+     },
+     {
+      "collateral_price_multiplier": 0.8416666667,
+      "health_factor": 1.0773333333,
+      "adjusted_collateral_value": 2693.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.8458333333,
+      "health_factor": 1.0826666667,
+      "adjusted_collateral_value": 2706.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.85,
+      "health_factor": 1.088,
+      "adjusted_collateral_value": 2720
+     },
+     {
+      "collateral_price_multiplier": 0.8541666667,
+      "health_factor": 1.0933333333,
+      "adjusted_collateral_value": 2733.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.8583333333,
+      "health_factor": 1.0986666667,
+      "adjusted_collateral_value": 2746.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.8625,
+      "health_factor": 1.104,
+      "adjusted_collateral_value": 2760
+     },
+     {
+      "collateral_price_multiplier": 0.8666666667,
+      "health_factor": 1.1093333333,
+      "adjusted_collateral_value": 2773.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.8708333333,
+      "health_factor": 1.1146666667,
+      "adjusted_collateral_value": 2786.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.875,
+      "health_factor": 1.12,
+      "adjusted_collateral_value": 2800
+     },
+     {
+      "collateral_price_multiplier": 0.8791666667,
+      "health_factor": 1.1253333333,
+      "adjusted_collateral_value": 2813.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.8833333333,
+      "health_factor": 1.1306666667,
+      "adjusted_collateral_value": 2826.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.8875,
+      "health_factor": 1.136,
+      "adjusted_collateral_value": 2840
+     },
+     {
+      "collateral_price_multiplier": 0.8916666667,
+      "health_factor": 1.1413333333,
+      "adjusted_collateral_value": 2853.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.8958333333,
+      "health_factor": 1.1466666667,
+      "adjusted_collateral_value": 2866.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.9,
+      "health_factor": 1.152,
+      "adjusted_collateral_value": 2880
+     },
+     {
+      "collateral_price_multiplier": 0.9041666667,
+      "health_factor": 1.1573333333,
+      "adjusted_collateral_value": 2893.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.9083333333,
+      "health_factor": 1.1626666667,
+      "adjusted_collateral_value": 2906.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.9125,
+      "health_factor": 1.168,
+      "adjusted_collateral_value": 2920
+     },
+     {
+      "collateral_price_multiplier": 0.9166666667,
+      "health_factor": 1.1733333333,
+      "adjusted_collateral_value": 2933.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.9208333333,
+      "health_factor": 1.1786666667,
+      "adjusted_collateral_value": 2946.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.925,
+      "health_factor": 1.184,
+      "adjusted_collateral_value": 2960
+     },
+     {
+      "collateral_price_multiplier": 0.9291666667,
+      "health_factor": 1.1893333333,
+      "adjusted_collateral_value": 2973.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.9333333333,
+      "health_factor": 1.1946666667,
+      "adjusted_collateral_value": 2986.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.9375,
+      "health_factor": 1.2,
+      "adjusted_collateral_value": 3000
+     },
+     {
+      "collateral_price_multiplier": 0.9416666667,
+      "health_factor": 1.2053333333,
+      "adjusted_collateral_value": 3013.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.9458333333,
+      "health_factor": 1.2106666667,
+      "adjusted_collateral_value": 3026.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.95,
+      "health_factor": 1.216,
+      "adjusted_collateral_value": 3040
+     },
+     {
+      "collateral_price_multiplier": 0.9541666667,
+      "health_factor": 1.2213333333,
+      "adjusted_collateral_value": 3053.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.9583333333,
+      "health_factor": 1.2266666667,
+      "adjusted_collateral_value": 3066.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.9625,
+      "health_factor": 1.232,
+      "adjusted_collateral_value": 3080
+     },
+     {
+      "collateral_price_multiplier": 0.9666666667,
+      "health_factor": 1.2373333333,
+      "adjusted_collateral_value": 3093.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.9708333333,
+      "health_factor": 1.2426666667,
+      "adjusted_collateral_value": 3106.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.975,
+      "health_factor": 1.248,
+      "adjusted_collateral_value": 3120
+     },
+     {
+      "collateral_price_multiplier": 0.9791666667,
+      "health_factor": 1.2533333333,
+      "adjusted_collateral_value": 3133.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.9833333333,
+      "health_factor": 1.2586666667,
+      "adjusted_collateral_value": 3146.6666666667
+     },
+     {
+      "collateral_price_multiplier": 0.9875,
+      "health_factor": 1.264,
+      "adjusted_collateral_value": 3160
+     },
+     {
+      "collateral_price_multiplier": 0.9916666667,
+      "health_factor": 1.2693333333,
+      "adjusted_collateral_value": 3173.3333333333
+     },
+     {
+      "collateral_price_multiplier": 0.9958333333,
+      "health_factor": 1.2746666667,
+      "adjusted_collateral_value": 3186.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1,
+      "health_factor": 1.28,
+      "adjusted_collateral_value": 3200
+     },
+     {
+      "collateral_price_multiplier": 1.0041666667,
+      "health_factor": 1.2853333333,
+      "adjusted_collateral_value": 3213.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.0083333333,
+      "health_factor": 1.2906666667,
+      "adjusted_collateral_value": 3226.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.0125,
+      "health_factor": 1.296,
+      "adjusted_collateral_value": 3240
+     },
+     {
+      "collateral_price_multiplier": 1.0166666667,
+      "health_factor": 1.3013333333,
+      "adjusted_collateral_value": 3253.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.0208333333,
+      "health_factor": 1.3066666667,
+      "adjusted_collateral_value": 3266.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.025,
+      "health_factor": 1.312,
+      "adjusted_collateral_value": 3280
+     },
+     {
+      "collateral_price_multiplier": 1.0291666667,
+      "health_factor": 1.3173333333,
+      "adjusted_collateral_value": 3293.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.0333333333,
+      "health_factor": 1.3226666667,
+      "adjusted_collateral_value": 3306.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.0375,
+      "health_factor": 1.328,
+      "adjusted_collateral_value": 3320
+     },
+     {
+      "collateral_price_multiplier": 1.0416666667,
+      "health_factor": 1.3333333333,
+      "adjusted_collateral_value": 3333.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.0458333333,
+      "health_factor": 1.3386666667,
+      "adjusted_collateral_value": 3346.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.05,
+      "health_factor": 1.344,
+      "adjusted_collateral_value": 3360
+     },
+     {
+      "collateral_price_multiplier": 1.0541666667,
+      "health_factor": 1.3493333333,
+      "adjusted_collateral_value": 3373.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.0583333333,
+      "health_factor": 1.3546666667,
+      "adjusted_collateral_value": 3386.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.0625,
+      "health_factor": 1.36,
+      "adjusted_collateral_value": 3400
+     },
+     {
+      "collateral_price_multiplier": 1.0666666667,
+      "health_factor": 1.3653333333,
+      "adjusted_collateral_value": 3413.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.0708333333,
+      "health_factor": 1.3706666667,
+      "adjusted_collateral_value": 3426.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.075,
+      "health_factor": 1.376,
+      "adjusted_collateral_value": 3440
+     },
+     {
+      "collateral_price_multiplier": 1.0791666667,
+      "health_factor": 1.3813333333,
+      "adjusted_collateral_value": 3453.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.0833333333,
+      "health_factor": 1.3866666667,
+      "adjusted_collateral_value": 3466.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.0875,
+      "health_factor": 1.392,
+      "adjusted_collateral_value": 3480
+     },
+     {
+      "collateral_price_multiplier": 1.0916666667,
+      "health_factor": 1.3973333333,
+      "adjusted_collateral_value": 3493.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.0958333333,
+      "health_factor": 1.4026666667,
+      "adjusted_collateral_value": 3506.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.1,
+      "health_factor": 1.408,
+      "adjusted_collateral_value": 3520
+     },
+     {
+      "collateral_price_multiplier": 1.1041666667,
+      "health_factor": 1.4133333333,
+      "adjusted_collateral_value": 3533.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.1083333333,
+      "health_factor": 1.4186666667,
+      "adjusted_collateral_value": 3546.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.1125,
+      "health_factor": 1.424,
+      "adjusted_collateral_value": 3560
+     },
+     {
+      "collateral_price_multiplier": 1.1166666667,
+      "health_factor": 1.4293333333,
+      "adjusted_collateral_value": 3573.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.1208333333,
+      "health_factor": 1.4346666667,
+      "adjusted_collateral_value": 3586.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.125,
+      "health_factor": 1.44,
+      "adjusted_collateral_value": 3600
+     },
+     {
+      "collateral_price_multiplier": 1.1291666667,
+      "health_factor": 1.4453333333,
+      "adjusted_collateral_value": 3613.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.1333333333,
+      "health_factor": 1.4506666667,
+      "adjusted_collateral_value": 3626.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.1375,
+      "health_factor": 1.456,
+      "adjusted_collateral_value": 3640
+     },
+     {
+      "collateral_price_multiplier": 1.1416666667,
+      "health_factor": 1.4613333333,
+      "adjusted_collateral_value": 3653.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.1458333333,
+      "health_factor": 1.4666666667,
+      "adjusted_collateral_value": 3666.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.15,
+      "health_factor": 1.472,
+      "adjusted_collateral_value": 3680
+     },
+     {
+      "collateral_price_multiplier": 1.1541666667,
+      "health_factor": 1.4773333333,
+      "adjusted_collateral_value": 3693.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.1583333333,
+      "health_factor": 1.4826666667,
+      "adjusted_collateral_value": 3706.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.1625,
+      "health_factor": 1.488,
+      "adjusted_collateral_value": 3720
+     },
+     {
+      "collateral_price_multiplier": 1.1666666667,
+      "health_factor": 1.4933333333,
+      "adjusted_collateral_value": 3733.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.1708333333,
+      "health_factor": 1.4986666667,
+      "adjusted_collateral_value": 3746.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.175,
+      "health_factor": 1.504,
+      "adjusted_collateral_value": 3760
+     },
+     {
+      "collateral_price_multiplier": 1.1791666667,
+      "health_factor": 1.5093333333,
+      "adjusted_collateral_value": 3773.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.1833333333,
+      "health_factor": 1.5146666667,
+      "adjusted_collateral_value": 3786.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.1875,
+      "health_factor": 1.52,
+      "adjusted_collateral_value": 3800
+     },
+     {
+      "collateral_price_multiplier": 1.1916666667,
+      "health_factor": 1.5253333333,
+      "adjusted_collateral_value": 3813.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.1958333333,
+      "health_factor": 1.5306666667,
+      "adjusted_collateral_value": 3826.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.2,
+      "health_factor": 1.536,
+      "adjusted_collateral_value": 3840
+     },
+     {
+      "collateral_price_multiplier": 1.2041666667,
+      "health_factor": 1.5413333333,
+      "adjusted_collateral_value": 3853.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.2083333333,
+      "health_factor": 1.5466666667,
+      "adjusted_collateral_value": 3866.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.2125,
+      "health_factor": 1.552,
+      "adjusted_collateral_value": 3880
+     },
+     {
+      "collateral_price_multiplier": 1.2166666667,
+      "health_factor": 1.5573333333,
+      "adjusted_collateral_value": 3893.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.2208333333,
+      "health_factor": 1.5626666667,
+      "adjusted_collateral_value": 3906.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.225,
+      "health_factor": 1.568,
+      "adjusted_collateral_value": 3920
+     },
+     {
+      "collateral_price_multiplier": 1.2291666667,
+      "health_factor": 1.5733333333,
+      "adjusted_collateral_value": 3933.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.2333333333,
+      "health_factor": 1.5786666667,
+      "adjusted_collateral_value": 3946.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.2375,
+      "health_factor": 1.584,
+      "adjusted_collateral_value": 3960
+     },
+     {
+      "collateral_price_multiplier": 1.2416666667,
+      "health_factor": 1.5893333333,
+      "adjusted_collateral_value": 3973.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.2458333333,
+      "health_factor": 1.5946666667,
+      "adjusted_collateral_value": 3986.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.25,
+      "health_factor": 1.6,
+      "adjusted_collateral_value": 4000
+     },
+     {
+      "collateral_price_multiplier": 1.2541666667,
+      "health_factor": 1.6053333333,
+      "adjusted_collateral_value": 4013.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.2583333333,
+      "health_factor": 1.6106666667,
+      "adjusted_collateral_value": 4026.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.2625,
+      "health_factor": 1.616,
+      "adjusted_collateral_value": 4040
+     },
+     {
+      "collateral_price_multiplier": 1.2666666667,
+      "health_factor": 1.6213333333,
+      "adjusted_collateral_value": 4053.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.2708333333,
+      "health_factor": 1.6266666667,
+      "adjusted_collateral_value": 4066.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.275,
+      "health_factor": 1.632,
+      "adjusted_collateral_value": 4080
+     },
+     {
+      "collateral_price_multiplier": 1.2791666667,
+      "health_factor": 1.6373333333,
+      "adjusted_collateral_value": 4093.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.2833333333,
+      "health_factor": 1.6426666667,
+      "adjusted_collateral_value": 4106.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.2875,
+      "health_factor": 1.648,
+      "adjusted_collateral_value": 4120
+     },
+     {
+      "collateral_price_multiplier": 1.2916666667,
+      "health_factor": 1.6533333333,
+      "adjusted_collateral_value": 4133.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.2958333333,
+      "health_factor": 1.6586666667,
+      "adjusted_collateral_value": 4146.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.3,
+      "health_factor": 1.664,
+      "adjusted_collateral_value": 4160
+     },
+     {
+      "collateral_price_multiplier": 1.3041666667,
+      "health_factor": 1.6693333333,
+      "adjusted_collateral_value": 4173.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.3083333333,
+      "health_factor": 1.6746666667,
+      "adjusted_collateral_value": 4186.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.3125,
+      "health_factor": 1.68,
+      "adjusted_collateral_value": 4200
+     },
+     {
+      "collateral_price_multiplier": 1.3166666667,
+      "health_factor": 1.6853333333,
+      "adjusted_collateral_value": 4213.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.3208333333,
+      "health_factor": 1.6906666667,
+      "adjusted_collateral_value": 4226.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.325,
+      "health_factor": 1.696,
+      "adjusted_collateral_value": 4240
+     },
+     {
+      "collateral_price_multiplier": 1.3291666667,
+      "health_factor": 1.7013333333,
+      "adjusted_collateral_value": 4253.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.3333333333,
+      "health_factor": 1.7066666667,
+      "adjusted_collateral_value": 4266.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.3375,
+      "health_factor": 1.712,
+      "adjusted_collateral_value": 4280
+     },
+     {
+      "collateral_price_multiplier": 1.3416666667,
+      "health_factor": 1.7173333333,
+      "adjusted_collateral_value": 4293.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.3458333333,
+      "health_factor": 1.7226666667,
+      "adjusted_collateral_value": 4306.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.35,
+      "health_factor": 1.728,
+      "adjusted_collateral_value": 4320
+     },
+     {
+      "collateral_price_multiplier": 1.3541666667,
+      "health_factor": 1.7333333333,
+      "adjusted_collateral_value": 4333.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.3583333333,
+      "health_factor": 1.7386666667,
+      "adjusted_collateral_value": 4346.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.3625,
+      "health_factor": 1.744,
+      "adjusted_collateral_value": 4360
+     },
+     {
+      "collateral_price_multiplier": 1.3666666667,
+      "health_factor": 1.7493333333,
+      "adjusted_collateral_value": 4373.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.3708333333,
+      "health_factor": 1.7546666667,
+      "adjusted_collateral_value": 4386.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.375,
+      "health_factor": 1.76,
+      "adjusted_collateral_value": 4400
+     },
+     {
+      "collateral_price_multiplier": 1.3791666667,
+      "health_factor": 1.7653333333,
+      "adjusted_collateral_value": 4413.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.3833333333,
+      "health_factor": 1.7706666667,
+      "adjusted_collateral_value": 4426.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.3875,
+      "health_factor": 1.776,
+      "adjusted_collateral_value": 4440
+     },
+     {
+      "collateral_price_multiplier": 1.3916666667,
+      "health_factor": 1.7813333333,
+      "adjusted_collateral_value": 4453.3333333333
+     },
+     {
+      "collateral_price_multiplier": 1.3958333333,
+      "health_factor": 1.7866666667,
+      "adjusted_collateral_value": 4466.6666666667
+     },
+     {
+      "collateral_price_multiplier": 1.4,
+      "health_factor": 1.792,
+      "adjusted_collateral_value": 4480
+     }
+    ]
+   }
+  }
+ ]
+}

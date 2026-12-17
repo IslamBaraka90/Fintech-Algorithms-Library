@@ -1,0 +1,34 @@
+{
+ "cases": [
+  {
+   "name": "canonical",
+   "source": "tests/fixtures/distributionally-robust-fixtures.json",
+   "args": [
+    [
+     0.06,
+     0.03
+    ],
+    [
+     [
+      0.04,
+      0
+     ],
+     [
+      0,
+      0.01
+     ]
+    ],
+    0.02,
+    0.04
+   ],
+   "expected": {
+    "weights": [
+     0.3333333333333333,
+     0.6666666666666666
+    ],
+    "expectedReturn": 0.04,
+    "riskScore": 1.5713484026367723
+   }
+  }
+ ]
+}

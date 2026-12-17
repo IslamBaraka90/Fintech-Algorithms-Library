@@ -1,0 +1,164 @@
+{
+ "cases": [
+  {
+   "name": "balanced-small",
+   "source": "datasets/expected-output.json",
+   "args": [
+    1000,
+    1000,
+    0.5,
+    0.5,
+    10,
+    0.003
+   ],
+   "expected": {
+    "model": "weighted-product",
+    "balanceInBefore": 1000,
+    "balanceOutBefore": 1000,
+    "weightIn": 0.5,
+    "weightOut": 0.5,
+    "amountIn": 10,
+    "effectiveAmountIn": 9.97,
+    "feeAmountIn": 0.03,
+    "amountOut": 9.871580343971,
+    "balanceInAfter": 1010,
+    "balanceOutAfter": 990.128419656029,
+    "invariantBefore": 1000,
+    "invariantAfterFeeRetained": 1000.014851816007,
+    "spotPriceBeforeOutputPerInput": 1,
+    "spotPriceAfterOutputPerInput": 0.980325167976,
+    "executionPriceOutputPerInput": 0.987158034397,
+    "priceImpactFraction": 0.012841965603,
+    "state": "quoted"
+   }
+  },
+  {
+   "name": "balanced-large",
+   "source": "datasets/expected-output.json",
+   "args": [
+    1000,
+    1000,
+    0.5,
+    0.5,
+    250,
+    0.003
+   ],
+   "expected": {
+    "model": "weighted-product",
+    "balanceInBefore": 1000,
+    "balanceOutBefore": 1000,
+    "weightIn": 0.5,
+    "weightOut": 0.5,
+    "amountIn": 250,
+    "effectiveAmountIn": 249.25,
+    "feeAmountIn": 0.75,
+    "amountOut": 199.519711827096,
+    "balanceInAfter": 1250,
+    "balanceOutAfter": 800.480288172904,
+    "invariantBefore": 1000,
+    "invariantAfterFeeRetained": 1000.300135067536,
+    "spotPriceBeforeOutputPerInput": 1,
+    "spotPriceAfterOutputPerInput": 0.640384230538,
+    "executionPriceOutputPerInput": 0.798078847308,
+    "priceImpactFraction": 0.201921152692,
+    "state": "large-impact"
+   }
+  },
+  {
+   "name": "imbalanced",
+   "source": "datasets/expected-output.json",
+   "args": [
+    1500,
+    700,
+    0.5,
+    0.5,
+    50,
+    0.003
+   ],
+   "expected": {
+    "model": "weighted-product",
+    "balanceInBefore": 1500,
+    "balanceOutBefore": 700,
+    "weightIn": 0.5,
+    "weightOut": 0.5,
+    "amountIn": 50,
+    "effectiveAmountIn": 49.85,
+    "feeAmountIn": 0.15,
+    "amountOut": 22.51508210472,
+    "balanceInAfter": 1550,
+    "balanceOutAfter": 677.48491789528,
+    "invariantBefore": 1024.69507659596,
+    "invariantAfterFeeRetained": 1024.74466221478,
+    "spotPriceBeforeOutputPerInput": 0.466666666667,
+    "spotPriceAfterOutputPerInput": 0.437087043803,
+    "executionPriceOutputPerInput": 0.450301642094,
+    "priceImpactFraction": 0.035067909798,
+    "state": "quoted"
+   }
+  },
+  {
+   "name": "weighted-80-20",
+   "source": "datasets/expected-output.json",
+   "args": [
+    800,
+    200,
+    0.8,
+    0.2,
+    40,
+    0.003
+   ],
+   "expected": {
+    "model": "weighted-product",
+    "balanceInBefore": 800,
+    "balanceOutBefore": 200,
+    "weightIn": 0.8,
+    "weightOut": 0.2,
+    "amountIn": 40,
+    "effectiveAmountIn": 39.88,
+    "feeAmountIn": 0.12,
+    "amountOut": 35.365448312358,
+    "balanceInAfter": 840,
+    "balanceOutAfter": 164.634551687642,
+    "invariantBefore": 606.286626604159,
+    "invariantAfterFeeRetained": 606.355925414232,
+    "spotPriceBeforeOutputPerInput": 1,
+    "spotPriceAfterOutputPerInput": 0.783974055655,
+    "executionPriceOutputPerInput": 0.884136207809,
+    "priceImpactFraction": 0.115863792191,
+    "state": "large-impact"
+   }
+  },
+  {
+   "name": "shallow-near-edge",
+   "source": "datasets/expected-output.json",
+   "args": [
+    100,
+    100,
+    0.5,
+    0.5,
+    70,
+    0.01
+   ],
+   "expected": {
+    "model": "weighted-product",
+    "balanceInBefore": 100,
+    "balanceOutBefore": 100,
+    "weightIn": 0.5,
+    "weightOut": 0.5,
+    "amountIn": 70,
+    "effectiveAmountIn": 69.3,
+    "feeAmountIn": 0.7,
+    "amountOut": 40.933254577673,
+    "balanceInAfter": 170,
+    "balanceOutAfter": 59.066745422327,
+    "invariantBefore": 100,
+    "invariantAfterFeeRetained": 100.206520355692,
+    "spotPriceBeforeOutputPerInput": 1,
+    "spotPriceAfterOutputPerInput": 0.347451443661,
+    "executionPriceOutputPerInput": 0.584760779681,
+    "priceImpactFraction": 0.415239220319,
+    "state": "large-impact"
+   }
+  }
+ ]
+}

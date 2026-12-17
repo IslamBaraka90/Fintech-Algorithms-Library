@@ -1,0 +1,85 @@
+{
+ "cases": [
+  {
+   "name": "canonical",
+   "source": "tests/fixtures/a03-cardinality-fixtures.json",
+   "args": [
+    [
+     0.12,
+     0.1,
+     0.09,
+     0.08
+    ],
+    [
+     [
+      0.3,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0.02,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0.01,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0.01
+     ]
+    ],
+    1,
+    [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    2,
+    {
+     "lower": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "upper": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "expected": {
+    "status": "optimal",
+    "weights": [
+     0,
+     0.5,
+     0.5,
+     0
+    ],
+    "selected": [
+     0,
+     1,
+     1,
+     0
+    ],
+    "objective": 0.0875,
+    "bestBound": 0.0875,
+    "enumeratedSupports": 10,
+    "totalSupports": 10,
+    "realizedSupport": 2,
+    "tradeSupport": 4
+   }
+  }
+ ]
+}

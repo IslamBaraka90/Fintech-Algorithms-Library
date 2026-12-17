@@ -1,0 +1,134 @@
+{
+ "cases": [
+  {
+   "name": "canonical",
+   "source": "tests/fixtures/a03-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     0.08,
+     0.11
+    ],
+    [
+     [
+      0.01,
+      0
+     ],
+     [
+      0,
+      0.0225
+     ]
+    ],
+    0.02
+   ],
+   "expected": {
+    "weights": [
+     0.6,
+     0.4
+    ],
+    "expectedReturn": 0.092,
+    "excessReturn": 0.072,
+    "variance": 0.0072,
+    "volatility": 0.0848528137423857,
+    "sharpe": 0.848528137423857,
+    "branch": "positive_excess_support"
+   }
+  },
+  {
+   "name": "noPositiveExcess",
+   "source": "tests/fixtures/a03-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     0.01,
+     0.015
+    ],
+    [
+     [
+      0.01,
+      0
+     ],
+     [
+      0,
+      0.0225
+     ]
+    ],
+    0.02
+   ],
+   "expected": {
+    "weights": [
+     0,
+     1
+    ],
+    "sharpe": -0.0333333333333333,
+    "branch": "nonpositive_excess_endpoint"
+   }
+  },
+  {
+   "name": "zeroExcess",
+   "source": "tests/fixtures/a03-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     0.02,
+     0.02
+    ],
+    [
+     [
+      0.01,
+      0
+     ],
+     [
+      0,
+      0.0225
+     ]
+    ],
+    0.02
+   ],
+   "expected": {
+    "sharpe": 0,
+    "solutionClass": "non_unique"
+   }
+  },
+  {
+   "name": "negativeRiskFree",
+   "source": "tests/fixtures/a03-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     0.01,
+     0.03
+    ],
+    [
+     [
+      0.01,
+      0
+     ],
+     [
+      0,
+      0.0225
+     ]
+    ],
+    -0.01
+   ],
+   "expected": {
+    "weights": [
+     0.5294117647058824,
+     0.47058823529411764
+    ]
+   }
+  }
+ ]
+}

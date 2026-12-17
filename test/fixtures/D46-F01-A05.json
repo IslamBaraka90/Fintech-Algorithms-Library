@@ -1,0 +1,387 @@
+{
+ "cases": [
+  {
+   "name": "two_for_one_after_period_end",
+   "source": "datasets/eps-restatement-fixtures.json",
+   "args": [
+    {
+     "accounting_framework": "IFRS",
+     "currency": "USD",
+     "statements_authorized_for_issue_date": "2026-02-20",
+     "earnings_scale": "1000",
+     "share_scale": "1000",
+     "share_decimal_places": 0,
+     "eps_decimal_places": 4,
+     "rounding_mode": "half_even",
+     "restatement_policy": "Apply IAS 33.64 retrospectively through authorization.",
+     "event_source_policy": "Board-approved and legally effective capital events.",
+     "events": [
+      {
+       "event_id": "SPLIT-2026-01",
+       "effective_date": "2026-01-15",
+       "event_type": "stock_split",
+       "post_split_shares": "2",
+       "pre_split_shares": "1",
+       "event_is_effective": true,
+       "changes_resources": false
+      }
+     ],
+     "periods": [
+      {
+       "period_id": "FY2025",
+       "period_start": "2025-01-01",
+       "period_end": "2025-12-31",
+       "basis_date": "2025-12-31",
+       "basis_is_uniform": true,
+       "earnings_available_to_ordinary_shareholders": "8000",
+       "weighted_average_ordinary_shares": "2000",
+       "is_final": true
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "status": "final",
+    "rows": [
+     {
+      "period_id": "FY2025",
+      "applied_event_ids": [
+       "SPLIT-2026-01"
+      ],
+      "factor_numerator": "2",
+      "factor_denominator": "1",
+      "pre_restatement_shares": "2000000",
+      "restated_shares": "4000000",
+      "pre_restatement_basic_eps": "4.0000",
+      "restated_basic_eps": "2.0000",
+      "share_rounding_adjusted": false,
+      "eps_rounding_adjusted": false
+     }
+    ]
+   }
+  },
+  {
+   "name": "one_for_five_loss",
+   "source": "datasets/eps-restatement-fixtures.json",
+   "args": [
+    {
+     "accounting_framework": "US_GAAP",
+     "currency": "USD",
+     "statements_authorized_for_issue_date": "2026-02-20",
+     "earnings_scale": "1000",
+     "share_scale": "1000",
+     "share_decimal_places": 0,
+     "eps_decimal_places": 2,
+     "rounding_mode": "half_even",
+     "restatement_policy": "Apply ASC 260 stock-split restatement guidance.",
+     "event_source_policy": "Effective reverse split from legal records.",
+     "events": [
+      {
+       "event_id": "REVERSE-2026-01",
+       "effective_date": "2026-01-10",
+       "event_type": "share_consolidation",
+       "post_split_shares": "1",
+       "pre_split_shares": "5",
+       "event_is_effective": true,
+       "changes_resources": false
+      }
+     ],
+     "periods": [
+      {
+       "period_id": "FY2025",
+       "period_start": "2025-01-01",
+       "period_end": "2025-12-31",
+       "basis_date": "2025-12-31",
+       "basis_is_uniform": true,
+       "earnings_available_to_ordinary_shareholders": "-5000",
+       "weighted_average_ordinary_shares": "10000",
+       "is_final": false
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "status": "provisional",
+    "rows": [
+     {
+      "period_id": "FY2025",
+      "applied_event_ids": [
+       "REVERSE-2026-01"
+      ],
+      "factor_numerator": "1",
+      "factor_denominator": "5",
+      "pre_restatement_shares": "10000000",
+      "restated_shares": "2000000",
+      "pre_restatement_basic_eps": "-0.50",
+      "restated_basic_eps": "-2.50",
+      "share_rounding_adjusted": false,
+      "eps_rounding_adjusted": false
+     }
+    ]
+   }
+  },
+  {
+   "name": "multiple_events_and_basis_filtering",
+   "source": "datasets/eps-restatement-fixtures.json",
+   "args": [
+    {
+     "accounting_framework": "IFRS",
+     "currency": "EUR",
+     "statements_authorized_for_issue_date": "2026-02-15",
+     "earnings_scale": "1000000",
+     "share_scale": "1000000",
+     "share_decimal_places": 0,
+     "eps_decimal_places": 4,
+     "rounding_mode": "half_even",
+     "restatement_policy": "Restate every row from its uniform source basis.",
+     "event_source_policy": "Effective events through authorization date.",
+     "events": [
+      {
+       "event_id": "SPLIT-3-FOR-2",
+       "effective_date": "2025-07-01",
+       "event_type": "stock_split",
+       "post_split_shares": "3",
+       "pre_split_shares": "2",
+       "event_is_effective": true,
+       "changes_resources": false
+      },
+      {
+       "event_id": "REVERSE-1-FOR-4",
+       "effective_date": "2026-01-20",
+       "event_type": "share_consolidation",
+       "post_split_shares": "1",
+       "pre_split_shares": "4",
+       "event_is_effective": true,
+       "changes_resources": false
+      }
+     ],
+     "periods": [
+      {
+       "period_id": "FY2024",
+       "period_start": "2024-01-01",
+       "period_end": "2024-12-31",
+       "basis_date": "2024-12-31",
+       "basis_is_uniform": true,
+       "earnings_available_to_ordinary_shareholders": "6",
+       "weighted_average_ordinary_shares": "3",
+       "is_final": true
+      },
+      {
+       "period_id": "FY2025-POST-FIRST",
+       "period_start": "2025-01-01",
+       "period_end": "2025-12-31",
+       "basis_date": "2025-07-01",
+       "basis_is_uniform": true,
+       "earnings_available_to_ordinary_shareholders": "6",
+       "weighted_average_ordinary_shares": "4.5",
+       "is_final": true
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "status": "final",
+    "rows": [
+     {
+      "period_id": "FY2024",
+      "applied_event_ids": [
+       "SPLIT-3-FOR-2",
+       "REVERSE-1-FOR-4"
+      ],
+      "factor_numerator": "3",
+      "factor_denominator": "8",
+      "pre_restatement_shares": "3000000",
+      "restated_shares": "1125000",
+      "pre_restatement_basic_eps": "2.0000",
+      "restated_basic_eps": "5.3333",
+      "share_rounding_adjusted": false,
+      "eps_rounding_adjusted": true
+     },
+     {
+      "period_id": "FY2025-POST-FIRST",
+      "applied_event_ids": [
+       "REVERSE-1-FOR-4"
+      ],
+      "factor_numerator": "1",
+      "factor_denominator": "4",
+      "pre_restatement_shares": "4500000",
+      "restated_shares": "1125000",
+      "pre_restatement_basic_eps": "1.3333",
+      "restated_basic_eps": "5.3333",
+      "share_rounding_adjusted": false,
+      "eps_rounding_adjusted": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "no_events",
+   "source": "datasets/eps-restatement-fixtures.json",
+   "args": [
+    {
+     "accounting_framework": "OTHER_DECLARED",
+     "currency": "GBP",
+     "statements_authorized_for_issue_date": "2026-02-20",
+     "earnings_scale": "1",
+     "share_scale": "1",
+     "share_decimal_places": 2,
+     "eps_decimal_places": 2,
+     "rounding_mode": "half_up",
+     "restatement_policy": "No qualifying capital event.",
+     "event_source_policy": "Capital-event register reviewed.",
+     "events": [],
+     "periods": [
+      {
+       "period_id": "FY2025",
+       "period_start": "2025-01-01",
+       "period_end": "2025-12-31",
+       "basis_date": "2025-12-31",
+       "basis_is_uniform": true,
+       "earnings_available_to_ordinary_shareholders": "10",
+       "weighted_average_ordinary_shares": "3",
+       "is_final": true
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "status": "final",
+    "rows": [
+     {
+      "period_id": "FY2025",
+      "applied_event_ids": [],
+      "factor_numerator": "1",
+      "factor_denominator": "1",
+      "pre_restatement_shares": "3",
+      "restated_shares": "3.00",
+      "pre_restatement_basic_eps": "3.33",
+      "restated_basic_eps": "3.33",
+      "share_rounding_adjusted": false,
+      "eps_rounding_adjusted": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "zero_earnings_three_for_one",
+   "source": "datasets/eps-restatement-fixtures.json",
+   "args": [
+    {
+     "accounting_framework": "IFRS",
+     "currency": "USD",
+     "statements_authorized_for_issue_date": "2026-02-20",
+     "earnings_scale": "1",
+     "share_scale": "1",
+     "share_decimal_places": 0,
+     "eps_decimal_places": 2,
+     "rounding_mode": "half_even",
+     "restatement_policy": "Retrospective split restatement.",
+     "event_source_policy": "Effective event register.",
+     "events": [
+      {
+       "event_id": "SPLIT-3-FOR-1",
+       "effective_date": "2026-01-05",
+       "event_type": "stock_split",
+       "post_split_shares": "3",
+       "pre_split_shares": "1",
+       "event_is_effective": true,
+       "changes_resources": false
+      }
+     ],
+     "periods": [
+      {
+       "period_id": "FY2025-ZERO",
+       "period_start": "2025-01-01",
+       "period_end": "2025-12-31",
+       "basis_date": "2025-12-31",
+       "basis_is_uniform": true,
+       "earnings_available_to_ordinary_shareholders": "0",
+       "weighted_average_ordinary_shares": "100",
+       "is_final": true
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "status": "final",
+    "rows": [
+     {
+      "period_id": "FY2025-ZERO",
+      "applied_event_ids": [
+       "SPLIT-3-FOR-1"
+      ],
+      "factor_numerator": "3",
+      "factor_denominator": "1",
+      "pre_restatement_shares": "100",
+      "restated_shares": "300",
+      "pre_restatement_basic_eps": "0.00",
+      "restated_basic_eps": "0.00",
+      "share_rounding_adjusted": false,
+      "eps_rounding_adjusted": false
+     }
+    ]
+   }
+  },
+  {
+   "name": "apple_2019_four_for_one_documentary_regression",
+   "source": "datasets/eps-restatement-fixtures.json",
+   "args": [
+    {
+     "accounting_framework": "US_GAAP",
+     "currency": "USD",
+     "statements_authorized_for_issue_date": "2020-10-30",
+     "earnings_scale": "1000000",
+     "share_scale": "1000",
+     "share_decimal_places": 0,
+     "eps_decimal_places": 2,
+     "rounding_mode": "half_even",
+     "restatement_policy": "Apply the four-for-one split retrospectively to the 2019 comparative share denominator.",
+     "event_source_policy": "Apple issuer announcement and 2020 Form 10-K split disclosure.",
+     "events": [
+      {
+       "event_id": "AAPL-SPLIT-2020-08-28",
+       "effective_date": "2020-08-28",
+       "event_type": "stock_split",
+       "post_split_shares": "4",
+       "pre_split_shares": "1",
+       "event_is_effective": true,
+       "changes_resources": false
+      }
+     ],
+     "periods": [
+      {
+       "period_id": "AAPL-FY2019",
+       "period_start": "2018-09-30",
+       "period_end": "2019-09-28",
+       "basis_date": "2019-09-28",
+       "basis_is_uniform": true,
+       "earnings_available_to_ordinary_shareholders": "55256",
+       "weighted_average_ordinary_shares": "4617834",
+       "is_final": true
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "status": "final",
+    "rows": [
+     {
+      "period_id": "AAPL-FY2019",
+      "applied_event_ids": [
+       "AAPL-SPLIT-2020-08-28"
+      ],
+      "factor_numerator": "4",
+      "factor_denominator": "1",
+      "earnings_available_to_ordinary_shareholders": "55256000000",
+      "pre_restatement_shares": "4617834000",
+      "restated_shares": "18471336000",
+      "pre_restatement_basic_eps": "11.97",
+      "restated_basic_eps": "2.99",
+      "share_rounding_adjusted": false,
+      "eps_rounding_adjusted": true
+     }
+    ]
+   }
+  }
+ ]
+}

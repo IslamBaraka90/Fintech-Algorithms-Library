@@ -1,636 +1,2556 @@
 {
-  "topic_id": "D08-F04-A01",
-  "kind": "template",
-  "series": [
-    99.874987,
-    100.159243,
-    100.421014,
-    100.350703,
-    100.560173,
-    100.558238,
-    100.419857,
-    100.360656,
-    100.360247,
-    100.618472,
-    100.572382,
-    100.701902,
-    100.724997,
-    100.846087,
-    100.67717,
-    100.63021,
-    100.769041,
-    100.894887,
-    100.887245,
-    100.594456,
-    100.766464,
-    100.850515,
-    101.098215,
-    101.023002,
-    101.287875,
-    101.336644,
-    101.472525,
-    101.347611,
-    101.501333,
-    101.519136,
-    101.499991,
-    101.420345,
-    101.552861,
-    101.341978,
-    101.134103,
-    101.004103,
-    101.011045,
-    101.101889,
-    101.181743,
-    101.16764,
-    101.027348,
-    101.073396,
-    101.140925,
-    101.285048,
-    101.554829,
-    101.475365,
-    101.519911,
-    101.797061,
-    101.881498,
-    101.701764,
-    101.484293,
-    101.428854,
-    101.620999,
-    101.546451,
-    101.472811,
-    101.351424,
-    101.489103,
-    101.452009,
-    112.0,
-    113.7,
-    116.25,
-    119.65,
-    122.2,
-    120.5,
-    117.44,
-    114.38,
-    112.34,
-    113.87,
-    116.76,
-    118.8,
-    102.36469,
-    102.611675,
-    102.709731,
-    102.683557,
-    102.512991,
-    102.222697,
-    101.873516,
-    101.695344,
-    101.464255,
-    101.582937,
-    101.355354,
-    101.472787,
-    101.539918,
-    101.455881,
-    101.296529,
-    101.254545,
-    101.296806,
-    101.555708,
-    101.4186,
-    101.393324,
-    101.61117,
-    101.720551,
-    101.621796,
-    101.43781,
-    101.365641,
-    101.455268
-  ],
-  "template": [
-    0,
-    1,
-    2.5,
-    4.5,
-    6,
-    5,
-    3.2,
-    1.4,
-    0.2,
-    1.1,
-    2.8,
-    4.0
-  ],
-  "expected": {
+ "cases": [
+  {
+   "name": "canonical",
+   "source": "datasets/scenarios.json",
+   "args": [
+    [
+     99.874987,
+     100.159243,
+     100.421014,
+     100.350703,
+     100.560173,
+     100.558238,
+     100.419857,
+     100.360656,
+     100.360247,
+     100.618472,
+     100.572382,
+     100.701902,
+     100.724997,
+     100.846087,
+     100.67717,
+     100.63021,
+     100.769041,
+     100.894887,
+     100.887245,
+     100.594456,
+     100.766464,
+     100.850515,
+     101.098215,
+     101.023002,
+     101.287875,
+     101.336644,
+     101.472525,
+     101.347611,
+     101.501333,
+     101.519136,
+     101.499991,
+     101.420345,
+     101.552861,
+     101.341978,
+     101.134103,
+     101.004103,
+     101.011045,
+     101.101889,
+     101.181743,
+     101.16764,
+     101.027348,
+     101.073396,
+     101.140925,
+     101.285048,
+     101.554829,
+     101.475365,
+     101.519911,
+     101.797061,
+     101.881498,
+     101.701764,
+     101.484293,
+     101.428854,
+     101.620999,
+     101.546451,
+     101.472811,
+     101.351424,
+     101.489103,
+     101.452009,
+     112,
+     113.7,
+     116.25,
+     119.65,
+     122.2,
+     120.5,
+     117.44,
+     114.38,
+     112.34,
+     113.87,
+     116.76,
+     118.8,
+     102.36469,
+     102.611675,
+     102.709731,
+     102.683557,
+     102.512991,
+     102.222697,
+     101.873516,
+     101.695344,
+     101.464255,
+     101.582937,
+     101.355354,
+     101.472787,
+     101.539918,
+     101.455881,
+     101.296529,
+     101.254545,
+     101.296806,
+     101.555708,
+     101.4186,
+     101.393324,
+     101.61117,
+     101.720551,
+     101.621796,
+     101.43781,
+     101.365641,
+     101.455268
+    ],
+    [
+     0,
+     1,
+     2.5,
+     4.5,
+     6,
+     5,
+     3.2,
+     1.4,
+     0.2,
+     1.1,
+     2.8,
+     4
+    ]
+   ],
+   "expected": {
     "template_length": 12,
     "best_start": 58,
     "best_end": 69,
     "correlation": 0.9999999999999999,
     "distance": 8.382057464382987e-15,
     "profile": [
-      {
-        "start": 0,
-        "correlation": 0.5900738849254371,
-        "distance": 3.136594771689436,
-        "eligible": true
-      },
-      {
-        "start": 1,
-        "correlation": 0.3358103596358022,
-        "distance": 3.9925620056225477,
-        "eligible": true
-      },
-      {
-        "start": 2,
-        "correlation": -0.07196549176585781,
-        "distance": 5.072195954651257,
-        "eligible": true
-      },
-      {
-        "start": 3,
-        "correlation": -0.3517356658042147,
-        "distance": 5.6957577177493395,
-        "eligible": true
-      },
-      {
-        "start": 4,
-        "correlation": -0.5573235224506546,
-        "distance": 6.113572158633257,
-        "eligible": true
-      },
-      {
-        "start": 5,
-        "correlation": -0.17518955008924939,
-        "distance": 5.31079553382937,
-        "eligible": true
-      },
-      {
-        "start": 6,
-        "correlation": 0.2731672140000867,
-        "distance": 4.176599916678388,
-        "eligible": true
-      },
-      {
-        "start": 7,
-        "correlation": 0.45820562276344035,
-        "distance": 3.6059762968823614,
-        "eligible": true
-      },
-      {
-        "start": 8,
-        "correlation": 0.2979485835695604,
-        "distance": 4.104781844913386,
-        "eligible": true
-      },
-      {
-        "start": 9,
-        "correlation": 0.03841243667541416,
-        "distance": 4.803967268809194,
-        "eligible": true
-      },
-      {
-        "start": 10,
-        "correlation": 0.03232649601345412,
-        "distance": 4.819145577348447,
-        "eligible": true
-      },
-      {
-        "start": 11,
-        "correlation": 0.13930744655251318,
-        "distance": 4.544955586443026,
-        "eligible": true
-      },
-      {
-        "start": 12,
-        "correlation": 0.1851363398383048,
-        "distance": 4.422298931990089,
-        "eligible": true
-      },
-      {
-        "start": 13,
-        "correlation": 0.1420406248897518,
-        "distance": 4.537733465359766,
-        "eligible": true
-      },
-      {
-        "start": 14,
-        "correlation": 0.04690079886777756,
-        "distance": 4.782716887624996,
-        "eligible": true
-      },
-      {
-        "start": 15,
-        "correlation": -0.1257503861833264,
-        "distance": 5.19788507649023,
-        "eligible": true
-      },
-      {
-        "start": 16,
-        "correlation": -0.2894288958963464,
-        "distance": 5.562939286160897,
-        "eligible": true
-      },
-      {
-        "start": 17,
-        "correlation": -0.20997329029045908,
-        "distance": 5.388817956376984,
-        "eligible": true
-      },
-      {
-        "start": 18,
-        "correlation": -0.008775174166923055,
-        "distance": 4.9204272355158505,
-        "eligible": true
-      },
-      {
-        "start": 19,
-        "correlation": 0.16817499172673392,
-        "distance": 4.46808686112506,
-        "eligible": true
-      },
-      {
-        "start": 20,
-        "correlation": 0.19608324387655704,
-        "distance": 4.392493841425691,
-        "eligible": true
-      },
-      {
-        "start": 21,
-        "correlation": 0.2825111732742627,
-        "distance": 4.149666473515395,
-        "eligible": true
-      },
-      {
-        "start": 22,
-        "correlation": 0.2822739164217684,
-        "distance": 4.150352515856642,
-        "eligible": true
-      },
-      {
-        "start": 23,
-        "correlation": 0.19349151242387186,
-        "distance": 4.399568581330114,
-        "eligible": true
-      },
-      {
-        "start": 24,
-        "correlation": 0.02268402249506705,
-        "distance": 4.843096474376531,
-        "eligible": true
-      },
-      {
-        "start": 25,
-        "correlation": 0.15825852078705024,
-        "distance": 4.494640753287274,
-        "eligible": true
-      },
-      {
-        "start": 26,
-        "correlation": 0.32269455675496544,
-        "distance": 4.031790004189308,
-        "eligible": true
-      },
-      {
-        "start": 27,
-        "correlation": 0.4738222779541634,
-        "distance": 3.553627066688354,
-        "eligible": true
-      },
-      {
-        "start": 28,
-        "correlation": 0.29937581510281003,
-        "distance": 4.1006073254498,
-        "eligible": true
-      },
-      {
-        "start": 29,
-        "correlation": -0.05271269117480485,
-        "distance": 5.026440548558723,
-        "eligible": true
-      },
-      {
-        "start": 30,
-        "correlation": -0.4087121043504562,
-        "distance": 5.814558496086435,
-        "eligible": true
-      },
-      {
-        "start": 31,
-        "correlation": -0.5917879822810005,
-        "distance": 6.180850392522376,
-        "eligible": true
-      },
-      {
-        "start": 32,
-        "correlation": -0.4769707020390827,
-        "distance": 5.953763250998312,
-        "eligible": true
-      },
-      {
-        "start": 33,
-        "correlation": 0.037616797335630246,
-        "distance": 4.805954313551562,
-        "eligible": true
-      },
-      {
-        "start": 34,
-        "correlation": 0.18611842531608833,
-        "distance": 4.419633219217843,
-        "eligible": true
-      },
-      {
-        "start": 35,
-        "correlation": 0.0041526234206697805,
-        "distance": 4.888797095186496,
-        "eligible": true
-      },
-      {
-        "start": 36,
-        "correlation": -0.15651560265474926,
-        "distance": 5.268431879004793,
-        "eligible": true
-      },
-      {
-        "start": 37,
-        "correlation": -0.18162618023952723,
-        "distance": 5.325319551515068,
-        "eligible": true
-      },
-      {
-        "start": 38,
-        "correlation": -0.18383876898839813,
-        "distance": 5.330303036012263,
-        "eligible": true
-      },
-      {
-        "start": 39,
-        "correlation": -0.14387165644554953,
-        "distance": 5.239553392675104,
-        "eligible": true
-      },
-      {
-        "start": 40,
-        "correlation": 0.004563213766787341,
-        "distance": 4.887789159691435,
-        "eligible": true
-      },
-      {
-        "start": 41,
-        "correlation": 0.2266347560304952,
-        "distance": 4.308220729636321,
-        "eligible": true
-      },
-      {
-        "start": 42,
-        "correlation": 0.5021541430044699,
-        "distance": 3.456631390225565,
-        "eligible": true
-      },
-      {
-        "start": 43,
-        "correlation": 0.7074214210197879,
-        "distance": 2.6498841286979107,
-        "eligible": true
-      },
-      {
-        "start": 44,
-        "correlation": 0.5114614050652838,
-        "distance": 3.4241679687820783,
-        "eligible": true
-      },
-      {
-        "start": 45,
-        "correlation": 0.3079812937342987,
-        "distance": 4.075346482248697,
-        "eligible": true
-      },
-      {
-        "start": 46,
-        "correlation": -0.05916597317093384,
-        "distance": 5.041823415799328,
-        "eligible": true
-      },
-      {
-        "start": 47,
-        "correlation": 0.20459743843259673,
-        "distance": 4.369171715281705,
-        "eligible": true
-      },
-      {
-        "start": 48,
-        "correlation": 0.18469790547986656,
-        "distance": 4.423488472742209,
-        "eligible": true
-      },
-      {
-        "start": 49,
-        "correlation": 0.04592450563758832,
-        "distance": 4.785165813709894,
-        "eligible": true
-      },
-      {
-        "start": 50,
-        "correlation": -0.11585303439896806,
-        "distance": 5.17498529713614,
-        "eligible": true
-      },
-      {
-        "start": 51,
-        "correlation": -0.19801438280704112,
-        "distance": 5.3621213327720385,
-        "eligible": true
-      },
-      {
-        "start": 52,
-        "correlation": -0.23953557752986365,
-        "distance": 5.454250989890063,
-        "eligible": true
-      },
-      {
-        "start": 53,
-        "correlation": -0.20734309204649223,
-        "distance": 5.382957756579167,
-        "eligible": true
-      },
-      {
-        "start": 54,
-        "correlation": -0.05598840089344954,
-        "distance": 5.0342548228553925,
-        "eligible": true
-      },
-      {
-        "start": 55,
-        "correlation": 0.1605205914433747,
-        "distance": 4.4885973093338425,
-        "eligible": true
-      },
-      {
-        "start": 56,
-        "correlation": 0.43235335051647367,
-        "distance": 3.691005227252412,
-        "eligible": true
-      },
-      {
-        "start": 57,
-        "correlation": 0.7245207855440228,
-        "distance": 2.571283949108587,
-        "eligible": true
-      },
-      {
-        "start": 58,
-        "correlation": 0.9999999999999999,
-        "distance": 8.382057464382987e-15,
-        "eligible": true
-      },
-      {
-        "start": 59,
-        "correlation": 0.2230919914741695,
-        "distance": 4.318077373625897,
-        "eligible": true
-      },
-      {
-        "start": 60,
-        "correlation": -0.17497990198641108,
-        "distance": 5.310321802647544,
-        "eligible": true
-      },
-      {
-        "start": 61,
-        "correlation": -0.25646617864132387,
-        "distance": 5.491373989029682,
-        "eligible": true
-      },
-      {
-        "start": 62,
-        "correlation": -0.08310257936182595,
-        "distance": 5.098476429746813,
-        "eligible": true
-      },
-      {
-        "start": 63,
-        "correlation": 0.15777879931400002,
-        "distance": 4.495921353456263,
-        "eligible": true
-      },
-      {
-        "start": 64,
-        "correlation": 0.30235916080166464,
-        "distance": 4.091867561488281,
-        "eligible": true
-      },
-      {
-        "start": 65,
-        "correlation": 0.20738283737951416,
-        "distance": 4.361514863312018,
-        "eligible": true
-      },
-      {
-        "start": 66,
-        "correlation": -0.12254105147532456,
-        "distance": 5.190470617912,
-        "eligible": true
-      },
-      {
-        "start": 67,
-        "correlation": -0.39076080099835625,
-        "distance": 5.777392078088569,
-        "eligible": true
-      },
-      {
-        "start": 68,
-        "correlation": -0.4671818061453123,
-        "distance": 5.934000619100701,
-        "eligible": true
-      },
-      {
-        "start": 69,
-        "correlation": -0.3773361563391675,
-        "distance": 5.749440646892532,
-        "eligible": true
-      },
-      {
-        "start": 70,
-        "correlation": 0.2561390608452031,
-        "distance": 4.225241122079912,
-        "eligible": true
-      },
-      {
-        "start": 71,
-        "correlation": 0.02825254425570801,
-        "distance": 4.8292793393904025,
-        "eligible": true
-      },
-      {
-        "start": 72,
-        "correlation": -0.1821159078727905,
-        "distance": 5.326422982541564,
-        "eligible": true
-      },
-      {
-        "start": 73,
-        "correlation": -0.3683596505018873,
-        "distance": 5.730674621023715,
-        "eligible": true
-      },
-      {
-        "start": 74,
-        "correlation": -0.4758888026592604,
-        "distance": 5.9515822487656385,
-        "eligible": true
-      },
-      {
-        "start": 75,
-        "correlation": -0.43994996877810405,
-        "distance": 5.878673255988505,
-        "eligible": true
-      },
-      {
-        "start": 76,
-        "correlation": -0.18178229499678142,
-        "distance": 5.325671326689505,
-        "eligible": true
-      },
-      {
-        "start": 77,
-        "correlation": 0.10659156795140506,
-        "distance": 4.630529383252663,
-        "eligible": true
-      },
-      {
-        "start": 78,
-        "correlation": 0.1732813529956483,
-        "distance": 4.454351527226431,
-        "eligible": true
-      },
-      {
-        "start": 79,
-        "correlation": -0.11303888481776696,
-        "distance": 5.168455594820024,
-        "eligible": true
-      },
-      {
-        "start": 80,
-        "correlation": -0.14069046694660423,
-        "distance": 5.232262532281662,
-        "eligible": true
-      },
-      {
-        "start": 81,
-        "correlation": -0.39833718015227465,
-        "distance": 5.793107311594926,
-        "eligible": true
-      },
-      {
-        "start": 82,
-        "correlation": -0.5102464649491735,
-        "distance": 6.020458052239893,
-        "eligible": true
-      },
-      {
-        "start": 83,
-        "correlation": -0.3213324545312161,
-        "distance": 5.631338997853813,
-        "eligible": true
-      },
-      {
-        "start": 84,
-        "correlation": 0.01664684860785533,
-        "distance": 4.858032074143961,
-        "eligible": true
-      }
+     {
+      "start": 0,
+      "correlation": 0.5900738849254371,
+      "distance": 3.136594771689436,
+      "eligible": true
+     },
+     {
+      "start": 1,
+      "correlation": 0.3358103596358022,
+      "distance": 3.9925620056225477,
+      "eligible": true
+     },
+     {
+      "start": 2,
+      "correlation": -0.07196549176585781,
+      "distance": 5.072195954651257,
+      "eligible": true
+     },
+     {
+      "start": 3,
+      "correlation": -0.3517356658042147,
+      "distance": 5.6957577177493395,
+      "eligible": true
+     },
+     {
+      "start": 4,
+      "correlation": -0.5573235224506546,
+      "distance": 6.113572158633257,
+      "eligible": true
+     },
+     {
+      "start": 5,
+      "correlation": -0.17518955008924939,
+      "distance": 5.31079553382937,
+      "eligible": true
+     },
+     {
+      "start": 6,
+      "correlation": 0.2731672140000867,
+      "distance": 4.176599916678388,
+      "eligible": true
+     },
+     {
+      "start": 7,
+      "correlation": 0.45820562276344035,
+      "distance": 3.6059762968823614,
+      "eligible": true
+     },
+     {
+      "start": 8,
+      "correlation": 0.2979485835695604,
+      "distance": 4.104781844913386,
+      "eligible": true
+     },
+     {
+      "start": 9,
+      "correlation": 0.03841243667541416,
+      "distance": 4.803967268809194,
+      "eligible": true
+     },
+     {
+      "start": 10,
+      "correlation": 0.03232649601345412,
+      "distance": 4.819145577348447,
+      "eligible": true
+     },
+     {
+      "start": 11,
+      "correlation": 0.13930744655251318,
+      "distance": 4.544955586443026,
+      "eligible": true
+     },
+     {
+      "start": 12,
+      "correlation": 0.1851363398383048,
+      "distance": 4.422298931990089,
+      "eligible": true
+     },
+     {
+      "start": 13,
+      "correlation": 0.1420406248897518,
+      "distance": 4.537733465359766,
+      "eligible": true
+     },
+     {
+      "start": 14,
+      "correlation": 0.04690079886777756,
+      "distance": 4.782716887624996,
+      "eligible": true
+     },
+     {
+      "start": 15,
+      "correlation": -0.1257503861833264,
+      "distance": 5.19788507649023,
+      "eligible": true
+     },
+     {
+      "start": 16,
+      "correlation": -0.2894288958963464,
+      "distance": 5.562939286160897,
+      "eligible": true
+     },
+     {
+      "start": 17,
+      "correlation": -0.20997329029045908,
+      "distance": 5.388817956376984,
+      "eligible": true
+     },
+     {
+      "start": 18,
+      "correlation": -0.008775174166923055,
+      "distance": 4.9204272355158505,
+      "eligible": true
+     },
+     {
+      "start": 19,
+      "correlation": 0.16817499172673392,
+      "distance": 4.46808686112506,
+      "eligible": true
+     },
+     {
+      "start": 20,
+      "correlation": 0.19608324387655704,
+      "distance": 4.392493841425691,
+      "eligible": true
+     },
+     {
+      "start": 21,
+      "correlation": 0.2825111732742627,
+      "distance": 4.149666473515395,
+      "eligible": true
+     },
+     {
+      "start": 22,
+      "correlation": 0.2822739164217684,
+      "distance": 4.150352515856642,
+      "eligible": true
+     },
+     {
+      "start": 23,
+      "correlation": 0.19349151242387186,
+      "distance": 4.399568581330114,
+      "eligible": true
+     },
+     {
+      "start": 24,
+      "correlation": 0.02268402249506705,
+      "distance": 4.843096474376531,
+      "eligible": true
+     },
+     {
+      "start": 25,
+      "correlation": 0.15825852078705024,
+      "distance": 4.494640753287274,
+      "eligible": true
+     },
+     {
+      "start": 26,
+      "correlation": 0.32269455675496544,
+      "distance": 4.031790004189308,
+      "eligible": true
+     },
+     {
+      "start": 27,
+      "correlation": 0.4738222779541634,
+      "distance": 3.553627066688354,
+      "eligible": true
+     },
+     {
+      "start": 28,
+      "correlation": 0.29937581510281003,
+      "distance": 4.1006073254498,
+      "eligible": true
+     },
+     {
+      "start": 29,
+      "correlation": -0.05271269117480485,
+      "distance": 5.026440548558723,
+      "eligible": true
+     },
+     {
+      "start": 30,
+      "correlation": -0.4087121043504562,
+      "distance": 5.814558496086435,
+      "eligible": true
+     },
+     {
+      "start": 31,
+      "correlation": -0.5917879822810005,
+      "distance": 6.180850392522376,
+      "eligible": true
+     },
+     {
+      "start": 32,
+      "correlation": -0.4769707020390827,
+      "distance": 5.953763250998312,
+      "eligible": true
+     },
+     {
+      "start": 33,
+      "correlation": 0.037616797335630246,
+      "distance": 4.805954313551562,
+      "eligible": true
+     },
+     {
+      "start": 34,
+      "correlation": 0.18611842531608833,
+      "distance": 4.419633219217843,
+      "eligible": true
+     },
+     {
+      "start": 35,
+      "correlation": 0.0041526234206697805,
+      "distance": 4.888797095186496,
+      "eligible": true
+     },
+     {
+      "start": 36,
+      "correlation": -0.15651560265474926,
+      "distance": 5.268431879004793,
+      "eligible": true
+     },
+     {
+      "start": 37,
+      "correlation": -0.18162618023952723,
+      "distance": 5.325319551515068,
+      "eligible": true
+     },
+     {
+      "start": 38,
+      "correlation": -0.18383876898839813,
+      "distance": 5.330303036012263,
+      "eligible": true
+     },
+     {
+      "start": 39,
+      "correlation": -0.14387165644554953,
+      "distance": 5.239553392675104,
+      "eligible": true
+     },
+     {
+      "start": 40,
+      "correlation": 0.004563213766787341,
+      "distance": 4.887789159691435,
+      "eligible": true
+     },
+     {
+      "start": 41,
+      "correlation": 0.2266347560304952,
+      "distance": 4.308220729636321,
+      "eligible": true
+     },
+     {
+      "start": 42,
+      "correlation": 0.5021541430044699,
+      "distance": 3.456631390225565,
+      "eligible": true
+     },
+     {
+      "start": 43,
+      "correlation": 0.7074214210197879,
+      "distance": 2.6498841286979107,
+      "eligible": true
+     },
+     {
+      "start": 44,
+      "correlation": 0.5114614050652838,
+      "distance": 3.4241679687820783,
+      "eligible": true
+     },
+     {
+      "start": 45,
+      "correlation": 0.3079812937342987,
+      "distance": 4.075346482248697,
+      "eligible": true
+     },
+     {
+      "start": 46,
+      "correlation": -0.05916597317093384,
+      "distance": 5.041823415799328,
+      "eligible": true
+     },
+     {
+      "start": 47,
+      "correlation": 0.20459743843259673,
+      "distance": 4.369171715281705,
+      "eligible": true
+     },
+     {
+      "start": 48,
+      "correlation": 0.18469790547986656,
+      "distance": 4.423488472742209,
+      "eligible": true
+     },
+     {
+      "start": 49,
+      "correlation": 0.04592450563758832,
+      "distance": 4.785165813709894,
+      "eligible": true
+     },
+     {
+      "start": 50,
+      "correlation": -0.11585303439896806,
+      "distance": 5.17498529713614,
+      "eligible": true
+     },
+     {
+      "start": 51,
+      "correlation": -0.19801438280704112,
+      "distance": 5.3621213327720385,
+      "eligible": true
+     },
+     {
+      "start": 52,
+      "correlation": -0.23953557752986365,
+      "distance": 5.454250989890063,
+      "eligible": true
+     },
+     {
+      "start": 53,
+      "correlation": -0.20734309204649223,
+      "distance": 5.382957756579167,
+      "eligible": true
+     },
+     {
+      "start": 54,
+      "correlation": -0.05598840089344954,
+      "distance": 5.0342548228553925,
+      "eligible": true
+     },
+     {
+      "start": 55,
+      "correlation": 0.1605205914433747,
+      "distance": 4.4885973093338425,
+      "eligible": true
+     },
+     {
+      "start": 56,
+      "correlation": 0.43235335051647367,
+      "distance": 3.691005227252412,
+      "eligible": true
+     },
+     {
+      "start": 57,
+      "correlation": 0.7245207855440228,
+      "distance": 2.571283949108587,
+      "eligible": true
+     },
+     {
+      "start": 58,
+      "correlation": 0.9999999999999999,
+      "distance": 8.382057464382987e-15,
+      "eligible": true
+     },
+     {
+      "start": 59,
+      "correlation": 0.2230919914741695,
+      "distance": 4.318077373625897,
+      "eligible": true
+     },
+     {
+      "start": 60,
+      "correlation": -0.17497990198641108,
+      "distance": 5.310321802647544,
+      "eligible": true
+     },
+     {
+      "start": 61,
+      "correlation": -0.25646617864132387,
+      "distance": 5.491373989029682,
+      "eligible": true
+     },
+     {
+      "start": 62,
+      "correlation": -0.08310257936182595,
+      "distance": 5.098476429746813,
+      "eligible": true
+     },
+     {
+      "start": 63,
+      "correlation": 0.15777879931400002,
+      "distance": 4.495921353456263,
+      "eligible": true
+     },
+     {
+      "start": 64,
+      "correlation": 0.30235916080166464,
+      "distance": 4.091867561488281,
+      "eligible": true
+     },
+     {
+      "start": 65,
+      "correlation": 0.20738283737951416,
+      "distance": 4.361514863312018,
+      "eligible": true
+     },
+     {
+      "start": 66,
+      "correlation": -0.12254105147532456,
+      "distance": 5.190470617912,
+      "eligible": true
+     },
+     {
+      "start": 67,
+      "correlation": -0.39076080099835625,
+      "distance": 5.777392078088569,
+      "eligible": true
+     },
+     {
+      "start": 68,
+      "correlation": -0.4671818061453123,
+      "distance": 5.934000619100701,
+      "eligible": true
+     },
+     {
+      "start": 69,
+      "correlation": -0.3773361563391675,
+      "distance": 5.749440646892532,
+      "eligible": true
+     },
+     {
+      "start": 70,
+      "correlation": 0.2561390608452031,
+      "distance": 4.225241122079912,
+      "eligible": true
+     },
+     {
+      "start": 71,
+      "correlation": 0.02825254425570801,
+      "distance": 4.8292793393904025,
+      "eligible": true
+     },
+     {
+      "start": 72,
+      "correlation": -0.1821159078727905,
+      "distance": 5.326422982541564,
+      "eligible": true
+     },
+     {
+      "start": 73,
+      "correlation": -0.3683596505018873,
+      "distance": 5.730674621023715,
+      "eligible": true
+     },
+     {
+      "start": 74,
+      "correlation": -0.4758888026592604,
+      "distance": 5.9515822487656385,
+      "eligible": true
+     },
+     {
+      "start": 75,
+      "correlation": -0.43994996877810405,
+      "distance": 5.878673255988505,
+      "eligible": true
+     },
+     {
+      "start": 76,
+      "correlation": -0.18178229499678142,
+      "distance": 5.325671326689505,
+      "eligible": true
+     },
+     {
+      "start": 77,
+      "correlation": 0.10659156795140506,
+      "distance": 4.630529383252663,
+      "eligible": true
+     },
+     {
+      "start": 78,
+      "correlation": 0.1732813529956483,
+      "distance": 4.454351527226431,
+      "eligible": true
+     },
+     {
+      "start": 79,
+      "correlation": -0.11303888481776696,
+      "distance": 5.168455594820024,
+      "eligible": true
+     },
+     {
+      "start": 80,
+      "correlation": -0.14069046694660423,
+      "distance": 5.232262532281662,
+      "eligible": true
+     },
+     {
+      "start": 81,
+      "correlation": -0.39833718015227465,
+      "distance": 5.793107311594926,
+      "eligible": true
+     },
+     {
+      "start": 82,
+      "correlation": -0.5102464649491735,
+      "distance": 6.020458052239893,
+      "eligible": true
+     },
+     {
+      "start": 83,
+      "correlation": -0.3213324545312161,
+      "distance": 5.631338997853813,
+      "eligible": true
+     },
+     {
+      "start": 84,
+      "correlation": 0.01664684860785533,
+      "distance": 4.858032074143961,
+      "eligible": true
+     }
     ],
     "normalization": "population-z-score-per-window"
+   }
+  },
+  {
+   "name": "offset-scale",
+   "source": "datasets/scenarios.json",
+   "args": [
+    [
+     99.874987,
+     100.159243,
+     100.421014,
+     100.350703,
+     100.560173,
+     100.558238,
+     100.419857,
+     100.360656,
+     100.360247,
+     100.618472,
+     100.572382,
+     100.701902,
+     100.724997,
+     100.846087,
+     100.67717,
+     100.63021,
+     100.769041,
+     100.894887,
+     100.887245,
+     100.594456,
+     100.766464,
+     100.850515,
+     101.098215,
+     101.023002,
+     101.287875,
+     101.336644,
+     101.472525,
+     101.347611,
+     101.501333,
+     101.519136,
+     101.499991,
+     101.420345,
+     101.552861,
+     101.341978,
+     101.134103,
+     101.004103,
+     101.011045,
+     101.101889,
+     101.181743,
+     101.16764,
+     101.027348,
+     101.073396,
+     101.140925,
+     101.285048,
+     101.554829,
+     101.475365,
+     101.519911,
+     101.797061,
+     101.881498,
+     101.701764,
+     101.484293,
+     101.428854,
+     101.620999,
+     101.546451,
+     101.472811,
+     101.351424,
+     101.489103,
+     101.452009,
+     112,
+     113.7,
+     116.25,
+     119.65,
+     122.2,
+     120.5,
+     117.44,
+     114.38,
+     112.34,
+     113.87,
+     116.76,
+     118.8,
+     102.36469,
+     102.611675,
+     102.709731,
+     102.683557,
+     102.512991,
+     102.222697,
+     101.873516,
+     101.695344,
+     101.464255,
+     101.582937,
+     101.355354,
+     101.472787,
+     101.539918,
+     101.455881,
+     101.296529,
+     101.254545,
+     101.296806,
+     101.555708,
+     101.4186,
+     101.393324,
+     101.61117,
+     101.720551,
+     101.621796,
+     101.43781,
+     101.365641,
+     101.455268
+    ],
+    [
+     9,
+     11.4,
+     15,
+     19.799999999999997,
+     23.4,
+     21,
+     16.68,
+     12.36,
+     9.48,
+     11.64,
+     15.719999999999999,
+     18.6
+    ]
+   ],
+   "expected": {
+    "template_length": 12,
+    "best_start": 58,
+    "best_end": 69,
+    "correlation": 1.0000000000000002,
+    "distance": 7.4985785509223e-15,
+    "profile": [
+     {
+      "start": 0,
+      "correlation": 0.5900738849254373,
+      "distance": 3.1365947716894356,
+      "eligible": true
+     },
+     {
+      "start": 1,
+      "correlation": 0.33581035963580236,
+      "distance": 3.992562005622548,
+      "eligible": true
+     },
+     {
+      "start": 2,
+      "correlation": -0.0719654917658577,
+      "distance": 5.072195954651258,
+      "eligible": true
+     },
+     {
+      "start": 3,
+      "correlation": -0.3517356658042148,
+      "distance": 5.6957577177493395,
+      "eligible": true
+     },
+     {
+      "start": 4,
+      "correlation": -0.5573235224506545,
+      "distance": 6.113572158633257,
+      "eligible": true
+     },
+     {
+      "start": 5,
+      "correlation": -0.1751895500892493,
+      "distance": 5.310795533829371,
+      "eligible": true
+     },
+     {
+      "start": 6,
+      "correlation": 0.2731672140000867,
+      "distance": 4.176599916678388,
+      "eligible": true
+     },
+     {
+      "start": 7,
+      "correlation": 0.4582056227634404,
+      "distance": 3.6059762968823614,
+      "eligible": true
+     },
+     {
+      "start": 8,
+      "correlation": 0.29794858356956044,
+      "distance": 4.104781844913387,
+      "eligible": true
+     },
+     {
+      "start": 9,
+      "correlation": 0.03841243667541414,
+      "distance": 4.803967268809194,
+      "eligible": true
+     },
+     {
+      "start": 10,
+      "correlation": 0.032326496013454144,
+      "distance": 4.819145577348447,
+      "eligible": true
+     },
+     {
+      "start": 11,
+      "correlation": 0.13930744655251337,
+      "distance": 4.544955586443026,
+      "eligible": true
+     },
+     {
+      "start": 12,
+      "correlation": 0.1851363398383049,
+      "distance": 4.422298931990089,
+      "eligible": true
+     },
+     {
+      "start": 13,
+      "correlation": 0.14204062488975192,
+      "distance": 4.537733465359767,
+      "eligible": true
+     },
+     {
+      "start": 14,
+      "correlation": 0.04690079886777759,
+      "distance": 4.782716887624997,
+      "eligible": true
+     },
+     {
+      "start": 15,
+      "correlation": -0.12575038618332637,
+      "distance": 5.197885076490229,
+      "eligible": true
+     },
+     {
+      "start": 16,
+      "correlation": -0.28942889589634635,
+      "distance": 5.562939286160898,
+      "eligible": true
+     },
+     {
+      "start": 17,
+      "correlation": -0.209973290290459,
+      "distance": 5.388817956376984,
+      "eligible": true
+     },
+     {
+      "start": 18,
+      "correlation": -0.008775174166922925,
+      "distance": 4.9204272355158505,
+      "eligible": true
+     },
+     {
+      "start": 19,
+      "correlation": 0.16817499172673397,
+      "distance": 4.46808686112506,
+      "eligible": true
+     },
+     {
+      "start": 20,
+      "correlation": 0.1960832438765571,
+      "distance": 4.392493841425691,
+      "eligible": true
+     },
+     {
+      "start": 21,
+      "correlation": 0.28251117327426284,
+      "distance": 4.149666473515395,
+      "eligible": true
+     },
+     {
+      "start": 22,
+      "correlation": 0.2822739164217685,
+      "distance": 4.1503525158566426,
+      "eligible": true
+     },
+     {
+      "start": 23,
+      "correlation": 0.193491512423872,
+      "distance": 4.399568581330114,
+      "eligible": true
+     },
+     {
+      "start": 24,
+      "correlation": 0.02268402249506703,
+      "distance": 4.843096474376532,
+      "eligible": true
+     },
+     {
+      "start": 25,
+      "correlation": 0.1582585207870502,
+      "distance": 4.494640753287275,
+      "eligible": true
+     },
+     {
+      "start": 26,
+      "correlation": 0.32269455675496533,
+      "distance": 4.031790004189309,
+      "eligible": true
+     },
+     {
+      "start": 27,
+      "correlation": 0.4738222779541634,
+      "distance": 3.553627066688355,
+      "eligible": true
+     },
+     {
+      "start": 28,
+      "correlation": 0.2993758151028099,
+      "distance": 4.1006073254498,
+      "eligible": true
+     },
+     {
+      "start": 29,
+      "correlation": -0.052712691174804975,
+      "distance": 5.026440548558723,
+      "eligible": true
+     },
+     {
+      "start": 30,
+      "correlation": -0.4087121043504563,
+      "distance": 5.814558496086436,
+      "eligible": true
+     },
+     {
+      "start": 31,
+      "correlation": -0.5917879822810006,
+      "distance": 6.180850392522376,
+      "eligible": true
+     },
+     {
+      "start": 32,
+      "correlation": -0.4769707020390828,
+      "distance": 5.953763250998312,
+      "eligible": true
+     },
+     {
+      "start": 33,
+      "correlation": 0.03761679733563036,
+      "distance": 4.805954313551563,
+      "eligible": true
+     },
+     {
+      "start": 34,
+      "correlation": 0.18611842531608844,
+      "distance": 4.419633219217843,
+      "eligible": true
+     },
+     {
+      "start": 35,
+      "correlation": 0.004152623420669854,
+      "distance": 4.888797095186496,
+      "eligible": true
+     },
+     {
+      "start": 36,
+      "correlation": -0.15651560265474918,
+      "distance": 5.268431879004794,
+      "eligible": true
+     },
+     {
+      "start": 37,
+      "correlation": -0.18162618023952723,
+      "distance": 5.325319551515069,
+      "eligible": true
+     },
+     {
+      "start": 38,
+      "correlation": -0.18383876898839804,
+      "distance": 5.330303036012263,
+      "eligible": true
+     },
+     {
+      "start": 39,
+      "correlation": -0.14387165644554945,
+      "distance": 5.239553392675103,
+      "eligible": true
+     },
+     {
+      "start": 40,
+      "correlation": 0.004563213766787431,
+      "distance": 4.887789159691435,
+      "eligible": true
+     },
+     {
+      "start": 41,
+      "correlation": 0.2266347560304954,
+      "distance": 4.308220729636321,
+      "eligible": true
+     },
+     {
+      "start": 42,
+      "correlation": 0.5021541430044699,
+      "distance": 3.4566313902255654,
+      "eligible": true
+     },
+     {
+      "start": 43,
+      "correlation": 0.7074214210197881,
+      "distance": 2.6498841286979107,
+      "eligible": true
+     },
+     {
+      "start": 44,
+      "correlation": 0.5114614050652838,
+      "distance": 3.4241679687820787,
+      "eligible": true
+     },
+     {
+      "start": 45,
+      "correlation": 0.30798129373429867,
+      "distance": 4.0753464822486976,
+      "eligible": true
+     },
+     {
+      "start": 46,
+      "correlation": -0.05916597317093392,
+      "distance": 5.041823415799329,
+      "eligible": true
+     },
+     {
+      "start": 47,
+      "correlation": 0.20459743843259692,
+      "distance": 4.369171715281705,
+      "eligible": true
+     },
+     {
+      "start": 48,
+      "correlation": 0.18469790547986667,
+      "distance": 4.423488472742209,
+      "eligible": true
+     },
+     {
+      "start": 49,
+      "correlation": 0.04592450563758845,
+      "distance": 4.785165813709894,
+      "eligible": true
+     },
+     {
+      "start": 50,
+      "correlation": -0.11585303439896795,
+      "distance": 5.174985297136141,
+      "eligible": true
+     },
+     {
+      "start": 51,
+      "correlation": -0.1980143828070411,
+      "distance": 5.362121332772039,
+      "eligible": true
+     },
+     {
+      "start": 52,
+      "correlation": -0.23953557752986368,
+      "distance": 5.454250989890063,
+      "eligible": true
+     },
+     {
+      "start": 53,
+      "correlation": -0.20734309204649212,
+      "distance": 5.382957756579167,
+      "eligible": true
+     },
+     {
+      "start": 54,
+      "correlation": -0.055988400893449475,
+      "distance": 5.034254822855393,
+      "eligible": true
+     },
+     {
+      "start": 55,
+      "correlation": 0.1605205914433747,
+      "distance": 4.4885973093338425,
+      "eligible": true
+     },
+     {
+      "start": 56,
+      "correlation": 0.43235335051647367,
+      "distance": 3.6910052272524125,
+      "eligible": true
+     },
+     {
+      "start": 57,
+      "correlation": 0.7245207855440229,
+      "distance": 2.5712839491085875,
+      "eligible": true
+     },
+     {
+      "start": 58,
+      "correlation": 1.0000000000000002,
+      "distance": 7.4985785509223e-15,
+      "eligible": true
+     },
+     {
+      "start": 59,
+      "correlation": 0.22309199147416936,
+      "distance": 4.318077373625898,
+      "eligible": true
+     },
+     {
+      "start": 60,
+      "correlation": -0.1749799019864112,
+      "distance": 5.310321802647545,
+      "eligible": true
+     },
+     {
+      "start": 61,
+      "correlation": -0.256466178641324,
+      "distance": 5.491373989029684,
+      "eligible": true
+     },
+     {
+      "start": 62,
+      "correlation": -0.08310257936182602,
+      "distance": 5.098476429746815,
+      "eligible": true
+     },
+     {
+      "start": 63,
+      "correlation": 0.15777879931399996,
+      "distance": 4.495921353456263,
+      "eligible": true
+     },
+     {
+      "start": 64,
+      "correlation": 0.30235916080166453,
+      "distance": 4.091867561488281,
+      "eligible": true
+     },
+     {
+      "start": 65,
+      "correlation": 0.20738283737951416,
+      "distance": 4.361514863312019,
+      "eligible": true
+     },
+     {
+      "start": 66,
+      "correlation": -0.12254105147532464,
+      "distance": 5.190470617912002,
+      "eligible": true
+     },
+     {
+      "start": 67,
+      "correlation": -0.39076080099835614,
+      "distance": 5.777392078088568,
+      "eligible": true
+     },
+     {
+      "start": 68,
+      "correlation": -0.46718180614531235,
+      "distance": 5.934000619100701,
+      "eligible": true
+     },
+     {
+      "start": 69,
+      "correlation": -0.37733615633916767,
+      "distance": 5.749440646892532,
+      "eligible": true
+     },
+     {
+      "start": 70,
+      "correlation": 0.25613906084520316,
+      "distance": 4.225241122079913,
+      "eligible": true
+     },
+     {
+      "start": 71,
+      "correlation": 0.028252544255707956,
+      "distance": 4.8292793393904025,
+      "eligible": true
+     },
+     {
+      "start": 72,
+      "correlation": -0.18211590787279056,
+      "distance": 5.3264229825415645,
+      "eligible": true
+     },
+     {
+      "start": 73,
+      "correlation": -0.3683596505018875,
+      "distance": 5.730674621023715,
+      "eligible": true
+     },
+     {
+      "start": 74,
+      "correlation": -0.4758888026592605,
+      "distance": 5.9515822487656385,
+      "eligible": true
+     },
+     {
+      "start": 75,
+      "correlation": -0.43994996877810416,
+      "distance": 5.878673255988506,
+      "eligible": true
+     },
+     {
+      "start": 76,
+      "correlation": -0.1817822949967813,
+      "distance": 5.3256713266895055,
+      "eligible": true
+     },
+     {
+      "start": 77,
+      "correlation": 0.106591567951405,
+      "distance": 4.630529383252663,
+      "eligible": true
+     },
+     {
+      "start": 78,
+      "correlation": 0.17328135299564829,
+      "distance": 4.454351527226431,
+      "eligible": true
+     },
+     {
+      "start": 79,
+      "correlation": -0.11303888481776703,
+      "distance": 5.168455594820024,
+      "eligible": true
+     },
+     {
+      "start": 80,
+      "correlation": -0.1406904669466042,
+      "distance": 5.232262532281661,
+      "eligible": true
+     },
+     {
+      "start": 81,
+      "correlation": -0.39833718015227476,
+      "distance": 5.793107311594926,
+      "eligible": true
+     },
+     {
+      "start": 82,
+      "correlation": -0.5102464649491735,
+      "distance": 6.020458052239893,
+      "eligible": true
+     },
+     {
+      "start": 83,
+      "correlation": -0.3213324545312161,
+      "distance": 5.631338997853812,
+      "eligible": true
+     },
+     {
+      "start": 84,
+      "correlation": 0.016646848607855317,
+      "distance": 4.858032074143961,
+      "eligible": true
+     }
+    ],
+    "normalization": "population-z-score-per-window"
+   }
+  },
+  {
+   "name": "noisy-query",
+   "source": "datasets/scenarios.json",
+   "args": [
+    [
+     99.874987,
+     100.159243,
+     100.421014,
+     100.350703,
+     100.560173,
+     100.558238,
+     100.419857,
+     100.360656,
+     100.360247,
+     100.618472,
+     100.572382,
+     100.701902,
+     100.724997,
+     100.846087,
+     100.67717,
+     100.63021,
+     100.769041,
+     100.894887,
+     100.887245,
+     100.594456,
+     100.766464,
+     100.850515,
+     101.098215,
+     101.023002,
+     101.287875,
+     101.336644,
+     101.472525,
+     101.347611,
+     101.501333,
+     101.519136,
+     101.499991,
+     101.420345,
+     101.552861,
+     101.341978,
+     101.134103,
+     101.004103,
+     101.011045,
+     101.101889,
+     101.181743,
+     101.16764,
+     101.027348,
+     101.073396,
+     101.140925,
+     101.285048,
+     101.554829,
+     101.475365,
+     101.519911,
+     101.797061,
+     101.881498,
+     101.701764,
+     101.484293,
+     101.428854,
+     101.620999,
+     101.546451,
+     101.472811,
+     101.351424,
+     101.489103,
+     101.452009,
+     112,
+     113.7,
+     116.25,
+     119.65,
+     122.2,
+     120.5,
+     117.44,
+     114.38,
+     112.34,
+     113.87,
+     116.76,
+     118.8,
+     102.36469,
+     102.611675,
+     102.709731,
+     102.683557,
+     102.512991,
+     102.222697,
+     101.873516,
+     101.695344,
+     101.464255,
+     101.582937,
+     101.355354,
+     101.472787,
+     101.539918,
+     101.455881,
+     101.296529,
+     101.254545,
+     101.296806,
+     101.555708,
+     101.4186,
+     101.393324,
+     101.61117,
+     101.720551,
+     101.621796,
+     101.43781,
+     101.365641,
+     101.455268
+    ],
+    [
+     -0.12,
+     1.18,
+     2.38,
+     4.68,
+     5.88,
+     5.18,
+     3.08,
+     1.5799999999999998,
+     0.08000000000000002,
+     1.28,
+     2.6799999999999997,
+     4.18
+    ]
+   ],
+   "expected": {
+    "template_length": 12,
+    "best_start": 58,
+    "best_end": 69,
+    "correlation": 0.9968892028371298,
+    "distance": 0.27323823288274884,
+    "profile": [
+     {
+      "start": 0,
+      "correlation": 0.6000143810519358,
+      "distance": 3.098330978890658,
+      "eligible": true
+     },
+     {
+      "start": 1,
+      "correlation": 0.3448657621045676,
+      "distance": 3.965251783870777,
+      "eligible": true
+     },
+     {
+      "start": 2,
+      "correlation": -0.05515534114510499,
+      "distance": 5.032268691900554,
+      "eligible": true
+     },
+     {
+      "start": 3,
+      "correlation": -0.3529413790116504,
+      "distance": 5.698297385735463,
+      "eligible": true
+     },
+     {
+      "start": 4,
+      "correlation": -0.5324627607675864,
+      "distance": 6.064577995081115,
+      "eligible": true
+     },
+     {
+      "start": 5,
+      "correlation": -0.18163877596730563,
+      "distance": 5.32534793447483,
+      "eligible": true
+     },
+     {
+      "start": 6,
+      "correlation": 0.29066682194666105,
+      "distance": 4.126014575020323,
+      "eligible": true
+     },
+     {
+      "start": 7,
+      "correlation": 0.45069306928979636,
+      "distance": 3.6308905707890573,
+      "eligible": true
+     },
+     {
+      "start": 8,
+      "correlation": 0.30800492208211766,
+      "distance": 4.075276907159706,
+      "eligible": true
+     },
+     {
+      "start": 9,
+      "correlation": 0.044858849290352054,
+      "distance": 4.787837467691604,
+      "eligible": true
+     },
+     {
+      "start": 10,
+      "correlation": 0.03941133309262624,
+      "distance": 4.801471441732938,
+      "eligible": true
+     },
+     {
+      "start": 11,
+      "correlation": 0.15788445437572834,
+      "distance": 4.49563934218288,
+      "eligible": true
+     },
+     {
+      "start": 12,
+      "correlation": 0.17922954098632635,
+      "distance": 4.438298211739289,
+      "eligible": true
+     },
+     {
+      "start": 13,
+      "correlation": 0.16269023304516836,
+      "distance": 4.482793147906332,
+      "eligible": true
+     },
+     {
+      "start": 14,
+      "correlation": 0.04193665998411619,
+      "distance": 4.795155905742921,
+      "eligible": true
+     },
+     {
+      "start": 15,
+      "correlation": -0.10103304539969786,
+      "distance": 5.140505139535681,
+      "eligible": true
+     },
+     {
+      "start": 16,
+      "correlation": -0.2919581933667923,
+      "distance": 5.568392644273841,
+      "eligible": true
+     },
+     {
+      "start": 17,
+      "correlation": -0.18520689835498758,
+      "distance": 5.3333821877416305,
+      "eligible": true
+     },
+     {
+      "start": 18,
+      "correlation": -0.016179740688566813,
+      "distance": 4.9384525690266186,
+      "eligible": true
+     },
+     {
+      "start": 19,
+      "correlation": 0.18690337317234815,
+      "distance": 4.417501448088461,
+      "eligible": true
+     },
+     {
+      "start": 20,
+      "correlation": 0.19049807945784628,
+      "distance": 4.407725727970342,
+      "eligible": true
+     },
+     {
+      "start": 21,
+      "correlation": 0.30752655908847576,
+      "distance": 4.076685244396063,
+      "eligible": true
+     },
+     {
+      "start": 22,
+      "correlation": 0.2615757726153681,
+      "distance": 4.209772138397892,
+      "eligible": true
+     },
+     {
+      "start": 23,
+      "correlation": 0.21092156053675723,
+      "distance": 4.351767749675736,
+      "eligible": true
+     },
+     {
+      "start": 24,
+      "correlation": 0.0024822220246488356,
+      "distance": 4.892895530400014,
+      "eligible": true
+     },
+     {
+      "start": 25,
+      "correlation": 0.16364512630993797,
+      "distance": 4.480236262582754,
+      "eligible": true
+     },
+     {
+      "start": 26,
+      "correlation": 0.30451152939567094,
+      "distance": 4.085550549742825,
+      "eligible": true
+     },
+     {
+      "start": 27,
+      "correlation": 0.47341363723222823,
+      "distance": 3.5550067097582985,
+      "eligible": true
+     },
+     {
+      "start": 28,
+      "correlation": 0.2852067951879482,
+      "distance": 4.141863942174977,
+      "eligible": true
+     },
+     {
+      "start": 29,
+      "correlation": -0.0570174604057355,
+      "distance": 5.036707163389356,
+      "eligible": true
+     },
+     {
+      "start": 30,
+      "correlation": -0.41466634286201615,
+      "distance": 5.826833808226247,
+      "eligible": true
+     },
+     {
+      "start": 31,
+      "correlation": -0.5875987578616654,
+      "distance": 6.172711737047176,
+      "eligible": true
+     },
+     {
+      "start": 32,
+      "correlation": -0.4748219753890827,
+      "distance": 5.949430847512894,
+      "eligible": true
+     },
+     {
+      "start": 33,
+      "correlation": 0.04047545701044023,
+      "distance": 4.798811210263375,
+      "eligible": true
+     },
+     {
+      "start": 34,
+      "correlation": 0.1862737152002719,
+      "distance": 4.419211562619906,
+      "eligible": true
+     },
+     {
+      "start": 35,
+      "correlation": 0.01537708732524573,
+      "distance": 4.861167545373653,
+      "eligible": true
+     },
+     {
+      "start": 36,
+      "correlation": -0.14197350515930504,
+      "distance": 5.235204305834045,
+      "eligible": true
+     },
+     {
+      "start": 37,
+      "correlation": -0.16991261976292327,
+      "distance": 5.2988586388306445,
+      "eligible": true
+     },
+     {
+      "start": 38,
+      "correlation": -0.17722749024108433,
+      "distance": 5.315398363790434,
+      "eligible": true
+     },
+     {
+      "start": 39,
+      "correlation": -0.13964553258638387,
+      "distance": 5.229865465007031,
+      "eligible": true
+     },
+     {
+      "start": 40,
+      "correlation": 0.008342237284416519,
+      "distance": 4.878502465426661,
+      "eligible": true
+     },
+     {
+      "start": 41,
+      "correlation": 0.2365488679607879,
+      "distance": 4.280517161388456,
+      "eligible": true
+     },
+     {
+      "start": 42,
+      "correlation": 0.49760057939655117,
+      "distance": 3.472403503984348,
+      "eligible": true
+     },
+     {
+      "start": 43,
+      "correlation": 0.7120368604059976,
+      "distance": 2.6289000266758062,
+      "eligible": true
+     },
+     {
+      "start": 44,
+      "correlation": 0.49535546866126773,
+      "distance": 3.4801535529527396,
+      "eligible": true
+     },
+     {
+      "start": 45,
+      "correlation": 0.3118901140989284,
+      "distance": 4.063820525272459,
+      "eligible": true
+     },
+     {
+      "start": 46,
+      "correlation": -0.06682219666341892,
+      "distance": 5.0600131145998075,
+      "eligible": true
+     },
+     {
+      "start": 47,
+      "correlation": 0.22670009878491923,
+      "distance": 4.308038721873555,
+      "eligible": true
+     },
+     {
+      "start": 48,
+      "correlation": 0.18454757350103476,
+      "distance": 4.42389627319348,
+      "eligible": true
+     },
+     {
+      "start": 49,
+      "correlation": 0.061254615909970826,
+      "distance": 4.746566044853974,
+      "eligible": true
+     },
+     {
+      "start": 50,
+      "correlation": -0.10985989940520609,
+      "distance": 5.16106942268024,
+      "eligible": true
+     },
+     {
+      "start": 51,
+      "correlation": -0.18252000945988778,
+      "distance": 5.327333312928459,
+      "eligible": true
+     },
+     {
+      "start": 52,
+      "correlation": -0.2343476456951016,
+      "distance": 5.442824955543072,
+      "eligible": true
+     },
+     {
+      "start": 53,
+      "correlation": -0.19492245596835567,
+      "distance": 5.355197376683752,
+      "eligible": true
+     },
+     {
+      "start": 54,
+      "correlation": -0.05520704759061349,
+      "distance": 5.03239199011511,
+      "eligible": true
+     },
+     {
+      "start": 55,
+      "correlation": 0.1685355043052615,
+      "distance": 4.467118522792263,
+      "eligible": true
+     },
+     {
+      "start": 56,
+      "correlation": 0.42941704417865084,
+      "distance": 3.70053927687741,
+      "eligible": true
+     },
+     {
+      "start": 57,
+      "correlation": 0.7336446425423474,
+      "distance": 2.5283450276779202,
+      "eligible": true
+     },
+     {
+      "start": 58,
+      "correlation": 0.9968892028371298,
+      "distance": 0.27323823288274884,
+      "eligible": true
+     },
+     {
+      "start": 59,
+      "correlation": 0.20249379094114947,
+      "distance": 4.374945601651798,
+      "eligible": true
+     },
+     {
+      "start": 60,
+      "correlation": -0.17036675031873236,
+      "distance": 5.299886980648698,
+      "eligible": true
+     },
+     {
+      "start": 61,
+      "correlation": -0.2688099902202088,
+      "distance": 5.5182823201866915,
+      "eligible": true
+     },
+     {
+      "start": 62,
+      "correlation": -0.0830478183173216,
+      "distance": 5.0983475400972535,
+      "eligible": true
+     },
+     {
+      "start": 63,
+      "correlation": 0.1385292474315206,
+      "distance": 4.547009793440465,
+      "eligible": true
+     },
+     {
+      "start": 64,
+      "correlation": 0.29939782044336494,
+      "distance": 4.100542928608265,
+      "eligible": true
+     },
+     {
+      "start": 65,
+      "correlation": 0.18875921018583494,
+      "distance": 4.412457246879562,
+      "eligible": true
+     },
+     {
+      "start": 66,
+      "correlation": -0.11771276215559445,
+      "distance": 5.17929592625622,
+      "eligible": true
+     },
+     {
+      "start": 67,
+      "correlation": -0.4013522022237737,
+      "distance": 5.799349347415672,
+      "eligible": true
+     },
+     {
+      "start": 68,
+      "correlation": -0.4597801790640343,
+      "distance": 5.919013794335745,
+      "eligible": true
+     },
+     {
+      "start": 69,
+      "correlation": -0.39773980329273306,
+      "distance": 5.7918697567388016,
+      "eligible": true
+     },
+     {
+      "start": 70,
+      "correlation": 0.2531126527651557,
+      "distance": 4.233827622097557,
+      "eligible": true
+     },
+     {
+      "start": 71,
+      "correlation": 0.017415984549845654,
+      "distance": 4.856131832107084,
+      "eligible": true
+     },
+     {
+      "start": 72,
+      "correlation": -0.18468559405786036,
+      "distance": 5.33220913481351,
+      "eligible": true
+     },
+     {
+      "start": 73,
+      "correlation": -0.3801261428168566,
+      "distance": 5.755260847920323,
+      "eligible": true
+     },
+     {
+      "start": 74,
+      "correlation": -0.47700239634482394,
+      "distance": 5.953827131541172,
+      "eligible": true
+     },
+     {
+      "start": 75,
+      "correlation": -0.45623676413447184,
+      "distance": 5.911825635049407,
+      "eligible": true
+     },
+     {
+      "start": 76,
+      "correlation": -0.17241705666047946,
+      "distance": 5.304527251306332,
+      "eligible": true
+     },
+     {
+      "start": 77,
+      "correlation": 0.07177933845482719,
+      "distance": 4.719883036377507,
+      "eligible": true
+     },
+     {
+      "start": 78,
+      "correlation": 0.19332037451001036,
+      "distance": 4.400035342103488,
+      "eligible": true
+     },
+     {
+      "start": 79,
+      "correlation": -0.12304014050070376,
+      "distance": 5.191624348122357,
+      "eligible": true
+     },
+     {
+      "start": 80,
+      "correlation": -0.12270275661858787,
+      "distance": 5.190844455273738,
+      "eligible": true
+     },
+     {
+      "start": 81,
+      "correlation": -0.39708600800571925,
+      "distance": 5.790515019593445,
+      "eligible": true
+     },
+     {
+      "start": 82,
+      "correlation": -0.5029598726899838,
+      "distance": 6.005916827975526,
+      "eligible": true
+     },
+     {
+      "start": 83,
+      "correlation": -0.32747435842826783,
+      "distance": 5.644411803038332,
+      "eligible": true
+     },
+     {
+      "start": 84,
+      "correlation": 0.0261796108800486,
+      "distance": 4.8344275089072175,
+      "eligible": true
+     }
+    ],
+    "normalization": "population-z-score-per-window"
+   }
+  },
+  {
+   "name": "inverted-query",
+   "source": "datasets/scenarios.json",
+   "args": [
+    [
+     99.874987,
+     100.159243,
+     100.421014,
+     100.350703,
+     100.560173,
+     100.558238,
+     100.419857,
+     100.360656,
+     100.360247,
+     100.618472,
+     100.572382,
+     100.701902,
+     100.724997,
+     100.846087,
+     100.67717,
+     100.63021,
+     100.769041,
+     100.894887,
+     100.887245,
+     100.594456,
+     100.766464,
+     100.850515,
+     101.098215,
+     101.023002,
+     101.287875,
+     101.336644,
+     101.472525,
+     101.347611,
+     101.501333,
+     101.519136,
+     101.499991,
+     101.420345,
+     101.552861,
+     101.341978,
+     101.134103,
+     101.004103,
+     101.011045,
+     101.101889,
+     101.181743,
+     101.16764,
+     101.027348,
+     101.073396,
+     101.140925,
+     101.285048,
+     101.554829,
+     101.475365,
+     101.519911,
+     101.797061,
+     101.881498,
+     101.701764,
+     101.484293,
+     101.428854,
+     101.620999,
+     101.546451,
+     101.472811,
+     101.351424,
+     101.489103,
+     101.452009,
+     112,
+     113.7,
+     116.25,
+     119.65,
+     122.2,
+     120.5,
+     117.44,
+     114.38,
+     112.34,
+     113.87,
+     116.76,
+     118.8,
+     102.36469,
+     102.611675,
+     102.709731,
+     102.683557,
+     102.512991,
+     102.222697,
+     101.873516,
+     101.695344,
+     101.464255,
+     101.582937,
+     101.355354,
+     101.472787,
+     101.539918,
+     101.455881,
+     101.296529,
+     101.254545,
+     101.296806,
+     101.555708,
+     101.4186,
+     101.393324,
+     101.61117,
+     101.720551,
+     101.621796,
+     101.43781,
+     101.365641,
+     101.455268
+    ],
+    [
+     0,
+     -1,
+     -2.5,
+     -4.5,
+     -6,
+     -5,
+     -3.2,
+     -1.4,
+     -0.2,
+     -1.1,
+     -2.8,
+     -4
+    ]
+   ],
+   "expected": {
+    "template_length": 12,
+    "best_start": 31,
+    "best_end": 42,
+    "correlation": 0.5917879822810005,
+    "distance": 3.1300300997364205,
+    "profile": [
+     {
+      "start": 0,
+      "correlation": -0.5900738849254371,
+      "distance": 6.177521609691906,
+      "eligible": true
+     },
+     {
+      "start": 1,
+      "correlation": -0.3358103596358022,
+      "distance": 5.6621063776000575,
+      "eligible": true
+     },
+     {
+      "start": 2,
+      "correlation": 0.07196549176585781,
+      "distance": 4.719409729788187,
+      "eligible": true
+     },
+     {
+      "start": 3,
+      "correlation": 0.3517356658042147,
+      "distance": 3.9444066753694202,
+      "eligible": true
+     },
+     {
+      "start": 4,
+      "correlation": 0.5573235224506546,
+      "distance": 3.25948392559072,
+      "eligible": true
+     },
+     {
+      "start": 5,
+      "correlation": 0.17518955008924939,
+      "distance": 4.449207884315815,
+      "eligible": true
+     },
+     {
+      "start": 6,
+      "correlation": -0.2731672140000867,
+      "distance": 5.527749373479415,
+      "eligible": true
+     },
+     {
+      "start": 7,
+      "correlation": -0.45820562276344035,
+      "distance": 5.915820733112403,
+      "eligible": true
+     },
+     {
+      "start": 8,
+      "correlation": -0.2979485835695604,
+      "distance": 5.581287128043983,
+      "eligible": true
+     },
+     {
+      "start": 9,
+      "correlation": -0.03841243667541416,
+      "distance": 4.992183738626808,
+      "eligible": true
+     },
+     {
+      "start": 10,
+      "correlation": -0.03232649601345412,
+      "distance": 4.977533114337151,
+      "eligible": true
+     },
+     {
+      "start": 11,
+      "correlation": -0.13930744655251318,
+      "distance": 5.229089664297248,
+      "eligible": true
+     },
+     {
+      "start": 12,
+      "correlation": -0.1851363398383048,
+      "distance": 5.333223430170474,
+      "eligible": true
+     },
+     {
+      "start": 13,
+      "correlation": -0.1420406248897518,
+      "distance": 5.235358153684812,
+      "eligible": true
+     },
+     {
+      "start": 14,
+      "correlation": -0.04690079886777756,
+      "distance": 5.012546176627868,
+      "eligible": true
+     },
+     {
+      "start": 15,
+      "correlation": 0.1257503861833264,
+      "distance": 4.580610301215348,
+      "eligible": true
+     },
+     {
+      "start": 16,
+      "correlation": 0.2894288958963464,
+      "distance": 4.129613359442707,
+      "eligible": true
+     },
+     {
+      "start": 17,
+      "correlation": 0.20997329029045908,
+      "distance": 4.354381819848712,
+      "eligible": true
+     },
+     {
+      "start": 18,
+      "correlation": 0.008775174166923055,
+      "distance": 4.87743742348314,
+      "eligible": true
+     },
+     {
+      "start": 19,
+      "correlation": -0.16817499172673392,
+      "distance": 5.294922076994298,
+      "eligible": true
+     },
+     {
+      "start": 20,
+      "correlation": -0.19608324387655704,
+      "distance": 5.357797854812867,
+      "eligible": true
+     },
+     {
+      "start": 21,
+      "correlation": -0.2825111732742627,
+      "distance": 5.5479967698785035,
+      "eligible": true
+     },
+     {
+      "start": 22,
+      "correlation": -0.2822739164217684,
+      "distance": 5.547483573127769,
+      "eligible": true
+     },
+     {
+      "start": 23,
+      "correlation": -0.19349151242387186,
+      "distance": 5.351989938160657,
+      "eligible": true
+     },
+     {
+      "start": 24,
+      "correlation": -0.02268402249506705,
+      "distance": 4.954232184696394,
+      "eligible": true
+     },
+     {
+      "start": 25,
+      "correlation": -0.15825852078705024,
+      "distance": 5.272400259738368,
+      "eligible": true
+     },
+     {
+      "start": 26,
+      "correlation": -0.32269455675496544,
+      "distance": 5.634240797314147,
+      "eligible": true
+     },
+     {
+      "start": 27,
+      "correlation": -0.4738222779541634,
+      "distance": 5.947414116311383,
+      "eligible": true
+     },
+     {
+      "start": 28,
+      "correlation": -0.29937581510281003,
+      "distance": 5.5843548922384425,
+      "eligible": true
+     },
+     {
+      "start": 29,
+      "correlation": 0.05271269117480485,
+      "distance": 4.768112353102082,
+      "eligible": true
+     },
+     {
+      "start": 30,
+      "correlation": 0.4087121043504562,
+      "distance": 3.7670823584823636,
+      "eligible": true
+     },
+     {
+      "start": 31,
+      "correlation": 0.5917879822810005,
+      "distance": 3.1300300997364205,
+      "eligible": true
+     },
+     {
+      "start": 32,
+      "correlation": 0.4769707020390827,
+      "distance": 3.5429794172506868,
+      "eligible": true
+     },
+     {
+      "start": 33,
+      "correlation": -0.037616797335630246,
+      "distance": 4.990270847965582,
+      "eligible": true
+     },
+     {
+      "start": 34,
+      "correlation": -0.18611842531608833,
+      "distance": 5.335432710435595,
+      "eligible": true
+     },
+     {
+      "start": 35,
+      "correlation": -0.0041526234206697805,
+      "distance": 4.909140755987352,
+      "eligible": true
+     },
+     {
+      "start": 36,
+      "correlation": 0.15651560265474926,
+      "distance": 4.49929167050615,
+      "eligible": true
+     },
+     {
+      "start": 37,
+      "correlation": 0.18162618023952723,
+      "distance": 4.431813587488912,
+      "eligible": true
+     },
+     {
+      "start": 38,
+      "correlation": 0.18383876898839813,
+      "distance": 4.425818516871026,
+      "eligible": true
+     },
+     {
+      "start": 39,
+      "correlation": 0.14387165644554953,
+      "distance": 4.532888730744094,
+      "eligible": true
+     },
+     {
+      "start": 40,
+      "correlation": -0.004563213766787341,
+      "distance": 4.910144308510993,
+      "eligible": true
+     },
+     {
+      "start": 41,
+      "correlation": -0.2266347560304952,
+      "distance": 5.425793411541936,
+      "eligible": true
+     },
+     {
+      "start": 42,
+      "correlation": -0.5021541430044699,
+      "distance": 6.004306740341242,
+      "eligible": true
+     },
+     {
+      "start": 43,
+      "correlation": -0.7074214210197879,
+      "distance": 6.401415007986508,
+      "eligible": true
+     },
+     {
+      "start": 44,
+      "correlation": -0.5114614050652838,
+      "distance": 6.022879188690971,
+      "eligible": true
+     },
+     {
+      "start": 45,
+      "correlation": -0.3079812937342987,
+      "distance": 5.602816349803299,
+      "eligible": true
+     },
+     {
+      "start": 46,
+      "correlation": 0.05916597317093384,
+      "distance": 4.751843499516538,
+      "eligible": true
+     },
+     {
+      "start": 47,
+      "correlation": -0.20459743843259673,
+      "distance": 5.376833503316084,
+      "eligible": true
+     },
+     {
+      "start": 48,
+      "correlation": -0.18469790547986656,
+      "distance": 5.332236841281227,
+      "eligible": true
+     },
+     {
+      "start": 49,
+      "correlation": -0.04592450563758832,
+      "distance": 5.010208392402667,
+      "eligible": true
+     },
+     {
+      "start": 50,
+      "correlation": 0.11585303439896806,
+      "distance": 4.60646580085262,
+      "eligible": true
+     },
+     {
+      "start": 51,
+      "correlation": 0.19801438280704112,
+      "distance": 4.387214926651191,
+      "eligible": true
+     },
+     {
+      "start": 52,
+      "correlation": 0.23953557752986365,
+      "distance": 4.272136016009237,
+      "eligible": true
+     },
+     {
+      "start": 53,
+      "correlation": 0.20734309204649223,
+      "distance": 4.361624214771853,
+      "eligible": true
+     },
+     {
+      "start": 54,
+      "correlation": 0.05598840089344954,
+      "distance": 4.759861172193703,
+      "eligible": true
+     },
+     {
+      "start": 55,
+      "correlation": -0.1605205914433747,
+      "distance": 5.277546228565033,
+      "eligible": true
+     },
+     {
+      "start": 56,
+      "correlation": -0.43235335051647367,
+      "distance": 5.863145948413306,
+      "eligible": true
+     },
+     {
+      "start": 57,
+      "correlation": -0.7245207855440228,
+      "distance": 6.433389375209349,
+      "eligible": true
+     },
+     {
+      "start": 58,
+      "correlation": -0.9999999999999999,
+      "distance": 6.928203230275509,
+      "eligible": true
+     },
+     {
+      "start": 59,
+      "correlation": -0.2230919914741695,
+      "distance": 5.417952361859604,
+      "eligible": true
+     },
+     {
+      "start": 60,
+      "correlation": 0.17497990198641108,
+      "distance": 4.4497732922392945,
+      "eligible": true
+     },
+     {
+      "start": 61,
+      "correlation": 0.25646617864132387,
+      "distance": 4.224311980974917,
+      "eligible": true
+     },
+     {
+      "start": 62,
+      "correlation": 0.08310257936182595,
+      "distance": 4.691006085619179,
+      "eligible": true
+     },
+     {
+      "start": 63,
+      "correlation": -0.15777879931400002,
+      "distance": 5.2713082990407605,
+      "eligible": true
+     },
+     {
+      "start": 64,
+      "correlation": -0.30235916080166464,
+      "distance": 5.59076201060642,
+      "eligible": true
+     },
+     {
+      "start": 65,
+      "correlation": -0.20738283737951416,
+      "distance": 5.3830463584394606,
+      "eligible": true
+     },
+     {
+      "start": 66,
+      "correlation": 0.12254105147532456,
+      "distance": 4.5890102162222535,
+      "eligible": true
+     },
+     {
+      "start": 67,
+      "correlation": 0.39076080099835625,
+      "distance": 3.823838487180054,
+      "eligible": true
+     },
+     {
+      "start": 68,
+      "correlation": 0.4671818061453123,
+      "distance": 3.5759805162378195,
+      "eligible": true
+     },
+     {
+      "start": 69,
+      "correlation": 0.3773361563391675,
+      "distance": 3.8657382539251124,
+      "eligible": true
+     },
+     {
+      "start": 70,
+      "correlation": -0.2561390608452031,
+      "distance": 5.490659109823235,
+      "eligible": true
+     },
+     {
+      "start": 71,
+      "correlation": -0.02825254425570801,
+      "distance": 4.967701788768825,
+      "eligible": true
+     },
+     {
+      "start": 72,
+      "correlation": 0.1821159078727905,
+      "distance": 4.430487355929709,
+      "eligible": true
+     },
+     {
+      "start": 73,
+      "correlation": 0.3683596505018873,
+      "distance": 3.8935033566127437,
+      "eligible": true
+     },
+     {
+      "start": 74,
+      "correlation": 0.4758888026592604,
+      "distance": 3.5466418956779027,
+      "eligible": true
+     },
+     {
+      "start": 75,
+      "correlation": 0.43994996877810405,
+      "distance": 3.6662243179223903,
+      "eligible": true
+     },
+     {
+      "start": 76,
+      "correlation": 0.18178229499678142,
+      "distance": 4.431390856162119,
+      "eligible": true
+     },
+     {
+      "start": 77,
+      "correlation": -0.10659156795140506,
+      "distance": 5.153464624001383,
+      "eligible": true
+     },
+     {
+      "start": 78,
+      "correlation": -0.1732813529956483,
+      "distance": 5.306482118305456,
+      "eligible": true
+     },
+     {
+      "start": 79,
+      "correlation": 0.11303888481776696,
+      "distance": 4.613790932018223,
+      "eligible": true
+     },
+     {
+      "start": 80,
+      "correlation": 0.14069046694660423,
+      "distance": 4.541302543685181,
+      "eligible": true
+     },
+     {
+      "start": 81,
+      "correlation": 0.39833718015227465,
+      "distance": 3.799987852131294,
+      "eligible": true
+     },
+     {
+      "start": 82,
+      "correlation": 0.5102464649491735,
+      "distance": 3.428423083754371,
+      "eligible": true
+     },
+     {
+      "start": 83,
+      "correlation": 0.3213324545312161,
+      "distance": 4.035842054794863,
+      "eligible": true
+     },
+     {
+      "start": 84,
+      "correlation": -0.01664684860785533,
+      "distance": 4.939587469271956,
+      "eligible": true
+     }
+    ],
+    "normalization": "population-z-score-per-window"
+   }
   }
+ ]
 }

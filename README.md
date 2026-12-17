@@ -159,39 +159,30 @@ When a vendor changes their API you edit one adapter; the algorithms never move.
 Requires Node ≥ 22.12 — the `require` condition resolves to the same ES module,
 and `require(esm)` is unflagged from 22.12 onward.
 
-## Verified against published worked examples
+## Verification coverage
 
 <!-- coverage:start -->
-The package ships **776 topics**. Tests compare results with reference values for **692**.
+The package ships **776 topics**. Tests compare results with reference values for **776**.
 The index below excludes 120 shared foundations topics.
 
-**562 of 656 topics** have their arithmetic replayed and asserted on every build
+**656 of 656 indexed topics** have results checked on every build
 (145 via `{ input, expected }`, 143 via a separate input and expected-output
 pair, 11 via row fixtures, 30 via bar/checkpoint fixtures,
-152 via native-port fixtures, 22 via scenario lists and
-59 via ordered Python reference calls).
+152 via native-port fixtures, 22 via scenario lists,
+59 via Python calls and 94 via named reference cases).
 
-Worth being precise about what that proves. The expected values come from the
-catalog, computed by a Python implementation written alongside the TypeScript
-rather than derived from it — so this is a cross-language parity check, not an
-independent third-party figure. It catches transcription and generation errors,
-which is the failure mode that has actually occurred here. It would not catch
-both implementations sharing a misreading of the source material.
-
-The remaining 94 load and expose a callable entry point, but ship no machine-readable
-expected values, so nothing asserts their numbers. That gap is stated per topic
-rather than averaged away.
+The reference values come from catalog fixtures, worked calculations and
+Python implementations. For validators and classifiers the suite checks
+decisions, counts and related calculations such as session lengths and
+latency percentiles. The suite can catch implementation or packaging errors.
+A shared error in the underlying assumptions can still escape these checks.
 <!-- coverage:end -->
 
-Every algorithm accompanies a published article that walks through a worked
-example by hand. Where that article ships machine-readable numbers, the test
-suite replays them and asserts the output matches exactly — so a green run means
-the package, the article and the standalone repo agree on the arithmetic.
-
-It is an honest split, not a marketing number. Each algorithm's
-[reference page](https://docs.thefintechbuilder.com) states
-which tier it is in, and every worked example shown there is a fixture the test
-suite asserts — so those numbers cannot drift.
+Each [reference page](https://docs.thefintechbuilder.com) gives the topic's
+verification tier. The displayed example may use a different input. To inspect
+the cases checked by the suite, find the topic ID in
+[the test manifest](test/_manifest.json) and open its file in
+[test/fixtures](test/fixtures).
 
 ## Import paths mirror article URLs
 

@@ -1,0 +1,134 @@
+{
+ "cases": [
+  {
+   "name": "balanced-small",
+   "source": "datasets/expected-output.json",
+   "args": [
+    1000,
+    0.81,
+    1.21,
+    1
+   ],
+   "expected": {
+    "model": "concentrated-liquidity-position",
+    "liquidity": 1000,
+    "priceLowerToken1PerToken0": 0.81,
+    "priceUpperToken1PerToken0": 1.21,
+    "currentPriceToken1PerToken0": 1,
+    "sqrtPriceLower": 0.9,
+    "sqrtPriceUpper": 1.1,
+    "sqrtPriceCurrent": 1,
+    "amount0": 90.909090909091,
+    "amount1": 100,
+    "valueInToken1AtCurrentPrice": 190.909090909091,
+    "state": "active",
+    "active": true,
+    "boundaryConvention": "price<=lower is below; lower<price<upper is active; price>=upper is above"
+   }
+  },
+  {
+   "name": "balanced-large",
+   "source": "datasets/expected-output.json",
+   "args": [
+    1000,
+    0.81,
+    1.21,
+    1.18
+   ],
+   "expected": {
+    "model": "concentrated-liquidity-position",
+    "liquidity": 1000,
+    "priceLowerToken1PerToken0": 0.81,
+    "priceUpperToken1PerToken0": 1.21,
+    "currentPriceToken1PerToken0": 1.18,
+    "sqrtPriceLower": 0.9,
+    "sqrtPriceUpper": 1.1,
+    "sqrtPriceCurrent": 1.08627804912,
+    "amount0": 11.483708807414,
+    "amount1": 186.278049120021,
+    "valueInToken1AtCurrentPrice": 199.82882551277,
+    "state": "active",
+    "active": true,
+    "boundaryConvention": "price<=lower is below; lower<price<upper is active; price>=upper is above"
+   }
+  },
+  {
+   "name": "imbalanced",
+   "source": "datasets/expected-output.json",
+   "args": [
+    1000,
+    0.81,
+    1.21,
+    0.72
+   ],
+   "expected": {
+    "model": "concentrated-liquidity-position",
+    "liquidity": 1000,
+    "priceLowerToken1PerToken0": 0.81,
+    "priceUpperToken1PerToken0": 1.21,
+    "currentPriceToken1PerToken0": 0.72,
+    "sqrtPriceLower": 0.9,
+    "sqrtPriceUpper": 1.1,
+    "sqrtPriceCurrent": 0.848528137424,
+    "amount0": 202.020202020202,
+    "amount1": 0,
+    "valueInToken1AtCurrentPrice": 145.454545454546,
+    "state": "below-range",
+    "active": false,
+    "boundaryConvention": "price<=lower is below; lower<price<upper is active; price>=upper is above"
+   }
+  },
+  {
+   "name": "weighted-80-20",
+   "source": "datasets/expected-output.json",
+   "args": [
+    1000,
+    0.81,
+    1.21,
+    1.34
+   ],
+   "expected": {
+    "model": "concentrated-liquidity-position",
+    "liquidity": 1000,
+    "priceLowerToken1PerToken0": 0.81,
+    "priceUpperToken1PerToken0": 1.21,
+    "currentPriceToken1PerToken0": 1.34,
+    "sqrtPriceLower": 0.9,
+    "sqrtPriceUpper": 1.1,
+    "sqrtPriceCurrent": 1.157583690279,
+    "amount0": 0,
+    "amount1": 200,
+    "valueInToken1AtCurrentPrice": 200,
+    "state": "above-range",
+    "active": false,
+    "boundaryConvention": "price<=lower is below; lower<price<upper is active; price>=upper is above"
+   }
+  },
+  {
+   "name": "shallow-near-edge",
+   "source": "datasets/expected-output.json",
+   "args": [
+    350,
+    0.9025,
+    1.1025,
+    1.1025
+   ],
+   "expected": {
+    "model": "concentrated-liquidity-position",
+    "liquidity": 350,
+    "priceLowerToken1PerToken0": 0.9025,
+    "priceUpperToken1PerToken0": 1.1025,
+    "currentPriceToken1PerToken0": 1.1025,
+    "sqrtPriceLower": 0.95,
+    "sqrtPriceUpper": 1.05,
+    "sqrtPriceCurrent": 1.05,
+    "amount0": 0,
+    "amount1": 35,
+    "valueInToken1AtCurrentPrice": 35,
+    "state": "above-range",
+    "active": false,
+    "boundaryConvention": "price<=lower is below; lower<price<upper is active; price>=upper is above"
+   }
+  }
+ ]
+}

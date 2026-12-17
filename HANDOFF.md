@@ -32,11 +32,10 @@ gone on the next run. Fix the catalog and re-sync.
 ### Current state
 
 - **776 topics** across 22 domains and 101 families
-- **682 verified** — arithmetic replayed and asserted on every build; 94 at
-  `contract`, where the signature is checked but nothing asserts the numbers
+- **776 verified** against reference cases, with no contract-only entries
 - **776 / 776** carry a validated `api:` contract
 - **776 / 776** carry an executed worked example
-- **1,470 tests pass**, `tsc` builds clean, zero runtime dependencies
+- **1,710 tests pass**, `tsc` builds clean, zero runtime dependencies
 - See [CHANGELOG.md](CHANGELOG.md) for the release history.
 
 ---
@@ -93,12 +92,10 @@ the catalog.
 
 Four layers, deliberately different in strength.
 
-1. **Conformance** replays each topic's fixture and asserts the output. This is
-   what `verified` means — and it is worth being precise: the expected values are
-   computed in the catalog by a Python implementation written alongside the
-   TypeScript, so this is **cross-language parity, not an independent
-   third-party figure**. It catches transcription and generation errors. It would
-   not catch both implementations sharing a misreading of the source.
+1. **Conformance** replays each topic's fixture against expected results from
+   catalog datasets, hand calculations and Python implementations. It catches
+   transcription and generation errors. Shared modeling assumptions can still
+   be wrong. A topic's displayed example may differ from the tested case.
 2. **Module contract** — every topic loads, `run()` really aliases the declared
    entry, the registry agrees with each module's own `meta`, and every entry
    corresponds to its topic's slug. This is the safety net on the generator.
@@ -109,8 +106,16 @@ Four layers, deliberately different in strength.
    arguments and prefixes of every array argument. Values must be deeply equal and
    thrown errors must match in class and message.
 
-94 topics ship no expected values at all. That gap is stated per topic rather
-than averaged away.
+The reference cases in `scripts/reference-cases.mjs` and
+`scripts/market-data-cases.mjs` bind catalog inputs to public functions.
+Each new case must compare a numeric value, an exact decimal or fraction,
+or a count associated with a classification. The registry tests require a
+supported fixture for every topic. A missing case fails the build.
+
+To replay all conformance cases on an installed tarball, copy
+`test/conformance.test.ts`, `test/_manifest.json` and `test/fixtures/` to the
+consumer's `test/` directory. Set `FINTECH_TEST_INSTALLED=1` and run
+`node --experimental-strip-types --test test/conformance.test.ts` there.
 
 ---
 
@@ -133,7 +138,7 @@ To validate an unreleased change, install the tarball rather than using
 
 ```bash
 npm pack
-npm install /path/to/fintech-algorithms-0.13.3.tgz
+npm install /path/to/fintech-algorithms-0.13.4.tgz
 ```
 
 npm caches tarballs by path, so bump the version or use `--force` if a change

@@ -2206,212 +2206,244 @@
       "path": "market-data-engineering/cleaning-and-validation/ohlc-consistency-validator",
       "entry": "validateBars",
       "archetype": "row-classify",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F02-A01.json",
+      "convention": "H",
       "entryParams": [
         "bars",
         "config"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F02-A02",
       "path": "market-data-engineering/cleaning-and-validation/hampel-bad-tick-filter",
       "entry": "hampelFilter",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F02-A02.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "options"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F02-A03",
       "path": "market-data-engineering/cleaning-and-validation/median-absolute-deviation-outlier-filter",
       "entry": "madOutliers",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F02-A03.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "threshold",
         "scale",
         "minimumSamples"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F02-A04",
       "path": "market-data-engineering/cleaning-and-validation/stale-quote-detector",
       "entry": "detectStaleQuotes",
       "archetype": "row-classify",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F02-A04.json",
+      "convention": "H",
       "entryParams": [
         "events",
         "config"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F02-A05",
       "path": "market-data-engineering/cleaning-and-validation/duplicate-trade-resolver",
       "entry": "resolveTrades",
       "archetype": "row-classify",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F02-A05.json",
+      "convention": "H",
       "entryParams": [
         "input"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F02-A06",
       "path": "market-data-engineering/cleaning-and-validation/crossed-locked-market-detector",
       "entry": "classifyMarkets",
       "archetype": "row-classify",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F02-A06.json",
+      "convention": "H",
       "entryParams": [
         "quotes",
         "options"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F03-A01",
       "path": "market-data-engineering/time-synchronization/previous-tick-interpolation",
       "entry": "previousTick",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F03-A01.json",
+      "convention": "H",
       "entryParams": [
         "observations",
         "requests",
         "maxStalenessMs"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F03-A02",
       "path": "market-data-engineering/time-synchronization/linear-quote-interpolation",
       "entry": "linearQuoteInterpolation",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F03-A02.json",
+      "convention": "H",
       "entryParams": [
         "quotes",
         "targets",
         "maxGapMs"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F03-A03",
       "path": "market-data-engineering/time-synchronization/refresh-time-sampling",
       "entry": "refreshTimeSample",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F03-A03.json",
+      "convention": "H",
       "entryParams": [
         "observations",
         "requiredInstruments",
         "maxStalenessMs"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F03-A04",
       "path": "market-data-engineering/time-synchronization/exchange-calendar-alignment",
       "entry": "validateCalendar",
       "archetype": "row-classify",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F03-A04.json",
+      "convention": "H",
       "entryParams": [
         "bundle"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F03-A05",
       "path": "market-data-engineering/time-synchronization/asynchronous-return-alignment",
       "entry": "classifyIntervalPair",
       "archetype": "row-classify",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F03-A05.json",
+      "convention": "H",
       "entryParams": [
         "left",
         "right",
         "evaluatedAt"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F04-A01",
       "path": "market-data-engineering/data-quality/missing-bar-gap-classifier",
       "entry": "diagnoseGap",
       "archetype": "row-classify",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F04-A01.json",
+      "convention": "H",
       "entryParams": [
         "row"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F04-A02",
       "path": "market-data-engineering/data-quality/feed-latency-monitor",
       "entry": "validateClockProfile",
       "archetype": "row-classify",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F04-A02.json",
+      "convention": "H",
       "entryParams": [
         "profile"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F04-A03",
       "path": "market-data-engineering/data-quality/price-source-consensus-check",
       "entry": "consensus",
       "archetype": "snapshot-evaluate",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F04-A03.json",
+      "convention": "H",
       "entryParams": [
         "snapshot",
         "policy"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F04-A04",
       "path": "market-data-engineering/data-quality/schema-drift-detector",
       "entry": "detectSchemaDrift",
       "archetype": "row-classify",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F04-A04.json",
+      "convention": "H",
       "entryParams": [
         "baseline",
         "candidate",
         "policy"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F04-A05",
       "path": "market-data-engineering/data-quality/point-in-time-availability-guard",
       "entry": "asOfSnapshot",
       "archetype": "snapshot-evaluate",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D01-F04-A05.json",
+      "convention": "H",
       "entryParams": [
         "records",
         "knowledgeTime",
         "validTime"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D01-F04-A06",
@@ -8187,78 +8219,90 @@
       "path": "geometric-chart-patterns/reversal-structures/double-top",
       "entry": "doubleTop",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D08-F02-A01.json",
+      "convention": "H",
       "entryParams": [
         "close",
         "params"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D08-F02-A02",
       "path": "geometric-chart-patterns/reversal-structures/double-bottom",
       "entry": "doubleBottom",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D08-F02-A02.json",
+      "convention": "H",
       "entryParams": [
         "close",
         "params"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D08-F02-A03",
       "path": "geometric-chart-patterns/reversal-structures/triple-top",
       "entry": "tripleTop",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D08-F02-A03.json",
+      "convention": "H",
       "entryParams": [
         "close",
         "params"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D08-F02-A04",
       "path": "geometric-chart-patterns/reversal-structures/triple-bottom",
       "entry": "tripleBottom",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D08-F02-A04.json",
+      "convention": "H",
       "entryParams": [
         "close",
         "params"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D08-F02-A05",
       "path": "geometric-chart-patterns/reversal-structures/head-and-shoulders",
       "entry": "headAndShoulders",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D08-F02-A05.json",
+      "convention": "H",
       "entryParams": [
         "close",
         "params"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D08-F02-A06",
       "path": "geometric-chart-patterns/reversal-structures/inverse-head-and-shoulders",
       "entry": "inverseHeadAndShoulders",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D08-F02-A06.json",
+      "convention": "H",
       "entryParams": [
         "close",
         "params"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D08-F03-A01",
@@ -8266,16 +8310,13 @@
       "entry": "detectAscendingTriangle",
       "archetype": "row-classify",
       "fixture": "D08-F03-A01.json",
-      "convention": "none",
+      "convention": "H",
       "entryParams": [
         "close",
         "parameters"
       ],
       "fixtureKeys": [
-        "topic_id",
-        "source",
-        "close",
-        "expected"
+        "cases"
       ]
     },
     {
@@ -8284,16 +8325,13 @@
       "entry": "detectDescendingTriangle",
       "archetype": "row-classify",
       "fixture": "D08-F03-A02.json",
-      "convention": "none",
+      "convention": "H",
       "entryParams": [
         "close",
         "parameters"
       ],
       "fixtureKeys": [
-        "topic_id",
-        "source",
-        "close",
-        "expected"
+        "cases"
       ]
     },
     {
@@ -8302,16 +8340,13 @@
       "entry": "detectSymmetricalTriangle",
       "archetype": "row-classify",
       "fixture": "D08-F03-A03.json",
-      "convention": "none",
+      "convention": "H",
       "entryParams": [
         "close",
         "parameters"
       ],
       "fixtureKeys": [
-        "topic_id",
-        "source",
-        "close",
-        "expected"
+        "cases"
       ]
     },
     {
@@ -8320,16 +8355,13 @@
       "entry": "detectFlag",
       "archetype": "row-classify",
       "fixture": "D08-F03-A04.json",
-      "convention": "none",
+      "convention": "H",
       "entryParams": [
         "close",
         "parameters"
       ],
       "fixtureKeys": [
-        "topic_id",
-        "source",
-        "close",
-        "expected"
+        "cases"
       ]
     },
     {
@@ -8338,16 +8370,13 @@
       "entry": "detectPennant",
       "archetype": "row-classify",
       "fixture": "D08-F03-A05.json",
-      "convention": "none",
+      "convention": "H",
       "entryParams": [
         "close",
         "parameters"
       ],
       "fixtureKeys": [
-        "topic_id",
-        "source",
-        "close",
-        "expected"
+        "cases"
       ]
     },
     {
@@ -8356,16 +8385,13 @@
       "entry": "detectRisingFallingWedge",
       "archetype": "row-classify",
       "fixture": "D08-F03-A06.json",
-      "convention": "none",
+      "convention": "H",
       "entryParams": [
         "close",
         "parameters"
       ],
       "fixtureKeys": [
-        "topic_id",
-        "source",
-        "close",
-        "expected"
+        "cases"
       ]
     },
     {
@@ -8374,17 +8400,13 @@
       "entry": "match",
       "archetype": "record-transform",
       "fixture": "D08-F04-A01.json",
-      "convention": "none",
+      "convention": "H",
       "entryParams": [
         "series",
         "template"
       ],
       "fixtureKeys": [
-        "topic_id",
-        "kind",
-        "series",
-        "template",
-        "expected"
+        "cases"
       ]
     },
     {
@@ -8393,7 +8415,7 @@
       "entry": "match",
       "archetype": "record-transform",
       "fixture": "D08-F04-A02.json",
-      "convention": "none",
+      "convention": "H",
       "entryParams": [
         "query",
         "candidate",
@@ -8401,12 +8423,7 @@
         "normalize"
       ],
       "fixtureKeys": [
-        "topic_id",
-        "kind",
-        "query",
-        "candidate",
-        "radius",
-        "expected"
+        "cases"
       ]
     },
     {
@@ -8415,18 +8432,14 @@
       "entry": "discover",
       "archetype": "record-transform",
       "fixture": "D08-F04-A03.json",
-      "convention": "none",
+      "convention": "H",
       "entryParams": [
         "series",
         "window",
         "exclusionZone"
       ],
       "fixtureKeys": [
-        "topic_id",
-        "kind",
-        "series",
-        "window",
-        "expected"
+        "cases"
       ]
     },
     {
@@ -8435,7 +8448,7 @@
       "entry": "classify",
       "archetype": "row-classify",
       "fixture": "D08-F04-A04.json",
-      "convention": "none",
+      "convention": "H",
       "entryParams": [
         "series",
         "shapelet",
@@ -8443,14 +8456,7 @@
         "belowLabel"
       ],
       "fixtureKeys": [
-        "topic_id",
-        "kind",
-        "shapelet",
-        "training_series",
-        "labels",
-        "model",
-        "target",
-        "expected"
+        "cases"
       ]
     },
     {
@@ -9147,84 +9153,96 @@
       "path": "statistical-time-series/diagnostics/acf",
       "entry": "acf",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F01-A01.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "maxLag"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F01-A02",
       "path": "statistical-time-series/diagnostics/pacf",
       "entry": "pacf",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F01-A02.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "maxLag"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F01-A03",
       "path": "statistical-time-series/diagnostics/augmented-dickey-fuller",
       "entry": "adf",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F01-A03.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "lags",
         "criticalValue"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F01-A04",
       "path": "statistical-time-series/diagnostics/kpss",
       "entry": "kpss",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F01-A04.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "lags",
         "criticalValue"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F01-A05",
       "path": "statistical-time-series/diagnostics/ljung-box",
       "entry": "ljungBox",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F01-A05.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "lags",
         "modelDf",
         "alpha"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F01-A06",
       "path": "statistical-time-series/diagnostics/zivot-andrews-break-test",
       "entry": "zivotAndrews",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F01-A06.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "lags",
         "trim",
         "criticalValue"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F02-A01",
@@ -9409,71 +9427,81 @@
       "path": "statistical-time-series/multivariate-systems/var",
       "entry": "fitVAR",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F03-A01.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "lags",
         "includeIntercept"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F03-A02",
       "path": "statistical-time-series/multivariate-systems/structural-var",
       "entry": "fitRecursiveSVAR",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F03-A02.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "lags"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F03-A03",
       "path": "statistical-time-series/multivariate-systems/vecm",
       "entry": "fitVECMFixedBeta",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F03-A03.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "beta",
         "differenceLags",
         "includeIntercept"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F03-A04",
       "path": "statistical-time-series/multivariate-systems/impulse-response-analysis",
       "entry": "impulseResponses",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F03-A04.json",
+      "convention": "H",
       "entryParams": [
         "coefficients",
         "horizon",
         "impactMatrix"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F03-A05",
       "path": "statistical-time-series/multivariate-systems/forecast-error-variance-decomposition",
       "entry": "forecastErrorVarianceDecomposition",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F03-A05.json",
+      "convention": "H",
       "entryParams": [
         "coefficients",
         "sigmaU",
         "horizon",
         "impactMatrix"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F04-A01",
@@ -9612,8 +9640,8 @@
       "path": "statistical-time-series/decomposition-and-cycles/stl-decomposition",
       "entry": "stlDecompose",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F05-A01.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "period",
@@ -9621,78 +9649,90 @@
         "trendWindow",
         "robustIterations"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F05-A02",
       "path": "statistical-time-series/decomposition-and-cycles/hodrick-prescott-filter",
       "entry": "hpFilter",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F05-A02.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "smoothing"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F05-A03",
       "path": "statistical-time-series/decomposition-and-cycles/baxter-king-filter",
       "entry": "bkFilter",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F05-A03.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "low",
         "high",
         "K"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F05-A04",
       "path": "statistical-time-series/decomposition-and-cycles/christiano-fitzgerald-filter",
       "entry": "cfFilter",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F05-A04.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "low",
         "high",
         "drift"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F05-A05",
       "path": "statistical-time-series/decomposition-and-cycles/fast-fourier-transform-periodogram",
       "entry": "fftPeriodogram",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F05-A05.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "sampleFrequency",
         "detrend",
         "window"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F05-A06",
       "path": "statistical-time-series/decomposition-and-cycles/wavelet-decomposition",
       "entry": "haarWavelet",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D09-F05-A06.json",
+      "convention": "H",
       "entryParams": [
         "values",
         "levels"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D09-F06-A01",
@@ -10181,52 +10221,60 @@
       "path": "market-microstructure/trade-classification/tick-test",
       "entry": "tickTest",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D11-F01-A01.json",
+      "convention": "H",
       "entryParams": [
         "data",
         "config"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D11-F01-A02",
       "path": "market-microstructure/trade-classification/quote-test",
       "entry": "quoteTest",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D11-F01-A02.json",
+      "convention": "H",
       "entryParams": [
         "data",
         "config"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D11-F01-A03",
       "path": "market-microstructure/trade-classification/lee-ready-trade-signing",
       "entry": "leeReady",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D11-F01-A03.json",
+      "convention": "H",
       "entryParams": [
         "data",
         "config"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D11-F01-A04",
       "path": "market-microstructure/trade-classification/bulk-volume-classification",
       "entry": "bulkVolumeClassification",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D11-F01-A04.json",
+      "convention": "H",
       "entryParams": [
         "data",
         "config"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D11-F02-A01",
@@ -10349,85 +10397,97 @@
       "path": "market-microstructure/order-flow-and-impact/order-flow-imbalance",
       "entry": "orderFlowImbalance",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D11-F03-A01.json",
+      "convention": "H",
       "entryParams": [
         "inputRows",
         "resetOnSession",
         "normalizeByDepth"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D11-F03-A02",
       "path": "market-microstructure/order-flow-and-impact/queue-imbalance",
       "entry": "queueImbalance",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D11-F03-A02.json",
+      "convention": "H",
       "entryParams": [
         "inputRows",
         "levels",
         "decay"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D11-F03-A03",
       "path": "market-microstructure/order-flow-and-impact/kyle-lambda",
       "entry": "kyleLambda",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D11-F03-A03.json",
+      "convention": "H",
       "entryParams": [
         "inputRows",
         "volumeTransform",
         "intercept"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D11-F03-A04",
       "path": "market-microstructure/order-flow-and-impact/hasbrouck-price-impact",
       "entry": "hasbrouckPriceImpact",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D11-F03-A04.json",
+      "convention": "H",
       "entryParams": [
         "inputRows",
         "horizon"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D11-F03-A05",
       "path": "market-microstructure/order-flow-and-impact/pin",
       "entry": "pin",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D11-F03-A05.json",
+      "convention": "H",
       "entryParams": [
         "inputRows",
         "starts",
         "balancedNoise",
         "iterations"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D11-F03-A06",
       "path": "market-microstructure/order-flow-and-impact/vpin",
       "entry": "vpin",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D11-F03-A06.json",
+      "convention": "H",
       "entryParams": [
         "inputRows",
         "bucketVolume",
         "windowBuckets",
         "includePartial"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D11-F04-A01",
@@ -11312,8 +11372,8 @@
       "path": "portfolio-construction/mean-risk-optimization/markowitz-mean-variance",
       "entry": "markowitzMeanVariance",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F01-A01.json",
+      "convention": "H",
       "entryParams": [
         "assetIdsInput",
         "muInput",
@@ -11321,29 +11381,33 @@
         "targetReturnInput",
         "options"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F01-A02",
       "path": "portfolio-construction/mean-risk-optimization/global-minimum-variance",
       "entry": "globalMinimumVariance",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F01-A02.json",
+      "convention": "H",
       "entryParams": [
         "assetIdsInput",
         "covarianceInput",
         "options"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F01-A03",
       "path": "portfolio-construction/mean-risk-optimization/maximum-sharpe-ratio",
       "entry": "maximumSharpe",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F01-A03.json",
+      "convention": "H",
       "entryParams": [
         "assetIdsInput",
         "muInput",
@@ -11351,15 +11415,17 @@
         "riskFreeReturnInput",
         "options"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F01-A04",
       "path": "portfolio-construction/mean-risk-optimization/mean-cvar-optimization",
       "entry": "meanCvar",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F01-A04.json",
+      "convention": "H",
       "entryParams": [
         "assetIdsInput",
         "returnsInput",
@@ -11368,15 +11434,17 @@
         "gammaInput",
         "options"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F01-A05",
       "path": "portfolio-construction/mean-risk-optimization/mean-absolute-deviation-optimization",
       "entry": "meanMad",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F01-A05.json",
+      "convention": "H",
       "entryParams": [
         "assetIdsInput",
         "returnsInput",
@@ -11384,108 +11452,124 @@
         "targetReturnInput",
         "options"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F02-A01",
       "path": "portfolio-construction/risk-allocation/inverse-volatility-weighting",
       "entry": "inverseVolatilityWeights",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F02-A01.json",
+      "convention": "H",
       "entryParams": [
         "assetIds",
         "standaloneVolatilities"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F02-A02",
       "path": "portfolio-construction/risk-allocation/equal-risk-contribution",
       "entry": "equalRiskContributionWeights",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F02-A02.json",
+      "convention": "H",
       "entryParams": [
         "assetIds",
         "covariance"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F02-A03",
       "path": "portfolio-construction/risk-allocation/risk-budgeting",
       "entry": "riskBudgetingWeights",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F02-A03.json",
+      "convention": "H",
       "entryParams": [
         "assetIds",
         "covariance",
         "riskBudgets"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F02-A04",
       "path": "portfolio-construction/risk-allocation/hierarchical-risk-parity",
       "entry": "hierarchicalRiskParityWeights",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F02-A04.json",
+      "convention": "H",
       "entryParams": [
         "assetIds",
         "covariance"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F02-A05",
       "path": "portfolio-construction/risk-allocation/hierarchical-equal-risk-contribution",
       "entry": "hierarchicalEqualRiskContributionWeights",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F02-A05.json",
+      "convention": "H",
       "entryParams": [
         "assetIds",
         "covariance",
         "clusterCount"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F03-A01",
       "path": "portfolio-construction/bayesian-and-robust-allocation/black-litterman",
       "entry": "blackLittermanAllocate",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F03-A01.json",
+      "convention": "H",
       "entryParams": [
         "input"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F03-A02",
       "path": "portfolio-construction/bayesian-and-robust-allocation/resampled-efficient-frontier",
       "entry": "resampledEfficientFrontier",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F03-A02.json",
+      "convention": "H",
       "entryParams": [
         "returns",
         "resampleIndices",
         "ranks"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F03-A03",
       "path": "portfolio-construction/bayesian-and-robust-allocation/robust-mean-variance",
       "entry": "robustMeanVariance",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F03-A03.json",
+      "convention": "H",
       "entryParams": [
         "mean",
         "covariance",
@@ -11495,15 +11579,17 @@
         "maxIterations",
         "tolerance"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F03-A04",
       "path": "portfolio-construction/bayesian-and-robust-allocation/distributionally-robust-portfolio",
       "entry": "distributionallyRobustPortfolio",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F03-A04.json",
+      "convention": "H",
       "entryParams": [
         "mean",
         "covariance",
@@ -11512,30 +11598,34 @@
         "tolerance",
         "maxIterations"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F03-A05",
       "path": "portfolio-construction/bayesian-and-robust-allocation/kelly-allocation",
       "entry": "kellyAllocation",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F03-A05.json",
+      "convention": "H",
       "entryParams": [
         "returns",
         "probabilities",
         "maxIterations",
         "tolerance"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F04-A01",
       "path": "portfolio-construction/practical-constraints/turnover-constrained-optimization",
       "entry": "solveTurnoverConstrainedMarkowitz",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F04-A01.json",
+      "convention": "H",
       "entryParams": [
         "mu",
         "covariance",
@@ -11544,15 +11634,17 @@
         "tau",
         "options"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F04-A02",
       "path": "portfolio-construction/practical-constraints/transaction-cost-aware-optimization",
       "entry": "optimizeTransactionCostAware",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F04-A02.json",
+      "convention": "H",
       "entryParams": [
         "mu",
         "covariance",
@@ -11562,15 +11654,17 @@
         "sellCost",
         "options"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F04-A03",
       "path": "portfolio-construction/practical-constraints/cardinality-constrained-portfolio",
       "entry": "optimizeCardinalityConstrained",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F04-A03.json",
+      "convention": "H",
       "entryParams": [
         "mu",
         "covariance",
@@ -11579,15 +11673,17 @@
         "K",
         "options"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F04-A04",
       "path": "portfolio-construction/practical-constraints/long-short-gross-net-constraints",
       "entry": "optimizeGrossNetConstrained",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F04-A04.json",
+      "convention": "H",
       "entryParams": [
         "mu",
         "covariance",
@@ -11597,15 +11693,17 @@
         "grossMax",
         "options"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D14-F04-A05",
       "path": "portfolio-construction/practical-constraints/tax-aware-portfolio-optimization",
       "entry": "optimizeTaxAwareTrade",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D14-F04-A05.json",
+      "convention": "H",
       "entryParams": [
         "holdingsInit",
         "benchmark",
@@ -11616,7 +11714,9 @@
         "tradeDate",
         "options"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D17-F01-A01",
@@ -13234,38 +13334,42 @@
       "path": "digital-assets-and-on-chain-finance/amm-pricing/constant-product-amm",
       "entry": "constantProductQuote",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D25-F01-A01.json",
+      "convention": "H",
       "entryParams": [
         "reserve0",
         "reserve1",
         "amount0In",
         "feeRate"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D25-F01-A02",
       "path": "digital-assets-and-on-chain-finance/amm-pricing/constant-sum-amm",
       "entry": "constantSumQuote",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D25-F01-A02.json",
+      "convention": "H",
       "entryParams": [
         "reserve0",
         "reserve1",
         "amount0In",
         "feeRate"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D25-F01-A03",
       "path": "digital-assets-and-on-chain-finance/amm-pricing/stableswap-invariant",
       "entry": "stableSwapQuote",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D25-F01-A03.json",
+      "convention": "H",
       "entryParams": [
         "balances",
         "amountIn",
@@ -13274,15 +13378,17 @@
         "inputIndex",
         "outputIndex"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D25-F01-A04",
       "path": "digital-assets-and-on-chain-finance/amm-pricing/weighted-product-amm",
       "entry": "weightedProductQuote",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D25-F01-A04.json",
+      "convention": "H",
       "entryParams": [
         "balanceIn",
         "balanceOut",
@@ -13291,87 +13397,101 @@
         "amountIn",
         "feeRate"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D25-F01-A05",
       "path": "digital-assets-and-on-chain-finance/amm-pricing/concentrated-liquidity-position",
       "entry": "concentratedLiquidityPosition",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D25-F01-A05.json",
+      "convention": "H",
       "entryParams": [
         "liquidity",
         "priceLower",
         "priceUpper",
         "currentPrice"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D25-F02-A01",
       "path": "digital-assets-and-on-chain-finance/liquidity-and-liquidation/impermanent-loss-calculation",
       "entry": "impermanentLoss",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D25-F02-A01.json",
+      "convention": "H",
       "entryParams": [
         "data",
         "config"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D25-F02-A02",
       "path": "digital-assets-and-on-chain-finance/liquidity-and-liquidation/liquidity-provider-fee-apr",
       "entry": "feeApr",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D25-F02-A02.json",
+      "convention": "H",
       "entryParams": [
         "data",
         "config"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D25-F02-A03",
       "path": "digital-assets-and-on-chain-finance/liquidity-and-liquidation/collateral-health-factor",
       "entry": "healthFactor",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D25-F02-A03.json",
+      "convention": "H",
       "entryParams": [
         "data",
         "config"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D25-F02-A04",
       "path": "digital-assets-and-on-chain-finance/liquidity-and-liquidation/liquidation-price-calculation",
       "entry": "liquidationPrice",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D25-F02-A04.json",
+      "convention": "H",
       "entryParams": [
         "data",
         "config"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D25-F02-A05",
       "path": "digital-assets-and-on-chain-finance/liquidity-and-liquidation/liquidation-waterfall",
       "entry": "liquidationWaterfall",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D25-F02-A05.json",
+      "convention": "H",
       "entryParams": [
         "data",
         "config"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D28-F03-A05",
@@ -14121,12 +14241,14 @@
       "path": "earnings-and-per-share-analytics/earnings-and-share-foundations/stock-split-consolidation-eps-restatement",
       "entry": "restateEpsForCapitalEvents",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D46-F01-A05.json",
+      "convention": "H",
       "entryParams": [
         "input"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D46-F01-A06",
@@ -14173,12 +14295,14 @@
       "path": "earnings-and-per-share-analytics/earnings-and-share-foundations/basic-eps",
       "entry": "calculateBasicEps",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D46-F01-A08.json",
+      "convention": "H",
       "entryParams": [
         "input"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D46-F02-A01",
@@ -14205,36 +14329,42 @@
       "path": "earnings-and-per-share-analytics/basic-and-diluted-eps/if-converted-convertible-preference-dilution",
       "entry": "calculateConvertiblePreferenceDilution",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D46-F02-A02.json",
+      "convention": "H",
       "entryParams": [
         "input"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D46-F02-A03",
       "path": "earnings-and-per-share-analytics/basic-and-diluted-eps/treasury-share-method-for-options-warrants",
       "entry": "calculateTreasuryShareMethod",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D46-F02-A03.json",
+      "convention": "H",
       "entryParams": [
         "input"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     },
     {
       "id": "D46-F02-A04",
       "path": "earnings-and-per-share-analytics/basic-and-diluted-eps/contingently-issuable-share-inclusion",
       "entry": "calculateContingentShareInclusion",
       "archetype": "record-transform",
-      "fixture": null,
-      "convention": "none",
+      "fixture": "D46-F02-A04.json",
+      "convention": "H",
       "entryParams": [
         "input"
       ],
-      "fixtureKeys": []
+      "fixtureKeys": [
+        "cases"
+      ]
     }
   ]
 }

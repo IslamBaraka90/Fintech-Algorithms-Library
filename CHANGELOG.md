@@ -6,6 +6,32 @@ The package is pre-1.0. Breaking changes go in the minor version, additive and
 corrective changes in the patch — so `0.11.0 → 0.12.0` can break you and
 `0.12.0 → 0.12.1` cannot.
 
+## 0.13.4 — 2026-12-17
+
+All **776 algorithms** have reference checks. The 94 topics that previously
+had only contract checks now run 238 named cases. This release preserves every
+public import path, signature and implementation from 0.13.3.
+
+| Domain | Newly covered algorithms | Cases |
+|---|---:|---:|
+| Portfolio construction | 20 | 76 |
+| Market data engineering | 16 | 34 |
+| Geometric chart patterns | 16 | 31 |
+| Statistical time series | 17 | 17 |
+| Market microstructure | 10 | 10 |
+| Digital assets and on-chain finance | 10 | 30 |
+| Earnings and per-share analytics | 5 | 40 |
+
+The checks cover portfolio weights, objectives, risks and costs, including
+non-unique solutions and small nonzero risks. EPS comparisons preserve exact
+fractions and decimal strings. Market-data checks include decisions and
+counts for categorical functions, session grids and latency percentiles.
+
+The row-fixture tests now pass snake_case parameters to camelCase arguments.
+This restores the previously excluded breadth separation check with the
+specified scale of 1,000. The suite also fails if a topic loses its reference
+case or if the coverage totals disagree with the registry.
+
 ## 0.13.3 — 2026-12-17
 
 The library now exports **776 algorithms across 22 domains and 101 families**.

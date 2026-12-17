@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "package": {
     "name": "fintech-algorithms",
-    "version": "0.13.3",
+    "version": "0.13.4",
     "homepage": "https://docs.thefintechbuilder.com",
     "license": "MIT",
     "type": "module",
@@ -43,7 +43,7 @@
     "topics": 776,
     "domains": 22,
     "families": 101,
-    "verified": 682,
+    "verified": 776,
     "withExample": 776,
     "withDiagram": 776,
     "withApiContract": 776
@@ -24992,8 +24992,8 @@
         "outputShape": "array of 7 objects"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -25206,8 +25206,8 @@
         "outputShape": "array of 17 objects"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -25436,8 +25436,8 @@
         "outputShape": "object with 9 fields: status, valid_count, minimum_samples, median, raw_mad, scaled_mad, scale, threshold, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -25671,8 +25671,8 @@
         "outputShape": "array of 12 objects"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -26163,8 +26163,8 @@
         "outputShape": "object with 8 fields: policy_version, active, states, tombstones, pending, versions, raw_history, audit"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -26417,8 +26417,8 @@
         "outputShape": "array of 8 objects"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -26676,8 +26676,8 @@
         "outputShape": "array of 10 objects"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -26941,8 +26941,8 @@
         "outputShape": "array of 5 objects"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -27250,8 +27250,8 @@
         "outputShape": "object with 2 fields: rows, partitions"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -27483,8 +27483,8 @@
         "outputShape": "undefined"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -27689,8 +27689,8 @@
         "outputShape": "object with 11 fields: left_return_id, right_return_id, partition, geometry, event_overlap_start, event_overlap_end, event_overlap_ms, left_overlap_fraction, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -27839,8 +27839,8 @@
         "outputShape": "object with 5 fields: classification, decisive_layer, reason, evidence_ids, warnings"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -27999,8 +27999,8 @@
         "outputShape": "object with 10 fields: source_clock_domain, ingress_clock_domain, ready_clock_domain, source_timestamp_owner, ingress_timestamp_owner, ready_timestamp_owner, cross_domain_sync_status, max_abs_offset_ms, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -28225,8 +28225,8 @@
         "outputShape": "object with 6 fields: status, reason, consensus_price, inliers, outliers, diagnostics"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -28490,8 +28490,8 @@
         "outputShape": "object with 6 fields: baseline_version, candidate_version, policy, status, coverage_complete, changes"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -28717,8 +28717,8 @@
         "outputShape": "array of 3 objects"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -95929,8 +95929,8 @@
         "outputShape": "object with 7 fields: pattern, state, reason, event, events, pivots, parameters"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -96174,8 +96174,8 @@
         "outputShape": "object with 7 fields: pattern, state, reason, event, events, pivots, parameters"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -96431,8 +96431,8 @@
         "outputShape": "object with 7 fields: pattern, state, reason, event, events, pivots, parameters"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -96688,8 +96688,8 @@
         "outputShape": "object with 7 fields: pattern, state, reason, event, events, pivots, parameters"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -96945,8 +96945,8 @@
         "outputShape": "object with 7 fields: pattern, state, reason, event, events, pivots, parameters"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -97202,8 +97202,8 @@
         "outputShape": "object with 7 fields: pattern, state, reason, event, events, pivots, parameters"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -97496,8 +97496,8 @@
         "outputShape": "object with 7 fields: pattern, state, reason, event, events, pivots, parameters"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -97828,8 +97828,8 @@
         "outputShape": "object with 7 fields: pattern, state, reason, event, events, pivots, parameters"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -98160,8 +98160,8 @@
         "outputShape": "object with 7 fields: pattern, state, reason, event, events, pivots, parameters"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -98492,8 +98492,8 @@
         "outputShape": "object with 7 fields: pattern, state, reason, event, events, pivots, parameters"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -98824,8 +98824,8 @@
         "outputShape": "object with 7 fields: pattern, state, reason, event, events, pivots, parameters"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -99156,8 +99156,8 @@
         "outputShape": "object with 7 fields: pattern, state, reason, event, events, pivots, parameters"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -99382,8 +99382,8 @@
         "outputShape": "object with 7 fields: template_length, best_start, best_end, correlation, distance, profile, normalization"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -99657,8 +99657,8 @@
         "outputShape": "object with 7 fields: distance, path_rms, path_length, path, radius, normalized, cost_matrix"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -99890,8 +99890,8 @@
         "outputShape": "object with 7 fields: window, exclusion_zone, profile, profile_index, motif_pair, motif_distance, normalization"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -100142,8 +100142,8 @@
         "outputShape": "object with 6 fields: distance, best_start, profile, threshold, matched, predicted_label"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -109325,8 +109325,8 @@
         "outputShape": "object with 11 fields: method, variant, nobs, max_lag, mean, denominator, numerators, coefficients, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -109513,8 +109513,8 @@
         "outputShape": "object with 10 fields: method, variant, nobs, max_lag, coefficients, acf_coefficients, recursion, confidence_95, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -109703,8 +109703,8 @@
         "outputShape": "object with 15 fields: method, variant, nobs, regression_nobs, lags, gamma, gamma_standard_error, statistic, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -109900,8 +109900,8 @@
         "outputShape": "object with 13 fields: method, variant, nobs, lags, residual_mean, partial_sum_numerator, long_run_variance, covariance_terms, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -110116,8 +110116,8 @@
         "outputShape": "object with 13 fields: method, variant, nobs, lags, model_df, degrees_of_freedom, terms, statistic, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -110349,8 +110349,8 @@
         "outputShape": "object with 17 fields: method, variant, nobs, lags, trim, candidate_start, candidate_end, scan, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -112106,8 +112106,8 @@
         "outputShape": "object with 16 fields: intercept, coefficients, sigma_u_mle, residuals, fitted, one_step_forecast, effective_observations, variables, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -112372,8 +112372,8 @@
         "outputShape": "object with 14 fields: coefficients, intercept, sigma_u_mle, impact_matrix, structural_shocks, reconstructed_sigma_u, covariance_reconstruction_max_error, structural_shock_covariance_mle, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -112648,8 +112648,8 @@
         "outputShape": "object with 17 fields: beta, alpha, gamma, intercept, sigma_u_mle, error_correction, pi, adjustment_root, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -112932,8 +112932,8 @@
         "outputShape": "object with 10 fields: responses, cumulative_responses, horizon, impact_matrix, companion_spectral_radius, stability_state, stability_boundary, near_boundary_threshold, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -113221,8 +113221,8 @@
         "outputShape": "object with 10 fields: shares, impact_matrix, horizon, row_sums, companion_spectral_radius, stability_state, stability_boundary, near_boundary_threshold, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -114648,8 +114648,8 @@
         "outputShape": "object with 10 fields: observed, trend, seasonal, residual, robust_weights, period, seasonal_window, trend_window, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -114843,8 +114843,8 @@
         "outputShape": "object with 6 fields: trend, cycle, lambda, iterations, normal_equation_residual, reconstruction_max_error"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -115082,8 +115082,8 @@
         "outputShape": "object with 8 fields: cycle, trend, weights, low_period, high_period, K, edge_loss_each_side, weight_sum"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -115317,8 +115317,8 @@
         "outputShape": "object with 7 fields: cycle, trend, drift_line, low_period, high_period, drift_removed_before_filtering, reconstruction_max_error"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -115546,8 +115546,8 @@
         "outputShape": "object with 12 fields: frequency, power_density, nfft, sample_frequency, window, detrend, removed_mean, removed_slope_per_observation, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -115809,8 +115809,8 @@
         "outputShape": "object with 11 fields: approximation_coefficients, detail_coefficients, approximation_component, detail_components, reconstructed, levels, wavelet, boundary_mode, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -122175,8 +122175,8 @@
         "outputShape": "object with 16 fields: state, method, trace, total_valid, classified_count, unknown_count, buy_count, sell_count, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -122465,8 +122465,8 @@
         "outputShape": "object with 19 fields: state, method, trace, total_valid, classified_count, unknown_count, buy_count, sell_count, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -122759,8 +122759,8 @@
         "outputShape": "object with 20 fields: state, method, trace, total_valid, classified_count, unknown_count, buy_count, sell_count, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -123018,8 +123018,8 @@
         "outputShape": "object with 17 fields: state, method, trace, total_valid, classified_count, unknown_count, buy_count, sell_count, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -124470,8 +124470,8 @@
         "outputShape": "object with 12 fields: model, state, reset_on_session, normalize_by_depth, event_count, classified_event_count, positive_event_count, negative_event_count, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -124728,8 +124728,8 @@
         "outputShape": "object with 11 fields: model, state, levels, decay, observation_count, valid_count, unknown_count, mean_imbalance, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -124959,8 +124959,8 @@
         "outputShape": "object with 10 fields: model, state, volume_transform, intercept, observation_count, alpha_bps, lambda_bps_per_regressor_unit, r_squared, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -125203,8 +125203,8 @@
         "outputShape": "object with 11 fields: model, state, observation_count, horizon, flow_equation, return_equation, flow_innovation_variance, return_flow_innovation_covariance, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -125450,8 +125450,8 @@
         "outputShape": "object with 13 fields: model, state, observation_count, starts, balanced_noise, alpha, delta, mu, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -125712,8 +125712,8 @@
         "outputShape": "object with 13 fields: model, state, bucket_volume, window_buckets, include_partial, input_event_count, bucket_count, dropped_partial_volume, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -135599,8 +135599,8 @@
         "outputShape": "object with 21 fields: assetIds, mu, targetReturn, weights, expectedReturn, variance, volatility, budgetResidual, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -135784,8 +135784,8 @@
         "outputShape": "object with 19 fields: assetIds, mu, matrixScale, variant, method, maxIterations, weights, variance, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -136015,8 +136015,8 @@
         "outputShape": "object with 20 fields: status, variant, method, branch, assetIds, mu, riskFreeReturn, weights, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -136260,8 +136260,8 @@
         "outputShape": "object with 20 fields: status, variant, method, branch, assetIds, weights, expectedReturn, cvar, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -136485,8 +136485,8 @@
         "outputShape": "object with 17 fields: status, variant, method, assetIds, weights, meanReturns, expectedReturn, mad, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -136646,8 +136646,8 @@
         "outputShape": "object with 6 fields: assetIds, weights, normalizedInverseVolatilityScores, sumWeights, method, status"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -136836,8 +136836,8 @@
         "outputShape": "object with 13 fields: assetIds, weights, componentRiskContributions, componentRiskShares, portfolioVariance, portfolioVolatility, sumWeights, riskShareResidual, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -137053,8 +137053,8 @@
         "outputShape": "object with 15 fields: assetIds, riskBudgets, weights, componentRiskContributions, componentRiskShares, portfolioVariance, portfolioVolatility, sumWeights, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -137303,8 +137303,8 @@
         "outputShape": "object with 18 fields: assetIds, weights, componentRiskContributions, componentRiskShares, portfolioVariance, portfolioVolatility, sumWeights, quasiDiagonalOrder, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -137581,8 +137581,8 @@
         "outputShape": "object with 27 fields: assetIds, weights, componentRiskContributions, componentRiskShares, portfolioVariance, portfolioVolatility, sumWeights, quasiDiagonalOrder, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -137770,8 +137770,8 @@
         "outputShape": "object with 9 fields: priorReturns, posteriorReturns, weights, priorView, posteriorView, viewSurprise, variance, objective, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -137990,8 +137990,8 @@
         "outputShape": "object with 4 fields: ranks, averagedWeights, replicates, status"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -138206,8 +138206,8 @@
         "outputShape": "object with 10 fields: weights, nominalReturn, uncertaintyPenalty, robustReturn, variance, objective, worstCaseMean, iterations, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -138412,8 +138412,8 @@
         "outputShape": "object with 11 fields: weights, expectedReturn, variance, riskScore, lossThreshold, returnFloor, outerIterations, status, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -138595,8 +138595,8 @@
         "outputShape": "object with 8 fields: weights, expectedLogGrowth, wealthFactors, minimumWealthFactor, arithmeticExpectedReturn, iterations, projectedGradientNorm, status"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -138813,8 +138813,8 @@
         "outputShape": "object with 10 fields: status, weights, objective, directTurnover, inputCurrentSum, simplexResidual, minWeight, iterations, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -139113,8 +139113,8 @@
         "outputShape": "object with 15 fields: status, weights, trade, buy, sell, directCost, auxiliaryCost, budgetResidual, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -139372,8 +139372,8 @@
         "outputShape": "object with 12 fields: status, weights, selected, trade, objective, bestBound, relativeGap, enumeratedSupports, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -139643,8 +139643,8 @@
         "outputShape": "object with 9 fields: status, weights, objective, exposures, constraints, minimalSplit, enumeratedStates, totalStates, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -139984,8 +139984,8 @@
         "outputShape": "object with 16 fields: status, tradeDate, trade, tradeTotal, holdings, direction, utility, terms, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -171361,8 +171361,8 @@
         "outputShape": "object with 16 fields: model, reserve0Before, reserve1Before, amount0In, effectiveAmount0In, feeAmount0, amount1Out, reserve0After, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -171567,8 +171567,8 @@
         "outputShape": "object with 16 fields: model, reserve0Before, reserve1Before, amount0In, effectiveAmount0In, feeAmount0, amount1Out, reserve0After, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -171806,8 +171806,8 @@
         "outputShape": "object with 18 fields: model, balancesBefore, balancesAfter, inputIndex, outputIndex, amountIn, grossAmountOut, feeAmountOut, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -172046,8 +172046,8 @@
         "outputShape": "object with 18 fields: model, balanceInBefore, balanceOutBefore, weightIn, weightOut, amountIn, effectiveAmountIn, feeAmountIn, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -172247,8 +172247,8 @@
         "outputShape": "object with 14 fields: model, liquidity, priceLowerToken1PerToken0, priceUpperToken1PerToken0, currentPriceToken1PerToken0, sqrtPriceLower, sqrtPriceUpper, sqrtPriceCurrent, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -172441,8 +172441,8 @@
         "outputShape": "object with 10 fields: initial_pool_value, price_ratio, hold_value, pool_value_excluding_fees, impermanent_loss_fraction, impermanent_loss_amount, fee_income, net_pool_value, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -172700,8 +172700,8 @@
         "outputShape": "object with 11 fields: elapsed_days, gross_volume, lp_fee_income, time_weighted_average_capital, capital_denominator, capital_basis, protocol_fee_share, simple_fee_apr, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -172925,8 +172925,8 @@
         "outputShape": "object with 10 fields: total_collateral_value, threshold_adjusted_collateral_value, total_debt_value, weighted_average_liquidation_threshold, health_factor, buffer_value, state, collateral_ledger, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -173138,8 +173138,8 @@
         "outputShape": "object with 11 fields: selected_asset, selected_quantity, current_selected_price, effective_selected_liquidation_threshold, total_debt_value, other_adjusted_collateral_value, liquidation_price, distance_to_liquidation_fraction, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -173359,8 +173359,8 @@
         "outputShape": "object with 9 fields: debt_value, effective_collateral_proceeds, total_buffer_capacity, covered_debt, uncovered_bad_debt, coverage_fraction, backstop_enabled, ledger, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -194227,8 +194227,8 @@
         "outputShape": "object with 6 fields: metric, accounting_framework, currency, statements_authorized_for_issue_date, status, rows"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -194799,8 +194799,8 @@
         "outputShape": "object with 19 fields: metric, entity_id, period_start, period_end, as_of, accounting_framework, statement_scope, currency, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -195175,8 +195175,8 @@
         "outputShape": "object with 37 fields: metric, entity_id, instrument_id, period_start, period_end, accounting_framework, loss_control_rule, currency, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -195344,8 +195344,8 @@
         "outputShape": "object with 53 fields: metric, entity_id, instrument_id, instrument_type, period_start, period_end, as_of, accounting_framework, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [
@@ -195513,8 +195513,8 @@
         "outputShape": "object with 41 fields: metric, entity_id, agreement_id, period_start, period_end, accounting_framework, period_application, legal_status, …"
       },
       "verification": {
-        "tier": "contract",
-        "via": null
+        "tier": "verified",
+        "via": "catalog-reference-cases"
       },
       "assets": {
         "diagrams": [

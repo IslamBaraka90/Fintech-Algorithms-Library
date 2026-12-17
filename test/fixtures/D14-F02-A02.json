@@ -1,0 +1,199 @@
+{
+ "cases": [
+  {
+   "name": "canonical-three-asset-unequal-covariance",
+   "source": "tests/fixtures/a02-erc-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     [
+      0.01,
+      0.016,
+      0.0015
+     ],
+     [
+      0.016,
+      0.04,
+      -0.006
+     ],
+     [
+      0.0015,
+      -0.006,
+      0.0225
+     ]
+    ]
+   ],
+   "expected": {
+    "weights": [
+     0.3778302517669682,
+     0.23412526092067035,
+     0.3880444873123615
+    ],
+    "componentRiskShares": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "portfolioVolatility": 0.09585666035490238
+   }
+  },
+  {
+   "name": "diagonal-restricted-equivalence-anchor",
+   "source": "tests/fixtures/a02-erc-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     [
+      0.01,
+      0,
+      0
+     ],
+     [
+      0,
+      0.04,
+      0
+     ],
+     [
+      0,
+      0,
+      0.0225
+     ]
+    ]
+   ],
+   "expected": {
+    "weights": [
+     0.46153846153846156,
+     0.23076923076923078,
+     0.3076923076923077
+    ],
+    "componentRiskShares": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "portfolioVolatility": 0.07994080650317896
+   }
+  },
+  {
+   "name": "two-asset-positive-correlation",
+   "source": "tests/fixtures/a02-erc-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     [
+      0.04,
+      0.012
+     ],
+     [
+      0.012,
+      0.01
+     ]
+    ]
+   ],
+   "expected": {
+    "weights": [
+     0.3333333333333333,
+     0.6666666666666666
+    ],
+    "componentRiskShares": [
+     0.5,
+     0.5
+    ],
+    "portfolioVolatility": 0.11925695879700736
+   }
+  },
+  {
+   "name": "common-scale-small",
+   "source": "tests/fixtures/a02-erc-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     [
+      1e-202,
+      1.6e-202,
+      1.5e-203
+     ],
+     [
+      1.6e-202,
+      4e-202,
+      -6e-203
+     ],
+     [
+      1.5e-203,
+      -6e-203,
+      2.25e-202
+     ]
+    ]
+   ],
+   "expected": {
+    "weights": [
+     0.3778302517669682,
+     0.23412526092067035,
+     0.3880444873123615
+    ],
+    "componentRiskShares": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "portfolioVolatility": 9.585666035490237e-102
+   }
+  },
+  {
+   "name": "common-scale-large",
+   "source": "tests/fixtures/a02-erc-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     [
+      1e+198,
+      1.6e+198,
+      1.5e+197
+     ],
+     [
+      1.6e+198,
+      4e+198,
+      -6e+197
+     ],
+     [
+      1.5e+197,
+      -6e+197,
+      2.25e+198
+     ]
+    ]
+   ],
+   "expected": {
+    "weights": [
+     0.3778302517669682,
+     0.23412526092067035,
+     0.3880444873123615
+    ],
+    "componentRiskShares": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "portfolioVolatility": 9.585666035490238e+98
+   }
+  }
+ ]
+}

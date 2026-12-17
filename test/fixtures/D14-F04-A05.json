@@ -1,0 +1,81 @@
+{
+ "cases": [
+  {
+   "name": "portfolio_oracle",
+   "source": "tests/fixtures/a05-tax-aware-fixtures.json",
+   "args": [
+    [
+     500,
+     500
+    ],
+    [
+     600,
+     400
+    ],
+    [
+     0.04,
+     0
+    ],
+    [
+     [
+      0.0001,
+      0
+     ],
+     [
+      0,
+      0.0001
+     ]
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     [
+      {
+       "lotId": "A",
+       "shares": 500,
+       "saleScoreRate": 0.05,
+       "acquiredOn": "2025-01-02"
+      }
+     ],
+     [
+      {
+       "lotId": "B",
+       "shares": 500,
+       "saleScoreRate": 0.01,
+       "acquiredOn": "2025-01-02"
+      }
+     ]
+    ],
+    "2026-01-02",
+    {
+     "gammaRisk": 1,
+     "gammaTax": 1,
+     "gammaTc": 0
+    }
+   ],
+   "expected": {
+    "trade": [
+     175,
+     -175
+    ],
+    "holdings": [
+     675,
+     325
+    ],
+    "utility": 4.125,
+    "direction": "buy-first-sell-second",
+    "taxScore": 1.75,
+    "executionCost": 0,
+    "saleCapacities": [
+     500,
+     500
+    ],
+    "lotSales": {
+     "asset": 1
+    }
+   }
+  }
+ ]
+}

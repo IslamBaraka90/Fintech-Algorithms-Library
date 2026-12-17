@@ -1,0 +1,144 @@
+{
+ "cases": [
+  {
+   "name": "balanced-small",
+   "source": "datasets/expected-output.json",
+   "args": [
+    1000,
+    1000,
+    10,
+    0.003
+   ],
+   "expected": {
+    "model": "constant-sum",
+    "reserve0Before": 1000,
+    "reserve1Before": 1000,
+    "amount0In": 10,
+    "effectiveAmount0In": 9.97,
+    "feeAmount0": 0.03,
+    "amount1Out": 9.97,
+    "reserve0After": 1010,
+    "reserve1After": 990.03,
+    "invariantBefore": 2000,
+    "invariantAfter": 2000.03,
+    "spotPriceBeforeToken1PerToken0": 1,
+    "executionPriceToken1PerToken0": 0.997,
+    "remainingExactFillCapacityToken0": 993.009027081244,
+    "inventoryUtilizationFraction": 0.00997,
+    "state": "quoted"
+   }
+  },
+  {
+   "name": "balanced-large",
+   "source": "datasets/expected-output.json",
+   "args": [
+    1000,
+    1000,
+    250,
+    0.003
+   ],
+   "expected": {
+    "model": "constant-sum",
+    "reserve0Before": 1000,
+    "reserve1Before": 1000,
+    "amount0In": 250,
+    "effectiveAmount0In": 249.25,
+    "feeAmount0": 0.75,
+    "amount1Out": 249.25,
+    "reserve0After": 1250,
+    "reserve1After": 750.75,
+    "invariantBefore": 2000,
+    "invariantAfter": 2000.75,
+    "spotPriceBeforeToken1PerToken0": 1,
+    "executionPriceToken1PerToken0": 0.997,
+    "remainingExactFillCapacityToken0": 753.009027081244,
+    "inventoryUtilizationFraction": 0.24925,
+    "state": "quoted"
+   }
+  },
+  {
+   "name": "imbalanced",
+   "source": "datasets/expected-output.json",
+   "args": [
+    1500,
+    700,
+    50,
+    0.003
+   ],
+   "expected": {
+    "model": "constant-sum",
+    "reserve0Before": 1500,
+    "reserve1Before": 700,
+    "amount0In": 50,
+    "effectiveAmount0In": 49.85,
+    "feeAmount0": 0.15,
+    "amount1Out": 49.85,
+    "reserve0After": 1550,
+    "reserve1After": 650.15,
+    "invariantBefore": 2200,
+    "invariantAfter": 2200.15,
+    "spotPriceBeforeToken1PerToken0": 1,
+    "executionPriceToken1PerToken0": 0.997,
+    "remainingExactFillCapacityToken0": 652.106318956871,
+    "inventoryUtilizationFraction": 0.071214285714,
+    "state": "quoted"
+   }
+  },
+  {
+   "name": "weighted-80-20",
+   "source": "datasets/expected-output.json",
+   "args": [
+    800,
+    200,
+    40,
+    0.003
+   ],
+   "expected": {
+    "model": "constant-sum",
+    "reserve0Before": 800,
+    "reserve1Before": 200,
+    "amount0In": 40,
+    "effectiveAmount0In": 39.88,
+    "feeAmount0": 0.12,
+    "amount1Out": 39.88,
+    "reserve0After": 840,
+    "reserve1After": 160.12,
+    "invariantBefore": 1000,
+    "invariantAfter": 1000.12,
+    "spotPriceBeforeToken1PerToken0": 1,
+    "executionPriceToken1PerToken0": 0.997,
+    "remainingExactFillCapacityToken0": 160.601805416249,
+    "inventoryUtilizationFraction": 0.1994,
+    "state": "quoted"
+   }
+  },
+  {
+   "name": "shallow-near-edge",
+   "source": "datasets/expected-output.json",
+   "args": [
+    100,
+    100,
+    90,
+    0.01
+   ],
+   "expected": {
+    "model": "constant-sum",
+    "reserve0Before": 100,
+    "reserve1Before": 100,
+    "amount0In": 90,
+    "effectiveAmount0In": 89.1,
+    "feeAmount0": 0.9,
+    "amount1Out": 89.1,
+    "reserve0After": 190,
+    "reserve1After": 10.9,
+    "invariantBefore": 200,
+    "invariantAfter": 200.9,
+    "spotPriceBeforeToken1PerToken0": 1,
+    "executionPriceToken1PerToken0": 0.99,
+    "remainingExactFillCapacityToken0": 11.010101010101,
+    "inventoryUtilizationFraction": 0.891,
+    "state": "quoted"
+   }
+  }
+ ]
+}

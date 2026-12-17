@@ -23,6 +23,7 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, resolve, basename } from "node:path";
 import { fileURLToPath } from "node:url";
+import { referenceCases } from "./reference-cases.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const REPO = resolve(HERE, "..");
@@ -1020,6 +1021,23 @@ for (const found of discoverTopics()) {
           `test/fixtures/${meta.id}.json`,
           JSON.stringify({ input: input.parsed, expected: expected.parsed }, null, 1) + "\n",
         );
+      }
+    }
+
+    // H: explicit public calls backed by the topic's own reference cases.
+    if (!fixture) {
+      const cases = referenceCases(meta.id, found.dir);
+      if (cases) {
+        if (!cases.length || new Set(cases.map(c => c.name)).size !== cases.length) {
+          throw new Error(meta.id + ": empty suite or duplicate reference case name");
+        }
+        for (const c of cases) {
+          if (!c.name || !c.source || !c.args?.length || c.args.includes(undefined) || c.expected == null) {
+            throw new Error(meta.id + ": malformed reference case " + c.name);
+          }
+        }
+        fixture = { file: `${meta.id}.json`, convention: "H", keys: ["cases"] };
+        emit(`test/fixtures/${meta.id}.json`, JSON.stringify({cases}, null, 1) + "\n");
       }
     }
 

@@ -1,0 +1,58 @@
+{
+ "cases": [
+  {
+   "name": "canonical",
+   "source": "tests/fixtures/black-litterman-fixtures.json",
+   "args": [
+    {
+     "marketWeights": [
+      0.5,
+      0.5
+     ],
+     "covariance": [
+      [
+       0.04,
+       0
+      ],
+      [
+       0,
+       0.01
+      ]
+     ],
+     "riskAversion": 2,
+     "tau": 0.5,
+     "viewMatrix": [
+      [
+       1,
+       -1
+      ]
+     ],
+     "viewReturns": [
+      0.04
+     ],
+     "viewErrorCovariance": [
+      [
+       0.0025
+      ]
+     ],
+     "riskPenalty": 1
+    }
+   ],
+   "expected": {
+    "priorReturns": [
+     0.04,
+     0.01
+    ],
+    "posteriorReturns": [
+     0.04727272727272727,
+     0.00818181818181818
+    ],
+    "weights": [
+     0.5909090909090908,
+     0.40909090909090917
+    ],
+    "objective": 0.015640495867768594
+   }
+  }
+ ]
+}

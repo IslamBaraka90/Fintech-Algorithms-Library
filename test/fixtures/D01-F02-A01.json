@@ -1,0 +1,143 @@
+{
+ "cases": [
+  {
+   "name": "one-tick tolerance",
+   "source": "datasets/shared_fixture.json",
+   "args": [
+    [
+     {
+      "bar_id": "B01",
+      "source": "SYNTHETIC",
+      "symbol": "DEMO",
+      "timestamp": "2026-07-20T09:30:00Z",
+      "open": 100,
+      "high": 102,
+      "low": 99,
+      "close": 101,
+      "volume": 1000
+     },
+     {
+      "bar_id": "B02",
+      "source": "SYNTHETIC",
+      "symbol": "DEMO",
+      "timestamp": "2026-07-20T09:31:00Z",
+      "open": 100.01,
+      "high": 100,
+      "low": 99.5,
+      "close": 99.9,
+      "volume": 900
+     },
+     {
+      "bar_id": "B03",
+      "source": "SYNTHETIC",
+      "symbol": "DEMO",
+      "timestamp": "2026-07-20T09:32:00Z",
+      "open": 100.0101,
+      "high": 100,
+      "low": 99.5,
+      "close": 99.9,
+      "volume": 800
+     },
+     {
+      "bar_id": "B04",
+      "source": "SYNTHETIC",
+      "symbol": "DEMO",
+      "timestamp": "2026-07-20T09:33:00Z",
+      "open": 102,
+      "high": 101,
+      "low": 103,
+      "close": 102,
+      "volume": 700
+     },
+     {
+      "bar_id": "B05",
+      "source": "SYNTHETIC",
+      "symbol": "DEMO",
+      "timestamp": "2026-07-20T09:34:00Z",
+      "open": "102",
+      "high": 104,
+      "low": 101,
+      "close": 103,
+      "volume": 600
+     },
+     {
+      "bar_id": "B06",
+      "source": "SYNTHETIC",
+      "symbol": "DEMO",
+      "timestamp": "2026-07-20 09:35:00",
+      "open": 103,
+      "high": 104,
+      "low": 102,
+      "close": 103.5,
+      "volume": 500
+     },
+     {
+      "bar_id": "B07",
+      "source": "SYNTHETIC",
+      "symbol": "DEMO",
+      "timestamp": "2026-07-20T09:36:00+00:00",
+      "open": 103,
+      "high": 104,
+      "low": 102,
+      "close": 103.5,
+      "volume": -1
+     }
+    ],
+    {
+     "tickSize": 0.01,
+     "toleranceTicks": 1,
+     "priceScale": 1
+    }
+   ],
+   "expected": [
+    {
+     "issues": [],
+     "valid": true,
+     "tolerancePriceUnits": 0.01
+    },
+    {
+     "issues": [],
+     "valid": true,
+     "tolerancePriceUnits": 0.01
+    },
+    {
+     "issues": [
+      "HIGH_BELOW_BODY"
+     ],
+     "valid": false,
+     "tolerancePriceUnits": 0.01
+    },
+    {
+     "issues": [
+      "HIGH_BELOW_LOW",
+      "HIGH_BELOW_BODY",
+      "LOW_ABOVE_BODY"
+     ],
+     "valid": false,
+     "tolerancePriceUnits": 0.01
+    },
+    {
+     "issues": [
+      "INVALID_OPEN"
+     ],
+     "valid": false,
+     "tolerancePriceUnits": 0.01
+    },
+    {
+     "issues": [
+      "INVALID_TIMESTAMP"
+     ],
+     "valid": false,
+     "tolerancePriceUnits": 0.01
+    },
+    {
+     "issues": [
+      "NEGATIVE_VOLUME"
+     ],
+     "valid": false,
+     "tolerancePriceUnits": 0.01
+    }
+   ]
+  }
+ ]
+}

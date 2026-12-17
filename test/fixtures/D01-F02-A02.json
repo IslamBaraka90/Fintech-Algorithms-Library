@@ -1,0 +1,92 @@
+{
+ "cases": [
+  {
+   "name": "causal median and outliers",
+   "source": "datasets/shared_fixture.json",
+   "args": [
+    [
+     100,
+     100.1,
+     99.9,
+     100,
+     100.1,
+     112,
+     100,
+     100.2,
+     null,
+     100.1,
+     100,
+     99.9,
+     86,
+     100,
+     100.1,
+     100,
+     100.2
+    ],
+    {
+     "windowRadius": 3,
+     "minHistory": 3,
+     "threshold": 3,
+     "scale": 1.4826
+    }
+   ],
+   "expected": [
+    {
+     "flagged": false
+    },
+    {
+     "flagged": false
+    },
+    {
+     "flagged": false
+    },
+    {
+     "flagged": false
+    },
+    {
+     "flagged": false
+    },
+    {
+     "flagged": true,
+     "median": 100.05,
+     "mad": 0.1,
+     "score": 80.6016457575,
+     "windowCount": 4
+    },
+    {
+     "flagged": false
+    },
+    {
+     "flagged": false
+    },
+    {
+     "flagged": false
+    },
+    {
+     "flagged": false
+    },
+    {
+     "flagged": false
+    },
+    {
+     "flagged": false
+    },
+    {
+     "flagged": true
+    },
+    {
+     "flagged": false
+    },
+    {
+     "flagged": false
+    },
+    {
+     "flagged": false
+    },
+    {
+     "flagged": false
+    }
+   ]
+  }
+ ]
+}

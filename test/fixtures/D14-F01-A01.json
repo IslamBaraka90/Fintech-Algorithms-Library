@@ -1,0 +1,245 @@
+{
+ "cases": [
+  {
+   "name": "canonical",
+   "source": "tests/fixtures/a01-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     0.06,
+     0.14
+    ],
+    [
+     [
+      0.04,
+      0.01
+     ],
+     [
+      0.01,
+      0.09
+     ]
+    ],
+    0.1
+   ],
+   "expected": {
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "expectedReturn": 0.1,
+    "variance": 0.0375,
+    "solutionClass": "unique"
+   }
+  },
+  {
+   "name": "targetBelowGmv",
+   "source": "tests/fixtures/a01-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     0.06,
+     0.14
+    ],
+    [
+     [
+      0.04,
+      0.01
+     ],
+     [
+      0.01,
+      0.09
+     ]
+    ],
+    0.08
+   ],
+   "expected": {
+    "weights": [
+     0.7272727272727273,
+     0.2727272727272727
+    ],
+    "expectedReturn": 0.0818181818181818,
+    "variance": 0.03181818181818182
+   }
+  },
+  {
+   "name": "targetBelowMinimum",
+   "source": "tests/fixtures/a01-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     0.06,
+     0.14
+    ],
+    [
+     [
+      0.04,
+      0.01
+     ],
+     [
+      0.01,
+      0.09
+     ]
+    ],
+    0.04
+   ],
+   "expected": {
+    "weights": [
+     0.7272727272727273,
+     0.2727272727272727
+    ],
+    "expectedReturn": 0.0818181818181818,
+    "variance": 0.03181818181818182
+   }
+  },
+  {
+   "name": "targetAtMaximum",
+   "source": "tests/fixtures/a01-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     0.06,
+     0.14
+    ],
+    [
+     [
+      0.04,
+      0.01
+     ],
+     [
+      0.01,
+      0.09
+     ]
+    ],
+    0.14
+   ],
+   "expected": {
+    "weights": [
+     0,
+     1
+    ],
+    "expectedReturn": 0.14,
+    "variance": 0.09
+   }
+  },
+  {
+   "name": "threeAssetTarget",
+   "source": "tests/fixtures/a01-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     0.04,
+     0.1,
+     0.2
+    ],
+    [
+     [
+      1,
+      0.2,
+      0.1
+     ],
+     [
+      0.2,
+      1,
+      0.3
+     ],
+     [
+      0.1,
+      0.3,
+      2
+     ]
+    ],
+    0.12
+   ],
+   "expected": {
+    "weights": [
+     0.2550251256281406,
+     0.3919597989949749,
+     0.3530150753768844
+    ],
+    "expectedReturn": 0.12,
+    "variance": 0.6089195979899498
+   }
+  },
+  {
+   "name": "allZeroCovariance",
+   "source": "tests/fixtures/a01-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     0.06,
+     0.14
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    0.1
+   ],
+   "expected": {
+    "weights": [
+     0,
+     1
+    ],
+    "variance": 0
+   }
+  },
+  {
+   "name": "singularTarget",
+   "source": "tests/fixtures/a01-core-fixtures.json",
+   "args": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     0.06,
+     0.14
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    0.1
+   ],
+   "expected": {
+    "weights": [
+     0.5,
+     0.5
+    ],
+    "expectedReturn": 0.1,
+    "variance": 0.25
+   }
+  }
+ ]
+}
